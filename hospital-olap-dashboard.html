@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard</title>
+<!--
+  CityCare OLAP Dashboard V2
+  Change things here:
+  - CONFIG        : API address, colours
+  - SNAPSHOT      : fallback data if Flask API is not running
+  - Layout/theme  : warm charcoal + teal + gold (deliberately different
+                    from the reference design)
+  Representations: 3D towers, heatmap, donut, line, bar, insight list.
+  Every small chart expands on click. Slice/metric changes animate.
+-->
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+  *{box-sizing:border-box;transition:background-color .35s ease,border-color .35s ease,color .35s ease,opacity .35s ease}
+  body{margin:0;background:#141210;color:#f3ede2;font-family:'Inter',sans-serif;
+    background-image:radial-gradient(circle at 8% 0%,rgba(45,212,191,.10),transparent 42%),
+                     radial-gradient(circle at 95% 100%,rgba(217,164,65,.10),transparent 45%)}
+  .serif{font-family:'Fraunces',serif}.mono{font-family:'JetBrains Mono',monospace}
+  .panel{background:rgba(32,28,23,.78);border:1px solid rgba(217,164,65,.18);border-radius:18px;
+    box-shadow:0 10px 34px rgba(0,0,0,.4);backdrop-filter:blur(10px)}
+  .panel:hover{border-color:rgba(45,212,191,.35)}
+  .chip{border:1px solid rgba(243,237,226,.16);border-radius:999px;padding:5px 12px;font-size:11px;cursor:pointer;background:transparent;color:#d8cfbc}
+  .chip:hover{border-color:#2dd4bf;color:#fff}
+  .chip.active{background:#0f766e;border-color:#2dd4bf;color:#fff;box-shadow:0 4px 16px rgba(45,212,191,.35)}
+  select{background:#1c1915;color:#f3ede2;border:1px solid rgba(217,164,65,.3);border-radius:10px;padding:6px 10px;font-size:12px;cursor:pointer}
+  #scene-container canvas{display:block;width:100%!important;height:100%!important;cursor:grab}
+  .tower-label{position:absolute;pointer-events:none;transform:translate(-50%,-100%);font-family:'JetBrains Mono',monospace;
+    font-size:10px;line-height:1.25;padding:3px 7px;border-radius:8px;background:rgba(20,18,16,.85);
+    border:1px solid rgba(217,164,65,.4);white-space:nowrap;text-align:center}
+  .expandable{cursor:zoom-in}.expandable:hover{outline:1px solid rgba(45,212,191,.45)}
+  .heat-cell{border-radius:6px;text-align:center;font-family:'JetBrains Mono',monospace;font-size:9px;padding:4px 0;color:#141210;font-weight:600}
+  ::-webkit-scrollbar{width:5px;height:5px}::-webkit-scrollbar-thumb{background:rgba(217,164,65,.4);border-radius:999px}
+  #modal{transition:opacity .3s ease}
+  .fade-in{animation:fadeIn .5s ease both}@keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+</style>
+</head>
+<body class="h-screen w-screen overflow-hidden flex flex-col p-3 gap-3">
+
+<!-- ================= HEADER + KPI STRIP ================= -->
+<header class="panel px-5 py-3 flex flex-wrap items-center justify-between gap-3 shrink-0 fade-in">
+  <div>
+    <span id="source-badge" class="text-amber-300">Analytics</span> ·  Created by <span class="text-teal-300 font-semibold">Arshad</span>
+  </div>
+  <div class="flex flex-wrap gap-2" id="kpi-strip"></div>
+</header>
+
+<!-- ================= MAIN ROW ================= -->
+<div class="flex-1 min-h-0 grid grid-cols-12 gap-3">
+
+  <!-- LEFT: OLAP CONTROLS -->
+  <aside class="col-span-2 panel p-4 flex flex-col gap-4 overflow-y-auto fade-in">
+    <div>
+      <h2 class="text-[10px] uppercase tracking-widest text-amber-300 mb-2">Slice — City</h2>
+      <div class="relative">
+        <button id="city-btn" class="w-full text-left chip" style="border-radius:10px;padding:6px 10px;font-size:12px;font-family:'Inter',sans-serif">
+          <span id="city-label">All Cities (roll-up)</span><span class="float-right">▾</span>
+        </button>
+        <div id="city-menu" class="hidden absolute left-0 right-0 mt-1 z-40 rounded-xl overflow-hidden"
+             style="background:#1c1915;border:1px solid rgba(217,164,65,.35);box-shadow:0 14px 34px rgba(0,0,0,.55)"></div>
+      </div>
+      <p class="text-[10px] text-stone-500 mt-1.5">One city = one slice of the cube. All Cities = roll-up.</p>
+    </div>
+    <div>
+      <h2 class="text-[10px] uppercase tracking-widest text-amber-300 mb-2">Measure — Tower Height</h2>
+      <div class="flex flex-col gap-1.5" id="metric-btns">
+        <button data-metric="patients" class="chip active text-left">Patients</button>
+        <button data-metric="bill" class="chip text-left">Total Bill</button>
+        <button data-metric="avgStay" class="chip text-left">Avg Stay (days)</button>
+      </div>
+    </div>
+    <div>
+      <h2 class="text-[10px] uppercase tracking-widest text-amber-300 mb-2">View</h2>
+      <div class="flex flex-col gap-1.5">
+        <button id="btn-orbit" class="chip active text-left">↻ Auto-orbit</button>
+        <button id="btn-explode" class="chip text-left">Explode cube</button>
+        <button id="btn-reset" class="chip text-left">Reset slice</button>
+      </div>
+    </div>
+    <div class="mt-auto text-[10px] text-stone-500 leading-relaxed">
+      Drag to orbit · Scroll to zoom<br>Click a tower for detail<br>Click a chart to expand
+    </div>
+  </aside>
+
+  <!-- CENTER: 3D CUBE -->
+  <section class="col-span-7 panel relative overflow-hidden fade-in">
+    <div class="absolute top-3 left-4 z-20 pointer-events-none">
+      <h2 class="serif text-base">Department Cube</h2>
+      <p id="cube-subtitle" class="text-[11px] text-stone-400">All cities · height = patients</p>
+    </div>
+    <div id="scene-container" class="relative w-full h-full">
+      <div id="labels-layer" class="absolute inset-0 pointer-events-none overflow-hidden z-10"></div>
+    </div>
+    <div id="detail-drawer" class="hidden absolute bottom-3 right-3 z-30 panel p-4 w-64" style="background:rgba(20,18,16,.92)">
+      <div class="flex justify-between items-start mb-2">
+        <h3 id="dd-name" class="serif text-base">Department</h3>
+        <button id="dd-close" class="text-stone-400 hover:text-white text-xs border border-stone-600 rounded px-1.5 cursor-pointer">✕</button>
+      </div>
+      <div class="space-y-1.5 text-[11px] mono" id="dd-body"></div>
+    </div>
+  </section>
+
+  <!-- RIGHT: INSIGHTS (no fake live feed — current data only) -->
+  <aside class="col-span-3 panel p-4 overflow-y-auto fade-in">
+    <h2 class="serif text-base mb-1">What the cube says</h2>
+    <p class="text-[10px] text-stone-500 mb-3">Findings from the current warehouse data</p>
+    <div id="insights" class="space-y-2.5"></div>
+    <h2 class="serif text-base mt-5 mb-2">Top Diagnoses</h2>
+    <div id="diagnoses" class="space-y-1.5"></div>
+  </aside>
+</div>
+
+<!-- ================= BOTTOM: FOUR REPRESENTATIONS, ALL EXPANDABLE ================= -->
+<section class="grid grid-cols-12 gap-3 shrink-0" style="height:210px">
+  <div class="col-span-4 panel p-3 expandable" data-expand="month">
+    <h3 class="text-[11px] font-semibold uppercase tracking-wider">Admissions by Month <span class="text-stone-500 normal-case">· drill-down · click to expand</span></h3>
+    <div class="relative" style="height:158px"><canvas id="monthChart"></canvas></div>
+  </div>
+  <div class="col-span-3 panel p-3 expandable" data-expand="dept">
+    <h3 class="text-[11px] font-semibold uppercase tracking-wider">Bill by Department <span class="text-stone-500 normal-case">· roll-up</span></h3>
+    <div class="relative" style="height:158px"><canvas id="deptChart"></canvas></div>
+  </div>
+  <div class="col-span-2 panel p-3 expandable" data-expand="insurance">
+    <h3 class="text-[11px] font-semibold uppercase tracking-wider">Insurance Mix</h3>
+    <div class="relative" style="height:158px"><canvas id="insuranceChart"></canvas></div>
+  </div>
+  <div class="col-span-3 panel p-3 expandable overflow-hidden" data-expand="heatmap">
+    <h3 class="text-[11px] font-semibold uppercase tracking-wider mb-2">Heatmap · Department × City <span class="text-stone-500 normal-case">· dice view</span></h3>
+    <div id="heatmap" class="overflow-auto" style="height:158px"></div>
+  </div>
+</section>
+
+<!-- ================= EXPAND MODAL ================= -->
+<div id="modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-8" style="background:rgba(10,9,8,.82);opacity:0">
+  <div class="panel p-5 w-full max-w-5xl" style="background:#1c1915">
+    <div class="flex justify-between items-center mb-3">
+      <h3 id="modal-title" class="serif text-lg">Chart</h3>
+      <button id="modal-close" class="chip">✕ Close</button>
+    </div>
+    <div id="modal-body" class="relative" style="height:62vh;overflow:auto"></div>
+  </div>
+</div>
+
+<script>
+/* =====================================================================
+   1. CONFIG + FALLBACK SNAPSHOT
+   If Flask is running, data comes from /api/cube; otherwise the snapshot is used.
+   ===================================================================== */
+const CONFIG = {
+  apiUrl: '/api/cube',
+  colors: [0x2dd4bf,0xd9a441,0x5eead4,0xf59e0b,0x99f6e4,0xb45309,
+           0x14b8a6,0xfbbf24,0x0d9488,0xe7c873,0x67e8f9,0xa16207],
+};
+const SNAPSHOT = {"departments": [{"name": "Cardiology", "patients": 79, "bill": 8753000, "avgStay": 9.1, "admitted": 43}, {"name": "Dermatology", "patients": 79, "bill": 10398000, "avgStay": 10.9, "admitted": 38}, {"name": "ENT", "patients": 82, "bill": 10075500, "avgStay": 9.2, "admitted": 37}, {"name": "Gastroenterology", "patients": 93, "bill": 11512500, "avgStay": 9.6, "admitted": 52}, {"name": "General Medicine", "patients": 87, "bill": 11980000, "avgStay": 9.3, "admitted": 40}, {"name": "Gynecology", "patients": 41, "bill": 5247000, "avgStay": 11.3, "admitted": 19}, {"name": "Neurology", "patients": 83, "bill": 11520500, "avgStay": 9.3, "admitted": 41}, {"name": "Oncology", "patients": 77, "bill": 8564500, "avgStay": 8.6, "admitted": 41}, {"name": "Orthopedics", "patients": 87, "bill": 11492500, "avgStay": 10.1, "admitted": 46}, {"name": "Pediatrics", "patients": 12, "bill": 1490500, "avgStay": 10.3, "admitted": 6}, {"name": "Pulmonology", "patients": 80, "bill": 9934500, "avgStay": 10.6, "admitted": 37}, {"name": "Urology", "patients": 83, "bill": 11054500, "avgStay": 10.3, "admitted": 35}], "cities": ["Agra", "Chandigarh", "Faridabad", "Ghaziabad", "Gurugram", "Jaipur", "Lucknow", "Meerut", "New Delhi", "Noida"], "matrix": {"Cardiology": {"Agra": [5, 221000], "Chandigarh": [9, 1151500], "Faridabad": [10, 1257000], "Ghaziabad": [8, 731000], "Gurugram": [5, 554000], "Jaipur": [5, 323500], "Lucknow": [15, 2028000], "Meerut": [9, 887000], "New Delhi": [7, 765500], "Noida": [6, 834500]}, "Dermatology": {"Agra": [11, 1466500], "Chandigarh": [5, 563500], "Faridabad": [5, 723000], "Ghaziabad": [12, 1497000], "Gurugram": [10, 1669500], "Jaipur": [9, 1041000], "Lucknow": [8, 1162500], "Meerut": [4, 634500], "New Delhi": [6, 814000], "Noida": [9, 826500]}, "ENT": {"Agra": [5, 867500], "Chandigarh": [6, 670500], "Faridabad": [12, 1249500], "Ghaziabad": [9, 1163000], "Gurugram": [11, 1323000], "Jaipur": [11, 1422000], "Lucknow": [4, 358000], "Meerut": [7, 1049500], "New Delhi": [8, 1086500], "Noida": [9, 886000]}, "Gastroenterology": {"Agra": [9, 1224000], "Chandigarh": [12, 1777500], "Faridabad": [7, 939500], "Ghaziabad": [5, 737500], "Gurugram": [6, 415500], "Jaipur": [9, 802000], "Lucknow": [13, 1409000], "Meerut": [13, 1728500], "New Delhi": [6, 744500], "Noida": [13, 1734500]}, "General Medicine": {"Agra": [15, 2457500], "Chandigarh": [14, 2133000], "Faridabad": [10, 1299000], "Ghaziabad": [3, 286000], "Gurugram": [12, 1535000], "Jaipur": [9, 1211500], "Lucknow": [10, 1113500], "Meerut": [5, 652500], "New Delhi": [7, 1002500], "Noida": [2, 289500]}, "Gynecology": {"Agra": [5, 455000], "Chandigarh": [4, 383500], "Faridabad": [3, 511500], "Ghaziabad": [4, 356500], "Gurugram": [6, 911000], "Jaipur": [2, 231500], "Lucknow": [2, 174500], "Meerut": [5, 424500], "New Delhi": [7, 1207000], "Noida": [3, 592000]}, "Neurology": {"Agra": [10, 1690500], "Chandigarh": [12, 1244000], "Faridabad": [10, 1329500], "Ghaziabad": [9, 1300000], "Gurugram": [4, 874500], "Jaipur": [9, 1126500], "Lucknow": [10, 1519000], "Meerut": [3, 366500], "New Delhi": [10, 1149500], "Noida": [6, 920500]}, "Oncology": {"Agra": [7, 810500], "Chandigarh": [7, 758500], "Faridabad": [11, 1151000], "Ghaziabad": [7, 828000], "Gurugram": [4, 382500], "Jaipur": [19, 2446000], "Lucknow": [3, 229000], "Meerut": [12, 1315500], "New Delhi": [3, 325000], "Noida": [4, 318500]}, "Orthopedics": {"Agra": [7, 1096000], "Chandigarh": [8, 775000], "Faridabad": [11, 1419000], "Ghaziabad": [8, 896500], "Gurugram": [6, 733500], "Jaipur": [8, 1051000], "Lucknow": [15, 2308500], "Meerut": [8, 1325000], "New Delhi": [8, 917000], "Noida": [8, 971000]}, "Pediatrics": {"Agra": [1, 23500], "Chandigarh": [1, 192000], "Faridabad": [1, 72000], "Ghaziabad": [1, 45500], "Gurugram": [1, 24500], "Meerut": [1, 172500], "New Delhi": [2, 109000], "Noida": [4, 851500]}, "Pulmonology": {"Agra": [10, 1241000], "Chandigarh": [8, 1138500], "Faridabad": [7, 766000], "Ghaziabad": [12, 1179000], "Gurugram": [8, 922500], "Jaipur": [9, 1291000], "Lucknow": [3, 434500], "Meerut": [6, 951500], "New Delhi": [6, 613000], "Noida": [11, 1397500]}, "Urology": {"Agra": [10, 1241000], "Chandigarh": [11, 1348000], "Faridabad": [9, 944500], "Ghaziabad": [11, 1760500], "Gurugram": [11, 1733000], "Jaipur": [5, 815000], "Lucknow": [5, 665000], "Meerut": [8, 1067000], "New Delhi": [5, 406500], "Noida": [8, 1074000]}}, "months": ["2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11", "2026-12"], "monthly": [37, 26, 50, 42, 48, 33, 33, 36, 35, 35, 40, 31], "kpi": {"patients": 883, "bill": 112023000, "pending": 233, "pendingBill": 28231000, "admitted": 435, "avgStay": 9.8}, "insurance": [{"name": "Government Scheme", "patients": 213, "bill": 27194500}, {"name": "Insured", "patients": 232, "bill": 30456000}, {"name": "Pending Verification", "patients": 233, "bill": 28231000}, {"name": "Self-pay", "patients": 205, "bill": 26141500}], "rooms": [{"name": "General Ward", "patients": 246, "bill": 29744500}, {"name": "ICU", "patients": 191, "bill": 22767500}, {"name": "Private", "patients": 226, "bill": 30678000}, {"name": "Semi-Private", "patients": 220, "bill": 28833000}], "ageGroups": [{"name": "Child (0-12)", "patients": 122, "bill": 15872000}, {"name": "Elderly (75+)", "patients": 170, "bill": 21127000}, {"name": "Middle-Aged (35-54)", "patients": 188, "bill": 24222000}, {"name": "Senior (55-74)", "patients": 195, "bill": 24285500}, {"name": "Teen (13-17)", "patients": 57, "bill": 7339500}, {"name": "Young Adult (18-34)", "patients": 151, "bill": 19177000}], "diagnoses": [{"name": "Irritable bowel syndrome", "patients": 27, "bill": 3481500}, {"name": "Osteoarthritis", "patients": 27, "bill": 3681000}, {"name": "Sinusitis", "patients": 27, "bill": 3323000}, {"name": "UTI", "patients": 27, "bill": 3969000}, {"name": "Viral infection", "patients": 27, "bill": 4103500}, {"name": "Neuropathy", "patients": 26, "bill": 3910500}, {"name": "Bladder condition", "patients": 25, "bill": 2941000}, {"name": "COPD assessment", "patients": 24, "bill": 2359500}, {"name": "Back pain", "patients": 23, "bill": 2633500}, {"name": "Chemotherapy follow-up", "patients": 23, "bill": 2605000}]};
+
+const state = { data: SNAPSHOT, city: 'ALL', metric: 'patients',
+  autoOrbit: true, exploded: false, selected: null,
+  camTheta:.65, camPhi:.96, camRadius:13.5, targetTheta:.65, targetPhi:.96, targetRadius:13.5 };
+
+const $ = id => document.getElementById(id);
+const num = n => Math.round(n).toLocaleString('en-IN');
+const inr = n => '₹' + (n>=1e7 ? (n/1e7).toFixed(2)+' Cr' : (n/1e5).toFixed(1)+' L');
+
+function deptValue(d){
+  if(state.city==='ALL') return d[state.metric];
+  const cell=(state.data.matrix[d.name]||{})[state.city]||[0,0];
+  return state.metric==='patients'?cell[0]:state.metric==='bill'?cell[1]:d.avgStay;
+}
+const fmtVal = v => state.metric==='bill'?inr(v):state.metric==='avgStay'?v.toFixed(1)+' days':num(v)+' patients';
+
+/* =====================================================================
+   2. KPI STRIP + INSIGHTS + DIAGNOSES
+   ===================================================================== */
+function renderKpis(){
+  const k=state.data.kpi;
+  const cards=[['Total Patients',num(k.patients),'#2dd4bf'],['Total Bill',inr(k.bill),'#d9a441'],
+    ['Insurance Pending',num(k.pending)+' · '+inr(k.pendingBill),'#f59e0b'],
+    ['Admitted Now',num(k.admitted)+' · avg '+k.avgStay+'d','#fb7185']];
+  $('kpi-strip').innerHTML=cards.map(([l,v,c])=>
+    `<div class="rounded-xl px-3 py-1.5" style="background:rgba(20,18,16,.6);border-left:3px solid ${c}">
+       <div class="text-[9px] uppercase tracking-wider text-stone-400">${l}</div>
+       <div class="mono text-sm font-bold">${v}</div></div>`).join('');
+}
+function renderInsights(){
+  const d=[...state.data.departments];
+  const topBill=d.reduce((a,b)=>a.bill>b.bill?a:b), topPat=d.reduce((a,b)=>a.patients>b.patients?a:b);
+  const longStay=d.reduce((a,b)=>a.avgStay>b.avgStay?a:b), k=state.data.kpi;
+  const items=[
+    ['Highest revenue',`${topBill.name} — ${inr(topBill.bill)}`,'#d9a441'],
+    ['Highest patient load',`${topPat.name} — ${num(topPat.patients)} patients`,'#2dd4bf'],
+    ['Longest average stay',`${longStay.name} — average ${longStay.avgStay} days`,'#f59e0b'],
+    ['Revenue at risk',`${num(k.pending)} patients · ${inr(k.pendingBill)} awaiting insurance verification`,'#fb7185'],
+  ];
+  $('insights').innerHTML=items.map(([t,v,c])=>
+    `<div class="rounded-xl p-3" style="background:rgba(20,18,16,.55);border-left:3px solid ${c}">
+       <div class="text-[10px] uppercase tracking-wider text-stone-400">${t}</div>
+       <div class="text-[12px] mt-0.5">${v}</div></div>`).join('');
+  const max=state.data.diagnoses[0].patients;
+  $('diagnoses').innerHTML=state.data.diagnoses.slice(0,6).map(x=>
+    `<div><div class="flex justify-between text-[11px]"><span>${x.name}</span><span class="mono">${x.patients}</span></div>
+     <div class="h-1.5 rounded-full mt-0.5" style="background:rgba(243,237,226,.1)">
+       <div class="h-full rounded-full" style="width:${x.patients/max*100}%;background:linear-gradient(90deg,#0f766e,#2dd4bf)"></div>
+     </div></div>`).join('');
+}
+
+/* =====================================================================
+   3. THREE.JS CUBE — smooth height/opacity transitions on slice change
+   ===================================================================== */
+const container=$('scene-container');
+const scene=new THREE.Scene();
+const camera=new THREE.PerspectiveCamera(42,container.clientWidth/container.clientHeight,.1,150);
+const renderer=new THREE.WebGLRenderer({antialias:true,alpha:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+renderer.setSize(container.clientWidth,container.clientHeight);
+container.appendChild(renderer.domElement);
+scene.add(new THREE.AmbientLight(0xffffff,.65));
+const key=new THREE.DirectionalLight(0x2dd4bf,1.05);key.position.set(10,18,12);scene.add(key);
+const rim=new THREE.DirectionalLight(0xd9a441,.8);rim.position.set(-12,8,-10);scene.add(rim);
+const world=new THREE.Group();scene.add(world);
+const grid=new THREE.GridHelper(13,16,0x2dd4bf,0x3a332a);
+grid.material.opacity=.22;grid.material.transparent=true;world.add(grid);
+const ring=new THREE.Mesh(new THREE.TorusGeometry(6.6,.025,16,120),
+  new THREE.MeshBasicMaterial({color:0xd9a441,transparent:true,opacity:.3}));
+ring.rotation.x=Math.PI/2;ring.position.y=.04;world.add(ring);
+
+const POS=[[-4.2,-2.4],[-1.4,-2.4],[1.4,-2.4],[4.2,-2.4],[-4.2,0],[-1.4,0],[1.4,0],[4.2,0],[-4.2,2.4],[-1.4,2.4],[1.4,2.4],[4.2,2.4]];
+const towers=[],geo=new THREE.BoxGeometry(.95,1,.95),edges=new THREE.EdgesGeometry(geo);
+state.data.departments.forEach((dept,i)=>{
+  const color=CONFIG.colors[i%CONFIG.colors.length];
+  const mesh=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color,emissive:color,emissiveIntensity:.28,
+    roughness:.25,metalness:.25,transparent:true,opacity:.92}));
+  mesh.userData={name:dept.name};
+  mesh.add(new THREE.LineSegments(edges,new THREE.LineBasicMaterial({color:0xfff7e0,transparent:true,opacity:.25})));
+  world.add(mesh);
+  const label=document.createElement('div');label.className='tower-label';$('labels-layer').appendChild(label);
+  towers.push({dept,mesh,label,baseX:POS[i][0],baseZ:POS[i][1],h:.4,targetH:.4,targetO:.92});
+});
+function updateTowers(){
+  const vals=towers.map(t=>deptValue(t.dept)),max=Math.max(...vals,1);
+  towers.forEach((t,i)=>{t.targetH=.35+(vals[i]/max)*4.4;t.targetO=vals[i]>0?.92:.13;});
+  $('cube-subtitle').textContent=(state.city==='ALL'?'All cities (roll-up)':'Slice: '+state.city)+
+    ' · height = '+({patients:'patients',bill:'total bill',avgStay:'avg stay'}[state.metric]);
+}
+
+/* =====================================================================
+   4. CHARTS + HEATMAP (four different representations)
+   ===================================================================== */
+const tick={color:'#a89f8d',font:{family:'JetBrains Mono',size:9}};
+const gridStyle={color:'rgba(243,237,226,.07)'};
+const baseOpts={responsive:true,maintainAspectRatio:false,animation:{duration:700,easing:'easeOutQuart'},
+  plugins:{legend:{display:false}},scales:{x:{grid:{display:false},ticks:tick},y:{grid:gridStyle,ticks:tick,beginAtZero:true}}};
+let charts={};
+function chartData(kind){
+  const d=state.data;
+  if(kind==='month')return{type:'line',data:{labels:d.months,datasets:[{label:'Admissions',data:d.monthly,
+    borderColor:'#2dd4bf',backgroundColor:'rgba(45,212,191,.15)',fill:true,tension:.4,borderWidth:2,pointRadius:2}]},options:baseOpts};
+  if(kind==='dept'){const s=[...d.departments].sort((a,b)=>b.bill-a.bill);
+    return{type:'bar',data:{labels:s.map(x=>x.name),datasets:[{data:s.map(x=>Math.round(x.bill/1e5)),
+      backgroundColor:'rgba(217,164,65,.65)',borderColor:'#d9a441',borderWidth:1.5,borderRadius:5}]},
+      options:{...baseOpts,indexAxis:'y',plugins:{legend:{display:false},
+        tooltip:{callbacks:{label:c=>' ₹'+c.parsed.x+' Lakh'}}},
+        scales:{x:{grid:gridStyle,ticks:tick},y:{grid:{display:false},ticks:tick}}}};}
+  return{type:'doughnut',data:{labels:d.insurance.map(x=>x.name),datasets:[{data:d.insurance.map(x=>x.patients),
+    backgroundColor:['#2dd4bf','#d9a441','#fb7185','#a89f8d'],borderColor:'#141210',borderWidth:2}]},
+    options:{responsive:true,maintainAspectRatio:false,animation:{duration:700},
+      plugins:{legend:{position:'bottom',labels:{color:'#d8cfbc',boxWidth:9,font:{size:9}}}}}};
+}
+function initCharts(){
+  charts.month=new Chart($('monthChart'),chartData('month'));
+  charts.dept=new Chart($('deptChart'),chartData('dept'));
+  charts.insurance=new Chart($('insuranceChart'),chartData('insurance'));
+  renderHeatmap($('heatmap'),false);
+}
+function renderHeatmap(el,big){
+  const depts=state.data.departments.map(d=>d.name),cities=state.data.cities;
+  let max=1;depts.forEach(d=>cities.forEach(c=>max=Math.max(max,(state.data.matrix[d]||{})[c]?.[0]||0)));
+  const cell=v=>{const t=v/max;return `background:rgba(${Math.round(15+202*t)},${Math.round(118+46*t)},${Math.round(110-45*t)},${.25+.75*t})`};
+  el.innerHTML=`<table style="border-collapse:separate;border-spacing:2px;width:100%">
+    <tr><th></th>${cities.map(c=>`<th class="mono" style="font-size:8px;color:#a89f8d;writing-mode:vertical-rl">${c}</th>`).join('')}</tr>
+    ${depts.map(d=>`<tr><td class="text-[9px] pr-1 whitespace-nowrap">${d}</td>${cities.map(c=>{
+      const v=(state.data.matrix[d]||{})[c]?.[0]||0;
+      return `<td class="heat-cell" style="${cell(v)};${big?'font-size:12px;padding:8px 0':''}" title="${d} · ${c}: ${v} patients">${v||''}</td>`}).join('')}</tr>`).join('')}
+  </table>`;
+}
+
+/* Expand any chart into the modal (fresh chart, smooth fade) */
+const TITLES={month:'Admissions by Month — Drill-down',dept:'Total Bill by Department — Roll-up',
+  insurance:'Insurance Mix — Dice dimension',heatmap:'Heatmap — Department × City (Dice)'};
+let modalChart=null;
+document.querySelectorAll('[data-expand]').forEach(el=>el.addEventListener('click',()=>{
+  const kind=el.dataset.expand;$('modal-title').textContent=TITLES[kind];
+  const body=$('modal-body');body.innerHTML='';
+  if(kind==='heatmap')renderHeatmap(body,true);
+  else{const cv=document.createElement('canvas');body.appendChild(cv);
+    if(modalChart)modalChart.destroy();modalChart=new Chart(cv,chartData(kind));}
+  const m=$('modal');m.classList.remove('hidden');requestAnimationFrame(()=>m.style.opacity=1);
+}));
+const closeModal=()=>{const m=$('modal');m.style.opacity=0;setTimeout(()=>m.classList.add('hidden'),300);};
+$('modal-close').addEventListener('click',closeModal);
+$('modal').addEventListener('click',e=>{if(e.target.id==='modal')closeModal();});
+
+/* =====================================================================
+   5. CONTROLS
+   ===================================================================== */
+const cityOptions=['ALL',...state.data.cities];
+$('city-menu').innerHTML=cityOptions.map(c=>
+  `<button data-city="${c}" class="w-full text-left px-3 py-1.5 hover:bg-teal-900"
+     style="font-size:12px;font-family:'Inter',sans-serif;color:#f3ede2;background:transparent;border:none;cursor:pointer">
+     ${c==='ALL'?'All Cities (roll-up)':c}</button>`).join('');
+$('city-btn').addEventListener('click',e=>{e.stopPropagation();$('city-menu').classList.toggle('hidden');});
+document.addEventListener('click',()=>$('city-menu').classList.add('hidden'));
+document.querySelectorAll('#city-menu button').forEach(b=>b.addEventListener('click',()=>{
+  state.city=b.dataset.city;
+  $('city-label').textContent=b.dataset.city==='ALL'?'All Cities (roll-up)':b.dataset.city;
+  $('city-menu').classList.add('hidden');updateTowers();}));
+document.querySelectorAll('#metric-btns .chip').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('#metric-btns .chip').forEach(x=>x.classList.remove('active'));
+  b.classList.add('active');state.metric=b.dataset.metric;updateTowers();}));
+$('btn-orbit').addEventListener('click',e=>{state.autoOrbit=!state.autoOrbit;e.currentTarget.classList.toggle('active',state.autoOrbit);});
+$('btn-explode').addEventListener('click',e=>{state.exploded=!state.exploded;e.currentTarget.classList.toggle('active',state.exploded);});
+$('btn-reset').addEventListener('click',()=>{state.city='ALL';$('city-label').textContent='All Cities (roll-up)';updateTowers();});
+$('dd-close').addEventListener('click',()=>$('detail-drawer').classList.add('hidden'));
+
+/* Orbit / zoom / inspect */
+const ray=new THREE.Raycaster();let dragging=false,dragDist=0,last={x:0,y:0};
+renderer.domElement.addEventListener('pointerdown',e=>{dragging=true;dragDist=0;last={x:e.clientX,y:e.clientY};
+  state.autoOrbit=false;$('btn-orbit').classList.remove('active');});
+addEventListener('pointermove',e=>{if(!dragging)return;
+  const dx=e.clientX-last.x,dy=e.clientY-last.y;dragDist+=Math.abs(dx)+Math.abs(dy);last={x:e.clientX,y:e.clientY};
+  state.targetTheta-=dx*.008;state.targetPhi=Math.max(.22,Math.min(Math.PI/2-.04,state.targetPhi-dy*.008));});
+addEventListener('pointerup',e=>{if(dragging&&dragDist<6)inspect(e);dragging=false;});
+renderer.domElement.addEventListener('wheel',e=>{e.preventDefault();
+  state.targetRadius=Math.max(7,Math.min(22,state.targetRadius+e.deltaY*.009));},{passive:false});
+function inspect(e){
+  const r=renderer.domElement.getBoundingClientRect();
+  ray.setFromCamera(new THREE.Vector2(((e.clientX-r.left)/r.width)*2-1,-((e.clientY-r.top)/r.height)*2+1),camera);
+  const hit=ray.intersectObjects(towers.map(t=>t.mesh),false)[0];if(!hit)return;
+  const d=state.data.departments.find(x=>x.name===hit.object.userData.name);state.selected=d.name;
+  $('dd-name').textContent=d.name;
+  $('dd-body').innerHTML=[['Patients',num(d.patients)],['Total Bill',inr(d.bill)],
+    ['Avg Stay',d.avgStay+' days'],['Admitted Now',num(d.admitted)],
+    ['Slice value',fmtVal(deptValue(d))]].map(([l,v])=>
+    `<div class="flex justify-between"><span class="text-stone-400">${l}:</span><b>${v}</b></div>`).join('');
+  $('detail-drawer').classList.remove('hidden');
+}
+addEventListener('resize',()=>{camera.aspect=container.clientWidth/container.clientHeight;
+  camera.updateProjectionMatrix();renderer.setSize(container.clientWidth,container.clientHeight);});
+
+/* =====================================================================
+   6. ANIMATION LOOP — everything eases, nothing jumps
+   ===================================================================== */
+const clock=new THREE.Clock();
+function animate(){
+  requestAnimationFrame(animate);
+  const dt=Math.min(clock.getDelta(),.05);
+  if(state.autoOrbit&&!dragging)state.targetTheta+=dt*.13;
+  ['camTheta','camPhi','camRadius'].forEach((k,i)=>{
+    const t=['targetTheta','targetPhi','targetRadius'][i];state[k]+=(state[t]-state[k])*.07;});
+  camera.position.set(state.camRadius*Math.sin(state.camPhi)*Math.sin(state.camTheta),
+    state.camRadius*Math.cos(state.camPhi),state.camRadius*Math.sin(state.camPhi)*Math.cos(state.camTheta));
+  camera.lookAt(0,1.3,0);ring.rotation.z+=dt*.1;
+  const ex=state.exploded?1.35:1,w=container.clientWidth,h=container.clientHeight;
+  towers.forEach(t=>{
+    t.h+=(t.targetH-t.h)*.07;                       // smooth height
+    t.mesh.scale.y=t.h;
+    t.mesh.position.x+=((t.baseX*ex)-t.mesh.position.x)*.07;  // smooth explode
+    t.mesh.position.z+=((t.baseZ*ex)-t.mesh.position.z)*.07;
+    t.mesh.position.y=t.h/2;
+    t.mesh.material.opacity+=(t.targetO-t.mesh.material.opacity)*.07; // smooth slice fade
+    t.mesh.material.emissiveIntensity=.28+(state.selected===t.dept.name?.45:0);
+    const top=new THREE.Vector3(t.mesh.position.x,t.h+.32,t.mesh.position.z).project(camera);
+    if(top.z<1&&t.targetO>.3){t.label.style.display='block';
+      t.label.style.left=((top.x*.5+.5)*w)+'px';t.label.style.top=((-top.y*.5+.5)*h)+'px';
+      t.label.innerHTML=`<b class="text-white">${t.dept.name}</b><br><span style="color:#5eead4">${fmtVal(deptValue(t.dept))}</span>`;
+    }else t.label.style.display='none';
+  });
+  renderer.render(scene,camera);
+}
+
+/* =====================================================================
+   7. BOOT — try Flask API, fall back to snapshot
+   ===================================================================== */
+async function boot(){
+  try{
+    const res=await fetch(CONFIG.apiUrl);
+    if(res.ok){const api=await res.json();
+      state.data={...SNAPSHOT,...api};               // API wins, snapshot fills gaps
+      towers.forEach((t,i)=>t.dept=state.data.departments[i]||t.dept);
+      $('source-badge').textContent='live warehouse API';
+    }
+  }catch(e){/* snapshot mode */}
+  renderKpis();renderInsights();initCharts();updateTowers();animate();
+}
+boot();
+</script>
+</body>
+</html>

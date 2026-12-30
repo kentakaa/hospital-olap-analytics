@@ -1,0 +1,5 @@
+metabase.jar
+*.db
+plugins/
+key.txt
+__pycache__/

@@ -1,0 +1,884 @@
+Patient_ID,Patient_Name,Age,Gender,Blood_Group,Department_Category,Diagnosis,Admission_Date,Discharge_Date,Patient_Status,Consulting_Doctor,Room_Type,Bill_Amount_INR,Insurance_Status,City,Length_of_Stay_Days,Is_Discharged,Admission_Year,Admission_Month,Bill_Per_Day_INR,Age_Group,Data_Quality_Flag,Has_Quality_Flag
+PAT0839,Kavya Verma,32,Female,A+,ENT,Tonsillitis,2025-01-02,,Admitted,Dr. P. Verma,Semi-Private,194500,Self-pay,Faridabad,,False,2025,2025-01,,Young Adult (18-34),OK,False
+PAT0257,Vivaan Ali,73,Female,AB-,Orthopedics,Osteoarthritis,2025-01-02,,Admitted,Dr. D. Roy,General Ward,241000,Pending Verification,Gurugram,,False,2025,2025-01,,Senior (55-74),OK,False
+PAT0772,Neha Gupta,47,Male,A-,Oncology,Tumour evaluation,2025-01-03,2025-01-04,Discharged,Dr. K. Singh,Private,218500,Self-pay,Ghaziabad,1.0,True,2025,2025-01,218500.0,Middle-Aged (35-54),OK,False
+PAT0027,Sneha Patel,17,Male,O-,Cardiology,Chest pain,2025-01-04,,Admitted,Dr. V. Patel,General Ward,30000,Insured,Gurugram,,False,2025,2025-01,,Teen (13-17),OK,False
+PAT0531,Riya Mishra,65,Other,AB-,Pulmonology,Bronchitis,2025-01-05,2025-01-12,Discharged,Dr. T. Das,General Ward,47500,Government Scheme,Lucknow,7.0,True,2025,2025-01,6785.71,Senior (55-74),OK,False
+PAT0737,Saanvi Sharma,24,Male,A-,Neurology,Neuropathy,2025-01-06,,Admitted,Dr. T. Das,Semi-Private,23000,Self-pay,Lucknow,,False,2025,2025-01,,Young Adult (18-34),OK,False
+PAT0361,Amit Mishra,48,Male,AB+,ENT,Hearing assessment,2025-01-07,2025-01-23,Discharged,Dr. S. Khan,Private,103000,Self-pay,Meerut,16.0,True,2025,2025-01,6437.5,Middle-Aged (35-54),OK,False
+PAT0966,Ananya Kapoor,76,Female,O-,Orthopedics,Ligament injury,2025-01-08,,Admitted,Dr. A. Sharma,ICU,73500,Insured,Faridabad,,False,2025,2025-01,,Elderly (75+),OK,False
+PAT0146,Dev Reddy,18,Male,O+,Pulmonology,Pneumonia,2025-01-09,2025-01-23,Discharged,Dr. A. Sharma,ICU,14500,Self-pay,Jaipur,14.0,True,2025,2025-01,1035.71,Young Adult (18-34),OK,False
+PAT0642,Priya Verma,31,Other,O+,Oncology,Breast cancer assessment,2025-01-09,2025-01-11,Discharged,Dr. P. Verma,Semi-Private,165000,Self-pay,Faridabad,2.0,True,2025,2025-01,82500.0,Young Adult (18-34),OK,False
+PAT0187,Riya Yadav,64,Male,A-,Urology,Kidney stone,2025-01-10,2025-01-13,Discharged,Dr. P. Verma,Semi-Private,232000,Pending Verification,Ghaziabad,3.0,True,2025,2025-01,77333.33,Senior (55-74),OK,False
+PAT0297,Ira Ali,43,Male,AB+,Cardiology,Hypertension,2025-01-10,2025-01-16,Discharged,Dr. K. Singh,Private,48000,Insured,Lucknow,6.0,True,2025,2025-01,8000.0,Middle-Aged (35-54),OK,False
+PAT0671,Vikram Yadav,15,Female,O-,Cardiology,Chest pain,2025-01-11,,Admitted,Dr. T. Das,General Ward,22500,Self-pay,Chandigarh,,False,2025,2025-01,,Teen (13-17),OK,False
+PAT0940,Priya Sharma,47,Female,AB+,General Medicine,Fever,2025-01-11,2025-01-26,Discharged,Dr. R. Mehta,Private,235500,Government Scheme,Agra,15.0,True,2025,2025-01,15700.0,Middle-Aged (35-54),OK,False
+PAT0232,Priya Das,45,Other,B+,General Medicine,Fever,2025-01-12,2025-01-28,Discharged,Dr. S. Khan,Private,189000,Insured,New Delhi,16.0,True,2025,2025-01,11812.5,Middle-Aged (35-54),OK,False
+PAT0178,Karan Kumar,16,Male,B-,Dermatology,Skin infection,2025-01-16,2025-01-23,Discharged,Dr. P. Verma,Private,200000,Government Scheme,Lucknow,7.0,True,2025,2025-01,28571.43,Teen (13-17),OK,False
+PAT0399,Diya Mehta,1,Female,AB-,ENT,Sinusitis,2025-01-17,2025-01-27,Discharged,Dr. F. Ali,Private,236500,Self-pay,Faridabad,10.0,True,2025,2025-01,23650.0,Child (0-12),OK,False
+PAT0458,Myra Khan,85,Female,B+,Urology,Bladder condition,2025-01-17,2025-02-02,Discharged,Dr. T. Das,ICU,161000,Self-pay,Chandigarh,16.0,True,2025,2025-01,10062.5,Elderly (75+),OK,False
+PAT0324,Arjun Sharma,87,Other,A-,Oncology,Tumour evaluation,2025-01-18,,Admitted,Dr. F. Ali,General Ward,93000,Insured,Ghaziabad,,False,2025,2025-01,,Elderly (75+),OK,False
+PAT0944,Riya Patel,87,Male,AB-,General Medicine,Diabetes follow-up,2025-01-18,,Admitted,Dr. D. Roy,ICU,108000,Insured,Faridabad,,False,2025,2025-01,,Elderly (75+),OK,False
+PAT0617,Aarav Mehta,24,Male,B-,Pulmonology,COPD assessment,2025-01-20,2025-02-07,Discharged,Dr. R. Mehta,Private,104000,Insured,Chandigarh,18.0,True,2025,2025-01,5777.78,Young Adult (18-34),OK,False
+PAT0687,Riya Malhotra,55,Female,B+,Gastroenterology,Gastritis,2025-01-21,,Admitted,Dr. N. Gupta,ICU,120000,Government Scheme,Chandigarh,,False,2025,2025-01,,Senior (55-74),OK,False
+PAT0719,Manish Kapoor,72,Other,O-,General Medicine,Diabetes follow-up,2025-01-21,,Admitted,Dr. V. Patel,General Ward,194000,Self-pay,Faridabad,,False,2025,2025-01,,Senior (55-74),OK,False
+PAT0272,Diya Mishra,39,Male,A-,Oncology,Chemotherapy follow-up,2025-01-21,,Admitted,Dr. S. Khan,Private,191500,Pending Verification,Jaipur,,False,2025,2025-01,,Middle-Aged (35-54),OK,False
+PAT0762,Tanya Gupta,83,Female,B-,Gynecology,PCOS,2025-01-22,2025-01-23,Discharged,Dr. N. Gupta,Semi-Private,241500,Insured,New Delhi,1.0,True,2025,2025-01,241500.0,Elderly (75+),OK,False
+PAT0616,Sneha Roy,72,Female,A-,General Medicine,Viral infection,2025-01-26,,Admitted,Dr. I. Kapoor,General Ward,246500,Self-pay,Chandigarh,,False,2025,2025-01,,Senior (55-74),OK,False
+PAT0373,Nisha Singh,68,Female,AB+,Cardiology,Coronary artery disease,2025-01-27,,Admitted,Dr. R. Mehta,ICU,80500,Self-pay,Noida,,False,2025,2025-01,,Senior (55-74),OK,False
+PAT0906,Diya Bansal,27,Other,O-,Gastroenterology,Gastritis,2025-01-27,,Admitted,Dr. T. Das,Private,236500,Insured,Faridabad,,False,2025,2025-01,,Young Adult (18-34),OK,False
+PAT0120,Saanvi Reddy,7,Other,B-,Oncology,Lymphoma assessment,2025-01-28,,Admitted,Dr. R. Mehta,Private,58500,Insured,Jaipur,,False,2025,2025-01,,Child (0-12),OK,False
+PAT0562,Meera Gupta,81,Other,A+,General Medicine,Routine check-up,2025-01-29,2025-02-04,Discharged,Dr. P. Verma,Private,81500,Insured,Faridabad,6.0,True,2025,2025-01,13583.33,Elderly (75+),OK,False
+PAT0622,Reyansh Das,82,Female,A-,Gastroenterology,Gastritis,2025-01-30,,Admitted,Dr. V. Patel,Semi-Private,79000,Pending Verification,Chandigarh,,False,2025,2025-01,,Elderly (75+),OK,False
+PAT0568,Reyansh Chopra,34,Other,B-,Orthopedics,Back pain,2025-01-30,,Admitted,Dr. I. Kapoor,ICU,23000,Insured,Chandigarh,,False,2025,2025-01,,Young Adult (18-34),OK,False
+PAT0248,Myra Reddy,88,Female,B-,Gastroenterology,Gastritis,2025-01-31,,Admitted,Dr. N. Gupta,Private,115500,Self-pay,New Delhi,,False,2025,2025-01,,Elderly (75+),OK,False
+PAT0813,Nisha Mehta,66,Female,AB-,ENT,Sinusitis,2025-01-31,2025-02-17,Discharged,Dr. P. Verma,General Ward,85000,Self-pay,Noida,17.0,True,2025,2025-01,5000.0,Senior (55-74),OK,False
+PAT0456,Rahul Yadav,90,Male,O+,Dermatology,Skin infection,2025-02-01,2025-02-15,Discharged,Dr. M. Rao,ICU,141000,Self-pay,Gurugram,14.0,True,2025,2025-02,10071.43,Elderly (75+),OK,False
+PAT0141,Neha Malhotra,81,Male,O-,Urology,UTI,2025-02-01,,Admitted,Dr. D. Roy,ICU,77500,Pending Verification,Faridabad,,False,2025,2025-02,,Elderly (75+),OK,False
+PAT0439,Aditya Kumar,53,Male,AB-,General Medicine,Routine check-up,2025-02-02,,Admitted,Dr. N. Gupta,Semi-Private,135500,Government Scheme,Gurugram,,False,2025,2025-02,,Middle-Aged (35-54),OK,False
+PAT0494,Arjun Chopra,18,Male,O+,Orthopedics,Osteoarthritis,2025-02-02,2025-02-11,Discharged,Dr. K. Singh,Semi-Private,228000,Government Scheme,Meerut,9.0,True,2025,2025-02,25333.33,Young Adult (18-34),OK,False
+PAT0213,Neha Patel,29,Male,O-,Dermatology,Skin infection,2025-02-03,,Admitted,Dr. V. Patel,General Ward,148000,Insured,Ghaziabad,,False,2025,2025-02,,Young Adult (18-34),OK,False
+PAT0802,Kabir Chopra,54,Female,O+,ENT,Sinusitis,2025-02-03,,Admitted,Dr. P. Verma,ICU,244500,Insured,Jaipur,,False,2025,2025-02,,Middle-Aged (35-54),OK,False
+PAT0817,Myra Ali,76,Male,AB-,Orthopedics,Ligament injury,2025-02-04,,Admitted,Dr. A. Sharma,General Ward,47500,Government Scheme,Lucknow,,False,2025,2025-02,,Elderly (75+),OK,False
+PAT0028,Neha Bansal,75,Female,B+,Pulmonology,Asthma,2025-02-06,,Admitted,Dr. N. Gupta,Private,231500,Insured,Jaipur,,False,2025,2025-02,,Elderly (75+),OK,False
+PAT0969,Rohan Roy,32,Female,A-,General Medicine,Viral infection,2025-02-07,,Admitted,Dr. F. Ali,Semi-Private,163500,Pending Verification,Lucknow,,False,2025,2025-02,,Young Adult (18-34),OK,False
+PAT0745,Tanya Bansal,25,Female,A+,Gynecology,Endometriosis,2025-02-09,,Admitted,Dr. R. Mehta,General Ward,98500,Pending Verification,Agra,,False,2025,2025-02,,Young Adult (18-34),OK,False
+PAT0785,Kabir Ali,31,Other,A-,Gynecology,Endometriosis,2025-02-10,,Admitted,Dr. I. Kapoor,ICU,26000,Insured,Gurugram,,False,2025,2025-02,,Young Adult (18-34),OK,False
+PAT0533,Arjun Malhotra,64,Male,O-,Pulmonology,Pneumonia,2025-02-11,2025-02-22,Discharged,Dr. D. Roy,ICU,59000,Pending Verification,Ghaziabad,11.0,True,2025,2025-02,5363.64,Senior (55-74),OK,False
+PAT0846,Arjun Mishra,76,Female,AB+,Gastroenterology,Acid reflux,2025-02-11,2025-02-21,Discharged,Dr. M. Rao,Private,170500,Insured,New Delhi,10.0,True,2025,2025-02,17050.0,Elderly (75+),OK,False
+PAT0789,Manish Sharma,90,Other,B+,Urology,Kidney stone,2025-02-13,2025-02-21,Discharged,Dr. N. Gupta,ICU,42000,Pending Verification,Faridabad,8.0,True,2025,2025-02,5250.0,Elderly (75+),OK,False
+PAT0678,Diya Mishra,53,Other,A-,Oncology,Chemotherapy follow-up,2025-02-14,2025-02-21,Discharged,Dr. N. Gupta,General Ward,155000,Government Scheme,Lucknow,7.0,True,2025,2025-02,22142.86,Middle-Aged (35-54),OK,False
+PAT0004,Arjun Khan,69,Male,AB+,Dermatology,Psoriasis,2025-02-14,,Admitted,Dr. I. Kapoor,Semi-Private,181500,Insured,New Delhi,,False,2025,2025-02,,Senior (55-74),OK,False
+PAT0916,Myra Saxena,58,Female,B+,Urology,UTI,2025-02-16,,Admitted,Dr. D. Roy,General Ward,244000,Government Scheme,Gurugram,,False,2025,2025-02,,Senior (55-74),OK,False
+PAT0038,Riya Chopra,79,Female,O+,Cardiology,Coronary artery disease,2025-02-17,2025-03-05,Discharged,Dr. F. Ali,ICU,128000,Pending Verification,Noida,16.0,True,2025,2025-02,8000.0,Elderly (75+),OK,False
+PAT0128,Arjun Bansal,35,Male,O+,Oncology,Lymphoma assessment,2025-02-18,,Admitted,Dr. M. Rao,Private,49000,Pending Verification,Chandigarh,,False,2025,2025-02,,Middle-Aged (35-54),OK,False
+PAT0081,Nisha Ali,37,Female,AB-,Urology,UTI,2025-02-20,,Admitted,Dr. D. Roy,Semi-Private,160000,Government Scheme,Gurugram,,False,2025,2025-02,,Middle-Aged (35-54),OK,False
+PAT0245,Manish Sharma,34,Female,O+,Pulmonology,COPD assessment,2025-02-20,,Admitted,Dr. V. Patel,Semi-Private,25500,Pending Verification,Faridabad,,False,2025,2025-02,,Young Adult (18-34),OK,False
+PAT0756,Arjun Reddy,69,Female,AB-,Dermatology,Psoriasis,2025-02-22,2025-03-01,Discharged,Dr. R. Mehta,Private,186000,Self-pay,Lucknow,7.0,True,2025,2025-02,26571.43,Senior (55-74),OK,False
+PAT0809,Tanya Sharma,11,Female,A-,Urology,Kidney stone,2025-02-22,,Admitted,Dr. T. Das,General Ward,28500,Self-pay,Ghaziabad,,False,2025,2025-02,,Child (0-12),OK,False
+PAT0362,Neha Kapoor,62,Female,AB-,Orthopedics,Ligament injury,2025-02-25,,Admitted,Dr. D. Roy,Semi-Private,118500,Insured,Agra,,False,2025,2025-02,,Senior (55-74),OK,False
+PAT0305,Neha Ali,43,Other,O-,Oncology,Breast cancer assessment,2025-02-25,2025-03-12,Discharged,Dr. F. Ali,ICU,30500,Insured,Noida,15.0,True,2025,2025-02,2033.33,Middle-Aged (35-54),OK,False
+PAT0408,Aarav Singh,37,Male,AB+,General Medicine,Routine check-up,2025-02-25,2025-03-02,Discharged,Dr. T. Das,General Ward,86000,Self-pay,Agra,5.0,True,2025,2025-02,17200.0,Middle-Aged (35-54),OK,False
+PAT0774,Manish Patel,62,Other,A+,Oncology,Chemotherapy follow-up,2025-02-25,2025-02-28,Discharged,Dr. K. Singh,Semi-Private,21500,Self-pay,Faridabad,3.0,True,2025,2025-02,7166.67,Senior (55-74),OK,False
+PAT0713,Sneha Saxena,59,Female,B+,ENT,Hearing assessment,2025-02-25,,Admitted,Dr. F. Ali,ICU,76000,Self-pay,Noida,,False,2025,2025-02,,Senior (55-74),OK,False
+PAT0252,Tanya Patel,46,Female,B-,Pulmonology,Pneumonia,2025-02-27,2025-03-12,Discharged,Dr. F. Ali,Private,235000,Insured,Jaipur,13.0,True,2025,2025-02,18076.92,Middle-Aged (35-54),OK,False
+PAT0110,Aditya Khan,37,Other,O+,Cardiology,Chest pain,2025-02-28,,Admitted,Dr. I. Kapoor,General Ward,116500,Self-pay,Jaipur,,False,2025,2025-02,,Middle-Aged (35-54),OK,False
+PAT0884,Karan Malhotra,50,Other,O-,General Medicine,Routine check-up,2025-02-28,2025-03-18,Discharged,Dr. I. Kapoor,Private,43000,Pending Verification,Chandigarh,18.0,True,2025,2025-02,2388.89,Middle-Aged (35-54),OK,False
+PAT0620,Arjun Gupta,50,Male,O+,Cardiology,Arrhythmia,2025-03-01,,Admitted,Dr. N. Gupta,ICU,242500,Insured,New Delhi,,False,2025,2025-03,,Middle-Aged (35-54),OK,False
+PAT0876,Rahul Kumar,12,Female,O+,Gynecology,PCOS,2025-03-01,2025-03-09,Discharged,Dr. A. Sharma,Semi-Private,209500,Insured,Faridabad,8.0,True,2025,2025-03,26187.5,Child (0-12),OK,False
+PAT0142,Kavya Mehta,54,Male,AB-,General Medicine,Viral infection,2025-03-03,2025-03-18,Discharged,Dr. K. Singh,Private,189000,Government Scheme,Lucknow,15.0,True,2025,2025-03,12600.0,Middle-Aged (35-54),OK,False
+PAT0998,Rahul Mishra,32,Other,O-,Dermatology,Eczema,2025-03-04,2025-03-12,Discharged,Dr. V. Patel,General Ward,83000,Insured,Noida,8.0,True,2025,2025-03,10375.0,Young Adult (18-34),OK,False
+PAT0394,Karan Reddy,72,Male,A+,Urology,Prostate assessment,2025-03-04,,Admitted,Dr. V. Patel,General Ward,189000,Insured,Ghaziabad,,False,2025,2025-03,,Senior (55-74),OK,False
+PAT0609,Kavya Chopra,17,Female,A-,Neurology,Stroke assessment,2025-03-05,,Admitted,Dr. D. Roy,ICU,152000,Pending Verification,Ghaziabad,,False,2025,2025-03,,Teen (13-17),OK,False
+PAT0933,Neha Reddy,82,Female,A+,Orthopedics,Osteoarthritis,2025-03-10,,Admitted,Dr. N. Gupta,Private,211500,Pending Verification,Meerut,,False,2025,2025-03,,Elderly (75+),OK,False
+PAT0932,Kabir Singh,90,Female,O-,Gastroenterology,Gallstones,2025-03-10,2025-03-20,Discharged,Dr. R. Mehta,General Ward,161000,Pending Verification,Meerut,10.0,True,2025,2025-03,16100.0,Elderly (75+),OK,False
+PAT0392,Riya Mehta,23,Female,A-,Urology,Bladder condition,2025-03-10,2025-03-15,Discharged,Dr. P. Verma,General Ward,9500,Pending Verification,Chandigarh,5.0,True,2025,2025-03,1900.0,Young Adult (18-34),OK,False
+PAT0109,Sneha Das,57,Male,A+,Gastroenterology,Gallstones,2025-03-11,,Admitted,Dr. V. Patel,General Ward,80500,Pending Verification,Chandigarh,,False,2025,2025-03,,Senior (55-74),OK,False
+PAT0022,Dev Kumar,16,Other,A+,ENT,Sinusitis,2025-03-11,2025-03-24,Discharged,Dr. M. Rao,Private,240500,Government Scheme,Noida,13.0,True,2025,2025-03,18500.0,Teen (13-17),OK,False
+PAT0169,Diya Patel,5,Male,B+,Cardiology,Chest pain,2025-03-12,,Admitted,Dr. K. Singh,ICU,116000,Pending Verification,Lucknow,,False,2025,2025-03,,Child (0-12),OK,False
+PAT0684,Ishaan Gupta,82,Female,A-,Gastroenterology,Gastritis,2025-03-13,2025-03-15,Discharged,Dr. I. Kapoor,Semi-Private,61500,Insured,Lucknow,2.0,True,2025,2025-03,30750.0,Elderly (75+),OK,False
+PAT0787,Kavya Chopra,34,Male,B+,Neurology,Migraine,2025-03-14,2025-03-29,Discharged,Dr. I. Kapoor,ICU,11500,Government Scheme,Ghaziabad,15.0,True,2025,2025-03,766.67,Young Adult (18-34),OK,False
+PAT0761,Meera Jain,32,Other,A-,Orthopedics,Osteoarthritis,2025-03-15,,Admitted,Dr. F. Ali,General Ward,155500,Insured,Lucknow,,False,2025,2025-03,,Young Adult (18-34),OK,False
+PAT0820,Nisha Yadav,88,Male,AB-,Urology,UTI,2025-03-18,,Admitted,Dr. P. Verma,General Ward,206500,Pending Verification,Chandigarh,,False,2025,2025-03,,Elderly (75+),OK,False
+PAT0188,Rahul Verma,70,Other,B+,Cardiology,Arrhythmia,2025-03-18,,Admitted,Dr. A. Sharma,Semi-Private,151500,Self-pay,Lucknow,,False,2025,2025-03,,Senior (55-74),OK,False
+PAT0473,Nisha Yadav,36,Male,AB+,Urology,UTI,2025-03-19,,Admitted,Dr. R. Mehta,Private,200000,Insured,Lucknow,,False,2025,2025-03,,Middle-Aged (35-54),OK,False
+PAT0811,Dev Chopra,49,Male,B+,Urology,UTI,2025-03-20,2025-04-03,Discharged,Dr. N. Gupta,General Ward,232500,Self-pay,Meerut,14.0,True,2025,2025-03,16607.14,Middle-Aged (35-54),OK,False
+PAT0891,Rahul Bansal,42,Male,A-,Pulmonology,COPD assessment,2025-03-21,2025-03-28,Discharged,Dr. N. Gupta,Semi-Private,7500,Government Scheme,Meerut,7.0,True,2025,2025-03,1071.43,Middle-Aged (35-54),OK,False
+PAT0258,Rohan Khan,41,Other,AB-,Oncology,Lymphoma assessment,2025-03-21,2025-04-02,Discharged,Dr. A. Sharma,Private,55000,Self-pay,Faridabad,12.0,True,2025,2025-03,4583.33,Middle-Aged (35-54),OK,False
+PAT0894,Priya Roy,73,Other,O+,Urology,Kidney stone,2025-03-22,2025-03-30,Discharged,Dr. V. Patel,General Ward,156500,Pending Verification,Agra,8.0,True,2025,2025-03,19562.5,Senior (55-74),OK,False
+PAT0156,Sneha Mishra,57,Male,B-,General Medicine,Viral infection,2025-03-22,,Admitted,Dr. V. Patel,Private,240000,Government Scheme,Gurugram,,False,2025,2025-03,,Senior (55-74),OK,False
+PAT0681,Kavya Mehta,48,Male,B+,ENT,Hearing assessment,2025-03-23,2025-03-28,Discharged,Dr. P. Verma,General Ward,62000,Pending Verification,Jaipur,5.0,True,2025,2025-03,12400.0,Middle-Aged (35-54),OK,False
+PAT0848,Vivaan Reddy,29,Male,B-,ENT,Hearing assessment,2025-03-24,,Admitted,Dr. M. Rao,ICU,249000,Insured,Ghaziabad,,False,2025,2025-03,,Young Adult (18-34),OK,False
+PAT0464,Riya Das,10,Male,B+,Gastroenterology,Gallstones,2025-03-26,2025-04-12,Discharged,Dr. N. Gupta,Private,5000,Insured,Meerut,17.0,True,2025,2025-03,294.12,Child (0-12),OK,False
+PAT0943,Vivaan Verma,16,Male,AB-,Orthopedics,Fracture,2025-03-26,,Admitted,Dr. V. Patel,Private,219500,Self-pay,Meerut,,False,2025,2025-03,,Teen (13-17),OK,False
+PAT0602,Saanvi Bansal,41,Female,A+,Neurology,Neuropathy,2025-03-28,,Admitted,Dr. A. Sharma,Semi-Private,232500,Insured,Agra,,False,2025,2025-03,,Middle-Aged (35-54),OK,False
+PAT0037,Pooja Ali,66,Other,AB-,Urology,Kidney stone,2025-03-28,,Admitted,Dr. P. Verma,Private,59000,Self-pay,Gurugram,,False,2025,2025-03,,Senior (55-74),OK,False
+PAT0850,Tanya Chopra,73,Other,B+,Dermatology,Skin infection,2025-03-29,,Admitted,Dr. M. Rao,General Ward,36500,Pending Verification,Jaipur,,False,2025,2025-03,,Senior (55-74),OK,False
+PAT0697,Ananya Yadav,16,Female,A+,Dermatology,Acne,2025-03-29,,Admitted,Dr. T. Das,ICU,173500,Insured,New Delhi,,False,2025,2025-03,,Teen (13-17),OK,False
+PAT0781,Vivaan Khan,6,Male,AB+,Dermatology,Eczema,2025-03-29,2025-04-14,Discharged,Dr. K. Singh,Private,246500,Pending Verification,Agra,16.0,True,2025,2025-03,15406.25,Child (0-12),OK,False
+PAT0327,Karan Reddy,27,Other,B-,Pulmonology,COPD assessment,2025-03-29,,Admitted,Dr. D. Roy,Semi-Private,42500,Self-pay,Noida,,False,2025,2025-03,,Young Adult (18-34),OK,False
+PAT0947,Sneha Patel,76,Female,A+,General Medicine,Viral infection,2025-03-30,2025-04-10,Discharged,Dr. D. Roy,Private,119000,Insured,Noida,11.0,True,2025,2025-03,10818.18,Elderly (75+),OK,False
+PAT0825,Aarav Verma,69,Other,AB+,Orthopedics,Fracture,2025-04-01,2025-04-13,Discharged,Dr. R. Mehta,General Ward,243500,Government Scheme,Faridabad,12.0,True,2025,2025-04,20291.67,Senior (55-74),OK,False
+PAT0707,Tanya Singh,76,Female,AB-,Neurology,Epilepsy,2025-04-02,,Admitted,Dr. K. Singh,ICU,149000,Insured,Ghaziabad,,False,2025,2025-04,,Elderly (75+),OK,False
+PAT0145,Meera Mehta,65,Female,AB-,Cardiology,Hypertension,2025-04-03,,Admitted,Dr. A. Sharma,Private,128000,Pending Verification,Ghaziabad,,False,2025,2025-04,,Senior (55-74),OK,False
+PAT0089,Simran Kumar,7,Male,B+,Gastroenterology,Gastritis,2025-04-04,2025-04-05,Discharged,Dr. R. Mehta,Semi-Private,151500,Self-pay,Noida,1.0,True,2025,2025-04,151500.0,Child (0-12),OK,False
+PAT0096,Arjun Reddy,56,Other,B+,Neurology,Migraine,2025-04-04,2025-04-07,Discharged,Dr. I. Kapoor,Private,173000,Insured,Lucknow,3.0,True,2025,2025-04,57666.67,Senior (55-74),OK,False
+PAT0177,Saanvi Ali,35,Other,A+,Oncology,Tumour evaluation,2025-04-05,2025-04-07,Discharged,Dr. P. Verma,Semi-Private,124000,Self-pay,Jaipur,2.0,True,2025,2025-04,62000.0,Middle-Aged (35-54),OK,False
+PAT0548,Aditya Kapoor,35,Other,O-,ENT,Hearing assessment,2025-04-05,2025-04-16,Discharged,Dr. P. Verma,Private,205000,Insured,Ghaziabad,11.0,True,2025,2025-04,18636.36,Middle-Aged (35-54),OK,False
+PAT0513,Amit Mehta,8,Other,B-,Oncology,Breast cancer assessment,2025-04-05,,Admitted,Dr. P. Verma,General Ward,22500,Pending Verification,Faridabad,,False,2025,2025-04,,Child (0-12),OK,False
+PAT0807,Sneha Gupta,2,Other,A+,Neurology,Migraine,2025-04-06,2025-04-20,Discharged,Dr. I. Kapoor,ICU,7500,Self-pay,Chandigarh,14.0,True,2025,2025-04,535.71,Child (0-12),OK,False
+PAT0217,Ananya Gupta,8,Other,B+,Urology,UTI,2025-04-08,2025-04-22,Discharged,Dr. S. Khan,Private,213500,Self-pay,Lucknow,14.0,True,2025,2025-04,15250.0,Child (0-12),OK,False
+PAT0728,Rahul Roy,90,Male,AB+,Gastroenterology,Acid reflux,2025-04-08,,Admitted,Dr. A. Sharma,Semi-Private,82500,Pending Verification,Gurugram,,False,2025,2025-04,,Elderly (75+),OK,False
+PAT0082,Vivaan Reddy,57,Other,B+,Urology,Kidney stone,2025-04-10,2025-04-20,Discharged,Dr. N. Gupta,Private,192500,Pending Verification,Gurugram,10.0,True,2025,2025-04,19250.0,Senior (55-74),OK,False
+PAT0483,Rohan Khan,79,Other,A-,Dermatology,Eczema,2025-04-10,,Admitted,Dr. T. Das,Semi-Private,17500,Self-pay,Lucknow,,False,2025,2025-04,,Elderly (75+),OK,False
+PAT0700,Saanvi Gupta,90,Other,A+,Oncology,Tumour evaluation,2025-04-13,2025-04-28,Discharged,Dr. V. Patel,Private,244500,Self-pay,Jaipur,15.0,True,2025,2025-04,16300.0,Elderly (75+),OK,False
+PAT0270,Dev Bansal,69,Male,AB+,ENT,Hearing assessment,2025-04-14,,Admitted,Dr. D. Roy,ICU,147500,Pending Verification,New Delhi,,False,2025,2025-04,,Senior (55-74),OK,False
+PAT0262,Kabir Roy,27,Male,AB+,Cardiology,Arrhythmia,2025-04-14,,Admitted,Dr. N. Gupta,Semi-Private,26000,Insured,Lucknow,,False,2025,2025-04,,Young Adult (18-34),OK,False
+PAT0893,Vikram Kapoor,66,Other,AB-,Cardiology,Coronary artery disease,2025-04-19,2025-04-30,Discharged,Dr. M. Rao,General Ward,169500,Self-pay,Lucknow,11.0,True,2025,2025-04,15409.09,Senior (55-74),OK,False
+PAT0598,Priya Patel,6,Female,A-,Neurology,Epilepsy,2025-04-19,2025-05-07,Discharged,Dr. K. Singh,Semi-Private,187500,Government Scheme,Chandigarh,18.0,True,2025,2025-04,10416.67,Child (0-12),OK,False
+PAT0924,Rahul Jain,29,Female,B-,Pulmonology,COPD assessment,2025-04-21,,Admitted,Dr. K. Singh,ICU,145500,Insured,Ghaziabad,,False,2025,2025-04,,Young Adult (18-34),OK,False
+PAT0584,Arjun Saxena,53,Male,AB+,Pulmonology,Pneumonia,2025-04-21,,Admitted,Dr. N. Gupta,General Ward,198000,Insured,Faridabad,,False,2025,2025-04,,Middle-Aged (35-54),OK,False
+PAT0332,Riya Roy,36,Female,B-,Pulmonology,Pneumonia,2025-04-22,2025-04-25,Discharged,Dr. F. Ali,General Ward,187500,Insured,New Delhi,3.0,True,2025,2025-04,62500.0,Middle-Aged (35-54),OK,False
+PAT0739,Manish Patel,85,Male,B+,Dermatology,Psoriasis,2025-04-22,,Admitted,Dr. F. Ali,ICU,2500,Government Scheme,Noida,,False,2025,2025-04,,Elderly (75+),OK,False
+PAT0766,Ira Ali,37,Female,AB-,Orthopedics,Fracture,2025-04-23,2025-04-27,Discharged,Dr. K. Singh,General Ward,230500,Insured,Meerut,4.0,True,2025,2025-04,57625.0,Middle-Aged (35-54),OK,False
+PAT0871,Sneha Verma,34,Female,AB-,General Medicine,Routine check-up,2025-04-24,,Admitted,Dr. N. Gupta,Semi-Private,87000,Insured,Gurugram,,False,2025,2025-04,,Young Adult (18-34),OK,False
+PAT0102,Pooja Mishra,87,Other,AB+,Gynecology,PCOS,2025-04-24,,Admitted,Dr. P. Verma,ICU,154500,Insured,New Delhi,,False,2025,2025-04,,Elderly (75+),OK,False
+PAT0001,Reyansh Singh,32,Female,A-,Urology,Bladder condition,2025-04-25,2025-05-04,Discharged,Dr. A. Sharma,General Ward,25000,Self-pay,Noida,9.0,True,2025,2025-04,2777.78,Young Adult (18-34),OK,False
+PAT0300,Vivaan Das,57,Female,AB-,Gastroenterology,Acid reflux,2025-04-26,,Admitted,Dr. F. Ali,Semi-Private,246000,Government Scheme,Agra,,False,2025,2025-04,,Senior (55-74),OK,False
+PAT0512,Ishaan Roy,6,Other,A-,General Medicine,Fever,2025-04-26,,Admitted,Dr. A. Sharma,ICU,159500,Self-pay,Chandigarh,,False,2025,2025-04,,Child (0-12),OK,False
+PAT0575,Aditya Malhotra,45,Female,B+,Gastroenterology,Gastritis,2025-04-26,2025-04-30,Discharged,Dr. F. Ali,Private,145500,Self-pay,Meerut,4.0,True,2025,2025-04,36375.0,Middle-Aged (35-54),OK,False
+PAT0704,Neha Kumar,85,Female,B-,Gastroenterology,Gastritis,2025-04-29,,Admitted,Dr. D. Roy,General Ward,28500,Pending Verification,New Delhi,,False,2025,2025-04,,Elderly (75+),OK,False
+PAT0896,Ira Reddy,53,Female,A-,General Medicine,Fever,2025-04-29,2025-05-14,Discharged,Dr. D. Roy,ICU,156000,Self-pay,Chandigarh,15.0,True,2025,2025-04,10400.0,Middle-Aged (35-54),OK,False
+PAT0204,Aadhya Mehta,40,Male,O-,Neurology,Stroke assessment,2025-04-29,2025-05-11,Discharged,Dr. T. Das,General Ward,113500,Pending Verification,Jaipur,12.0,True,2025,2025-04,9458.33,Middle-Aged (35-54),OK,False
+PAT0999,Kavya Singh,11,Female,B-,Gastroenterology,Irritable bowel syndrome,2025-04-30,,Admitted,Dr. N. Gupta,General Ward,150000,Pending Verification,Faridabad,,False,2025,2025-04,,Child (0-12),OK,False
+PAT0972,Amit Roy,39,Other,B-,Gynecology,PCOS,2025-04-30,2025-05-09,Discharged,Dr. K. Singh,ICU,56500,Pending Verification,Ghaziabad,9.0,True,2025,2025-04,6277.78,Middle-Aged (35-54),OK,False
+PAT0572,Ishaan Das,6,Male,AB-,Dermatology,Skin infection,2025-04-30,,Admitted,Dr. N. Gupta,Private,158000,Government Scheme,Agra,,False,2025,2025-04,,Child (0-12),OK,False
+PAT0215,Vikram Ali,76,Male,O+,Gastroenterology,Gastritis,2025-05-01,2025-05-08,Discharged,Dr. I. Kapoor,Semi-Private,202000,Self-pay,Noida,7.0,True,2025,2025-05,28857.14,Elderly (75+),OK,False
+PAT0752,Kavya Kapoor,9,Male,A+,Urology,UTI,2025-05-01,,Admitted,Dr. I. Kapoor,Private,179500,Self-pay,Ghaziabad,,False,2025,2025-05,,Child (0-12),OK,False
+PAT0347,Kabir Yadav,84,Other,O+,Pulmonology,Pneumonia,2025-05-01,2025-05-14,Discharged,Dr. R. Mehta,Semi-Private,110500,Government Scheme,Ghaziabad,13.0,True,2025,2025-05,8500.0,Elderly (75+),OK,False
+PAT0656,Neha Yadav,5,Female,B-,Neurology,Stroke assessment,2025-05-02,2025-05-14,Discharged,Dr. N. Gupta,Private,192000,Government Scheme,Noida,12.0,True,2025,2025-05,16000.0,Child (0-12),OK,False
+PAT0434,Simran Mehta,81,Female,O+,Cardiology,Chest pain,2025-05-02,2025-05-17,Discharged,Dr. A. Sharma,Private,91000,Self-pay,New Delhi,15.0,True,2025,2025-05,6066.67,Elderly (75+),OK,False
+PAT0164,Rohan Kapoor,40,Male,AB+,Urology,Kidney stone,2025-05-02,,Admitted,Dr. D. Roy,Private,95500,Self-pay,Noida,,False,2025,2025-05,,Middle-Aged (35-54),OK,False
+PAT0717,Kavya Kapoor,16,Other,B-,Cardiology,Hypertension,2025-05-03,2025-05-06,Discharged,Dr. I. Kapoor,ICU,71500,Insured,Meerut,3.0,True,2025,2025-05,23833.33,Teen (13-17),OK,False
+PAT0056,Karan Patel,16,Other,B-,Pediatrics,Asthma,2025-05-04,2025-05-15,Discharged,Dr. F. Ali,ICU,72000,Government Scheme,Faridabad,11.0,True,2025,2025-05,6545.45,Teen (13-17),OK,False
+PAT0485,Nisha Patel,19,Male,AB-,Neurology,Epilepsy,2025-05-04,,Admitted,Dr. T. Das,Semi-Private,238000,Insured,Gurugram,,False,2025,2025-05,,Young Adult (18-34),OK,False
+PAT0246,Ishaan Jain,29,Female,AB-,Orthopedics,Fracture,2025-05-05,2025-05-07,Discharged,Dr. I. Kapoor,Private,236000,Insured,New Delhi,2.0,True,2025,2025-05,118000.0,Young Adult (18-34),OK,False
+PAT0878,Neha Mishra,33,Female,AB-,Urology,UTI,2025-05-06,2025-05-09,Discharged,Dr. T. Das,Private,242500,Government Scheme,Agra,3.0,True,2025,2025-05,80833.33,Young Adult (18-34),OK,False
+PAT0979,Kabir Saxena,28,Female,AB+,ENT,Ear infection,2025-05-07,2025-05-20,Discharged,Dr. S. Khan,ICU,142000,Pending Verification,Jaipur,13.0,True,2025,2025-05,10923.08,Young Adult (18-34),OK,False
+PAT0221,Aarav Mehta,59,Male,B+,Cardiology,Arrhythmia,2025-05-08,2025-05-23,Discharged,Dr. S. Khan,Private,25000,Government Scheme,Ghaziabad,15.0,True,2025,2025-05,1666.67,Senior (55-74),OK,False
+PAT0637,Saanvi Khan,5,Male,B+,ENT,Sinusitis,2025-05-08,2025-05-10,Discharged,Dr. T. Das,General Ward,78500,Pending Verification,Faridabad,2.0,True,2025,2025-05,39250.0,Child (0-12),OK,False
+PAT0588,Arjun Mehta,25,Female,A+,Neurology,Epilepsy,2025-05-09,2025-05-10,Discharged,Dr. T. Das,Semi-Private,167500,Self-pay,Lucknow,1.0,True,2025,2025-05,167500.0,Young Adult (18-34),OK,False
+PAT0875,Myra Gupta,90,Other,A-,General Medicine,Routine check-up,2025-05-09,,Admitted,Dr. R. Mehta,Private,91500,Self-pay,Jaipur,,False,2025,2025-05,,Elderly (75+),OK,False
+PAT0268,Pooja Mehta,11,Male,B+,Pediatrics,Gastroenteritis,2025-05-10,2025-05-24,Discharged,Dr. K. Singh,General Ward,23500,Pending Verification,Agra,14.0,True,2025,2025-05,1678.57,Child (0-12),OK,False
+PAT0877,Diya Yadav,24,Female,AB-,Cardiology,Coronary artery disease,2025-05-10,,Admitted,Dr. N. Gupta,Semi-Private,156500,Pending Verification,Chandigarh,,False,2025,2025-05,,Young Adult (18-34),OK,False
+PAT0742,Aarav Kumar,65,Other,A+,Cardiology,Arrhythmia,2025-05-10,2025-05-22,Discharged,Dr. M. Rao,General Ward,112500,Pending Verification,Ghaziabad,12.0,True,2025,2025-05,9375.0,Senior (55-74),OK,False
+PAT0869,Arjun Kumar,13,Male,A+,Neurology,Stroke assessment,2025-05-11,,Admitted,Dr. A. Sharma,Semi-Private,211500,Government Scheme,Ghaziabad,,False,2025,2025-05,,Teen (13-17),OK,False
+PAT0138,Priya Singh,56,Female,B+,Oncology,Breast cancer assessment,2025-05-12,2025-05-17,Discharged,Dr. S. Khan,Semi-Private,84000,Self-pay,Jaipur,5.0,True,2025,2025-05,16800.0,Senior (55-74),OK,False
+PAT0750,Tanya Mehta,76,Other,B-,Neurology,Neuropathy,2025-05-14,2025-05-16,Discharged,Dr. R. Mehta,General Ward,242500,Government Scheme,Ghaziabad,2.0,True,2025,2025-05,121250.0,Elderly (75+),OK,False
+PAT0116,Rohan Ali,20,Female,B+,ENT,Hearing assessment,2025-05-15,,Admitted,Dr. A. Sharma,ICU,94500,Self-pay,Chandigarh,,False,2025,2025-05,,Young Adult (18-34),OK,False
+PAT0223,Meera Sharma,88,Female,AB-,Neurology,Migraine,2025-05-16,2025-06-02,Discharged,Dr. M. Rao,Semi-Private,123500,Insured,Noida,17.0,True,2025,2025-05,7264.71,Elderly (75+),OK,False
+PAT0388,Kavya Chopra,6,Other,AB+,General Medicine,Routine check-up,2025-05-18,,Admitted,Dr. P. Verma,Semi-Private,140500,Government Scheme,Jaipur,,False,2025,2025-05,,Child (0-12),OK,False
+PAT0274,Dev Verma,25,Female,B-,Gynecology,PCOS,2025-05-19,2025-05-25,Discharged,Dr. T. Das,General Ward,236500,Government Scheme,Noida,6.0,True,2025,2025-05,39416.67,Young Adult (18-34),OK,False
+PAT0071,Aadhya Das,54,Other,A+,Pulmonology,Pneumonia,2025-05-20,2025-05-29,Discharged,Dr. F. Ali,Private,215500,Pending Verification,Gurugram,9.0,True,2025,2025-05,23944.44,Middle-Aged (35-54),OK,False
+PAT0158,Myra Mishra,21,Other,O-,Urology,UTI,2025-05-21,2025-06-08,Discharged,Dr. N. Gupta,Private,74500,Insured,Faridabad,18.0,True,2025,2025-05,4138.89,Young Adult (18-34),OK,False
+PAT0847,Simran Roy,37,Other,B+,Dermatology,Eczema,2025-05-22,,Admitted,Dr. F. Ali,Private,38000,Self-pay,Lucknow,,False,2025,2025-05,,Middle-Aged (35-54),OK,False
+PAT0042,Vikram Mehta,50,Female,A-,Neurology,Neuropathy,2025-05-22,2025-05-30,Discharged,Dr. M. Rao,Private,140000,Pending Verification,Lucknow,8.0,True,2025,2025-05,17500.0,Middle-Aged (35-54),OK,False
+PAT0860,Ananya Patel,59,Female,AB-,Oncology,Chemotherapy follow-up,2025-05-23,,Admitted,Dr. K. Singh,ICU,132500,Insured,Gurugram,,False,2025,2025-05,,Senior (55-74),OK,False
+PAT0457,Manish Bansal,50,Male,B+,Gastroenterology,Gallstones,2025-05-23,2025-06-10,Discharged,Dr. D. Roy,Semi-Private,35500,Insured,Faridabad,18.0,True,2025,2025-05,1972.22,Middle-Aged (35-54),OK,False
+PAT0182,Tanya Verma,24,Other,A+,Orthopedics,Fracture,2025-05-24,,Admitted,Dr. D. Roy,General Ward,197000,Insured,Lucknow,,False,2025,2025-05,,Young Adult (18-34),OK,False
+PAT0990,Aarav Reddy,37,Female,AB-,Cardiology,Arrhythmia,2025-05-24,2025-06-10,Discharged,Dr. N. Gupta,Semi-Private,146500,Government Scheme,Chandigarh,17.0,True,2025,2025-05,8617.65,Middle-Aged (35-54),OK,False
+PAT0867,Rahul Khan,53,Other,AB-,Cardiology,Coronary artery disease,2025-05-24,2025-06-05,Discharged,Dr. D. Roy,ICU,50000,Self-pay,Meerut,12.0,True,2025,2025-05,4166.67,Middle-Aged (35-54),OK,False
+PAT0555,Karan Singh,74,Other,AB+,General Medicine,Routine check-up,2025-05-24,2025-05-28,Discharged,Dr. R. Mehta,Semi-Private,155000,Insured,Jaipur,4.0,True,2025,2025-05,38750.0,Senior (55-74),OK,False
+PAT0852,Rahul Reddy,32,Other,B+,Neurology,Stroke assessment,2025-05-24,,Admitted,Dr. A. Sharma,ICU,33500,Pending Verification,New Delhi,,False,2025,2025-05,,Young Adult (18-34),OK,False
+PAT0957,Saanvi Chopra,59,Female,A+,Dermatology,Acne,2025-05-25,,Admitted,Dr. P. Verma,Semi-Private,78500,Government Scheme,Faridabad,,False,2025,2025-05,,Senior (55-74),OK,False
+PAT0084,Ira Jain,72,Female,A+,Neurology,Stroke assessment,2025-05-25,2025-06-07,Discharged,Dr. V. Patel,General Ward,117500,Government Scheme,Ghaziabad,13.0,True,2025,2025-05,9038.46,Senior (55-74),OK,False
+PAT0210,Amit Saxena,54,Female,O+,General Medicine,Routine check-up,2025-05-25,,Admitted,Dr. S. Khan,ICU,164000,Self-pay,Agra,,False,2025,2025-05,,Middle-Aged (35-54),OK,False
+PAT0838,Aadhya Patel,55,Female,AB+,Gastroenterology,Acid reflux,2025-05-26,2025-06-11,Discharged,Dr. S. Khan,General Ward,153500,Government Scheme,Chandigarh,16.0,True,2025,2025-05,9593.75,Senior (55-74),OK,False
+PAT0218,Myra Chopra,81,Male,A-,Gastroenterology,Acid reflux,2025-05-26,,Admitted,Dr. M. Rao,Private,179000,Government Scheme,Chandigarh,,False,2025,2025-05,,Elderly (75+),OK,False
+PAT0148,Priya Verma,52,Female,A+,Oncology,Chemotherapy follow-up,2025-05-28,2025-06-14,Discharged,Dr. F. Ali,Private,207000,Pending Verification,Agra,17.0,True,2025,2025-05,12176.47,Middle-Aged (35-54),OK,False
+PAT0925,Rohan Mishra,72,Female,B-,Oncology,Tumour evaluation,2025-05-28,2025-06-01,Discharged,Dr. S. Khan,ICU,159000,Pending Verification,Agra,4.0,True,2025,2025-05,39750.0,Senior (55-74),OK,False
+PAT0773,Kabir Verma,32,Female,B+,Gastroenterology,Acid reflux,2025-05-28,,Admitted,Dr. F. Ali,Semi-Private,98000,Insured,Lucknow,,False,2025,2025-05,,Young Adult (18-34),OK,False
+PAT0090,Ishaan Das,19,Other,B+,Oncology,Tumour evaluation,2025-06-01,2025-06-10,Discharged,Dr. D. Roy,General Ward,35000,Insured,Jaipur,9.0,True,2025,2025-06,3888.89,Young Adult (18-34),OK,False
+PAT0505,Riya Kapoor,20,Female,A+,General Medicine,Fever,2025-06-01,,Admitted,Dr. M. Rao,Semi-Private,122500,Government Scheme,Lucknow,,False,2025,2025-06,,Young Adult (18-34),OK,False
+PAT0551,Nisha Bansal,88,Male,O+,Gastroenterology,Gallstones,2025-06-01,2025-06-06,Discharged,Dr. R. Mehta,Semi-Private,218000,Pending Verification,Ghaziabad,5.0,True,2025,2025-06,43600.0,Elderly (75+),OK,False
+PAT0508,Meera Ali,37,Female,B+,Cardiology,Arrhythmia,2025-06-01,,Admitted,Dr. S. Khan,Semi-Private,216000,Self-pay,Gurugram,,False,2025,2025-06,,Middle-Aged (35-54),OK,False
+PAT0438,Aadhya Roy,4,Male,B+,Neurology,Neuropathy,2025-06-02,,Admitted,Dr. S. Khan,General Ward,222500,Government Scheme,Jaipur,,False,2025,2025-06,,Child (0-12),OK,False
+PAT0149,Aadhya Jain,79,Female,AB+,Gastroenterology,Gallstones,2025-06-02,2025-06-13,Discharged,Dr. V. Patel,ICU,182500,Government Scheme,Chandigarh,11.0,True,2025,2025-06,16590.91,Elderly (75+),OK,False
+PAT0845,Neha Patel,80,Other,AB+,Urology,Bladder condition,2025-06-03,,Admitted,Dr. N. Gupta,General Ward,206000,Government Scheme,New Delhi,,False,2025,2025-06,,Elderly (75+),OK,False
+PAT0266,Ira Bansal,86,Other,B-,Cardiology,Hypertension,2025-06-04,2025-06-07,Discharged,Dr. M. Rao,ICU,248500,Pending Verification,Meerut,3.0,True,2025,2025-06,82833.33,Elderly (75+),OK,False
+PAT0861,Karan Yadav,84,Other,O-,Urology,UTI,2025-06-05,,Admitted,Dr. N. Gupta,Private,237500,Pending Verification,Faridabad,,False,2025,2025-06,,Elderly (75+),OK,False
+PAT0140,Vivaan Khan,73,Female,A+,ENT,Tonsillitis,2025-06-07,2025-06-18,Discharged,Dr. D. Roy,Semi-Private,197500,Pending Verification,Meerut,11.0,True,2025,2025-06,17954.55,Senior (55-74),OK,False
+PAT0466,Nisha Kumar,53,Male,O-,ENT,Ear infection,2025-06-07,,Admitted,Dr. P. Verma,Private,15000,Government Scheme,Faridabad,,False,2025,2025-06,,Middle-Aged (35-54),OK,False
+PAT0830,Tanya Jain,29,Male,O-,Urology,UTI,2025-06-07,2025-06-12,Discharged,Dr. M. Rao,Semi-Private,19000,Government Scheme,Lucknow,5.0,True,2025,2025-06,3800.0,Young Adult (18-34),OK,False
+PAT0317,Amit Ali,42,Female,AB+,General Medicine,Routine check-up,2025-06-08,2025-06-13,Discharged,Dr. I. Kapoor,Private,20000,Government Scheme,Agra,5.0,True,2025,2025-06,4000.0,Middle-Aged (35-54),OK,False
+PAT0511,Aadhya Malhotra,65,Other,O-,Oncology,Breast cancer assessment,2025-06-09,2025-06-27,Discharged,Dr. I. Kapoor,Semi-Private,206000,Pending Verification,Jaipur,18.0,True,2025,2025-06,11444.44,Senior (55-74),OK,False
+PAT0981,Aarav Yadav,37,Other,O-,Gastroenterology,Gastritis,2025-06-10,2025-06-23,Discharged,Dr. D. Roy,General Ward,99500,Pending Verification,Lucknow,13.0,True,2025,2025-06,7653.85,Middle-Aged (35-54),OK,False
+PAT0101,Meera Bansal,35,Other,O-,Orthopedics,Ligament injury,2025-06-11,2025-06-14,Discharged,Dr. M. Rao,Private,56500,Insured,Jaipur,3.0,True,2025,2025-06,18833.33,Middle-Aged (35-54),OK,False
+PAT0490,Ira Mehta,83,Male,O+,Orthopedics,Back pain,2025-06-13,2025-06-15,Discharged,Dr. K. Singh,ICU,12500,Insured,New Delhi,2.0,True,2025,2025-06,6250.0,Elderly (75+),OK,False
+PAT0964,Rahul Jain,17,Other,O-,Cardiology,Hypertension,2025-06-14,,Admitted,Dr. T. Das,ICU,109500,Insured,Ghaziabad,,False,2025,2025-06,,Teen (13-17),OK,False
+PAT0261,Aadhya Ali,12,Other,O-,Gynecology,PCOS,2025-06-14,2025-07-02,Discharged,Dr. M. Rao,Semi-Private,156500,Pending Verification,Gurugram,18.0,True,2025,2025-06,8694.44,Child (0-12),OK,False
+PAT0012,Aarav Reddy,63,Female,AB+,Oncology,Chemotherapy follow-up,2025-06-15,2025-06-26,Discharged,Dr. A. Sharma,Semi-Private,226000,Insured,Faridabad,11.0,True,2025,2025-06,20545.45,Senior (55-74),OK,False
+PAT0161,Ananya Patel,83,Other,A+,Oncology,Breast cancer assessment,2025-06-16,,Admitted,Dr. N. Gupta,Semi-Private,46000,Pending Verification,Lucknow,,False,2025,2025-06,,Elderly (75+),OK,False
+PAT0516,Ishaan Ali,54,Other,A-,Dermatology,Acne,2025-06-17,,Admitted,Dr. P. Verma,Private,123000,Government Scheme,Faridabad,,False,2025,2025-06,,Middle-Aged (35-54),OK,False
+PAT0956,Vikram Mehta,77,Other,B+,Cardiology,Coronary artery disease,2025-06-17,2025-06-27,Discharged,Dr. D. Roy,Private,203000,Insured,Faridabad,10.0,True,2025,2025-06,20300.0,Elderly (75+),OK,False
+PAT0225,Karan Gupta,45,Female,O+,Urology,Bladder condition,2025-06-18,,Admitted,Dr. P. Verma,General Ward,231000,Insured,Gurugram,,False,2025,2025-06,,Middle-Aged (35-54),OK,False
+PAT0779,Myra Das,83,Female,A-,Gynecology,PCOS,2025-06-18,2025-06-30,Discharged,Dr. R. Mehta,Private,155500,Government Scheme,New Delhi,12.0,True,2025,2025-06,12958.33,Elderly (75+),OK,False
+PAT0290,Reyansh Gupta,3,Female,B-,Pediatrics,Viral fever,2025-06-18,,Admitted,Dr. I. Kapoor,Semi-Private,33000,Government Scheme,New Delhi,,False,2025,2025-06,,Child (0-12),OK,False
+PAT0423,Amit Kapoor,38,Female,B+,Gastroenterology,Irritable bowel syndrome,2025-06-20,,Admitted,Dr. D. Roy,ICU,24500,Insured,Gurugram,,False,2025,2025-06,,Middle-Aged (35-54),OK,False
+PAT0651,Nisha Reddy,83,Other,O-,Neurology,Neuropathy,2025-06-21,,Admitted,Dr. S. Khan,Private,183500,Government Scheme,Agra,,False,2025,2025-06,,Elderly (75+),OK,False
+PAT0467,Kavya Mishra,52,Male,B-,Cardiology,Chest pain,2025-06-21,,Admitted,Dr. D. Roy,ICU,122500,Government Scheme,Gurugram,,False,2025,2025-06,,Middle-Aged (35-54),OK,False
+PAT0264,Kavya Malhotra,11,Female,O+,Pediatrics,Routine evaluation,2025-06-24,,Admitted,Dr. T. Das,Private,24500,Pending Verification,Gurugram,,False,2025,2025-06,,Child (0-12),OK,False
+PAT0587,Vikram Ali,59,Male,O-,Cardiology,Arrhythmia,2025-06-25,,Admitted,Dr. I. Kapoor,Private,178000,Pending Verification,Ghaziabad,,False,2025,2025-06,,Senior (55-74),OK,False
+PAT0662,Vivaan Ali,23,Other,O-,Neurology,Migraine,2025-06-25,2025-07-13,Discharged,Dr. S. Khan,Semi-Private,19000,Pending Verification,Ghaziabad,18.0,True,2025,2025-06,1055.56,Young Adult (18-34),OK,False
+PAT0815,Arjun Saxena,51,Other,AB+,Dermatology,Acne,2025-06-27,2025-07-06,Discharged,Dr. P. Verma,ICU,112000,Pending Verification,Lucknow,9.0,True,2025,2025-06,12444.44,Middle-Aged (35-54),OK,False
+PAT0760,Sneha Sharma,24,Male,AB+,Orthopedics,Osteoarthritis,2025-06-30,2025-07-16,Discharged,Dr. S. Khan,ICU,177000,Self-pay,Faridabad,16.0,True,2025,2025-06,11062.5,Young Adult (18-34),OK,False
+PAT0491,Priya Khan,63,Female,B-,Pulmonology,COPD assessment,2025-06-30,2025-07-01,Discharged,Dr. I. Kapoor,Private,108500,Self-pay,Jaipur,1.0,True,2025,2025-06,108500.0,Senior (55-74),OK,False
+PAT0366,Ishaan Kapoor,64,Other,AB-,Cardiology,Chest pain,2025-06-30,,Admitted,Dr. N. Gupta,Private,145000,Insured,Lucknow,,False,2025,2025-06,,Senior (55-74),OK,False
+PAT0344,Amit Roy,79,Female,A-,Neurology,Migraine,2025-07-01,,Admitted,Dr. T. Das,Semi-Private,232000,Insured,Lucknow,,False,2025,2025-07,,Elderly (75+),OK,False
+PAT0323,Aditya Kumar,72,Other,AB+,Cardiology,Chest pain,2025-07-02,,Admitted,Dr. M. Rao,ICU,162500,Pending Verification,Lucknow,,False,2025,2025-07,,Senior (55-74),OK,False
+PAT0961,Aadhya Sharma,47,Other,O+,ENT,Sinusitis,2025-07-02,2025-07-14,Discharged,Dr. D. Roy,Semi-Private,36500,Pending Verification,Noida,12.0,True,2025,2025-07,3041.67,Middle-Aged (35-54),OK,False
+PAT0359,Ira Saxena,41,Female,AB+,Pulmonology,Bronchitis,2025-07-02,,Admitted,Dr. F. Ali,Semi-Private,129000,Self-pay,Noida,,False,2025,2025-07,,Middle-Aged (35-54),OK,False
+PAT0767,Aadhya Patel,68,Other,O+,Orthopedics,Osteoarthritis,2025-07-02,,Admitted,Dr. D. Roy,Private,161000,Government Scheme,Jaipur,,False,2025,2025-07,,Senior (55-74),OK,False
+PAT0968,Myra Chopra,46,Female,AB-,Dermatology,Psoriasis,2025-07-03,,Admitted,Dr. D. Roy,General Ward,154000,Insured,Jaipur,,False,2025,2025-07,,Middle-Aged (35-54),OK,False
+PAT0365,Karan Kumar,13,Male,O+,Gastroenterology,Irritable bowel syndrome,2025-07-04,2025-07-12,Discharged,Dr. P. Verma,Semi-Private,206000,Self-pay,Chandigarh,8.0,True,2025,2025-07,25750.0,Teen (13-17),OK,False
+PAT0810,Riya Mehta,64,Male,O+,Dermatology,Eczema,2025-07-04,2025-07-07,Discharged,Dr. T. Das,General Ward,107000,Insured,Chandigarh,3.0,True,2025,2025-07,35666.67,Senior (55-74),OK,False
+PAT0723,Ishaan Roy,28,Other,B-,Cardiology,Arrhythmia,2025-07-12,2025-07-22,Discharged,Dr. N. Gupta,Semi-Private,188000,Pending Verification,Faridabad,10.0,True,2025,2025-07,18800.0,Young Adult (18-34),OK,False
+PAT0534,Ira Sharma,87,Female,O-,Gynecology,PCOS,2025-07-13,2025-07-29,Discharged,Dr. M. Rao,ICU,135000,Insured,Faridabad,16.0,True,2025,2025-07,8437.5,Elderly (75+),OK,False
+PAT0982,Amit Kapoor,18,Other,A-,Gynecology,Menstrual disorder,2025-07-13,2025-07-21,Discharged,Dr. A. Sharma,Private,157500,Self-pay,Gurugram,8.0,True,2025,2025-07,19687.5,Young Adult (18-34),OK,False
+PAT0643,Vikram Ali,89,Male,AB-,Oncology,Breast cancer assessment,2025-07-13,,Admitted,Dr. I. Kapoor,Private,108500,Government Scheme,Gurugram,,False,2025,2025-07,,Elderly (75+),OK,False
+PAT0740,Ishaan Bansal,6,Male,AB-,Neurology,Migraine,2025-07-14,,Admitted,Dr. S. Khan,Semi-Private,244000,Pending Verification,Ghaziabad,,False,2025,2025-07,,Child (0-12),OK,False
+PAT0480,Aarav Saxena,25,Other,B-,General Medicine,Routine check-up,2025-07-14,2025-07-16,Discharged,Dr. M. Rao,General Ward,204000,Government Scheme,Chandigarh,2.0,True,2025,2025-07,102000.0,Young Adult (18-34),OK,False
+PAT0593,Meera Kapoor,45,Female,B-,General Medicine,Fever,2025-07-16,,Admitted,Dr. I. Kapoor,ICU,35000,Government Scheme,Lucknow,,False,2025,2025-07,,Middle-Aged (35-54),OK,False
+PAT0154,Diya Malhotra,72,Female,AB+,Gastroenterology,Gastritis,2025-07-16,2025-07-25,Discharged,Dr. F. Ali,ICU,82500,Pending Verification,Jaipur,9.0,True,2025,2025-07,9166.67,Senior (55-74),OK,False
+PAT0703,Simran Kapoor,74,Other,A+,ENT,Ear infection,2025-07-19,2025-08-05,Discharged,Dr. T. Das,General Ward,78500,Pending Verification,Gurugram,17.0,True,2025,2025-07,4617.65,Senior (55-74),OK,False
+PAT0208,Ananya Mishra,15,Other,AB-,Oncology,Lymphoma assessment,2025-07-21,,Admitted,Dr. I. Kapoor,ICU,151500,Insured,Jaipur,,False,2025,2025-07,,Teen (13-17),OK,False
+PAT0247,Aditya Singh,17,Male,A+,Neurology,Neuropathy,2025-07-22,,Admitted,Dr. A. Sharma,Semi-Private,238000,Pending Verification,Lucknow,,False,2025,2025-07,,Teen (13-17),OK,False
+PAT0108,Aditya Mishra,84,Female,O-,Dermatology,Skin infection,2025-07-22,2025-07-27,Discharged,Dr. D. Roy,Private,222500,Government Scheme,Gurugram,5.0,True,2025,2025-07,44500.0,Elderly (75+),OK,False
+PAT0796,Pooja Yadav,42,Other,A+,ENT,Ear infection,2025-07-23,2025-07-28,Discharged,Dr. T. Das,Semi-Private,129000,Government Scheme,Faridabad,5.0,True,2025,2025-07,25800.0,Middle-Aged (35-54),OK,False
+PAT0918,Riya Kumar,51,Other,AB+,Pulmonology,Bronchitis,2025-07-23,2025-08-10,Discharged,Dr. K. Singh,Private,107000,Self-pay,Agra,18.0,True,2025,2025-07,5944.44,Middle-Aged (35-54),OK,False
+PAT0595,Simran Mishra,13,Male,AB+,Orthopedics,Osteoarthritis,2025-07-24,2025-08-09,Discharged,Dr. P. Verma,General Ward,6000,Government Scheme,Ghaziabad,16.0,True,2025,2025-07,375.0,Teen (13-17),OK,False
+PAT0949,Vikram Das,34,Male,A-,Dermatology,Skin infection,2025-07-24,2025-08-03,Discharged,Dr. K. Singh,Private,90500,Pending Verification,Gurugram,10.0,True,2025,2025-07,9050.0,Young Adult (18-34),OK,False
+PAT0410,Meera Sharma,7,Other,A-,Dermatology,Skin infection,2025-07-25,,Admitted,Dr. D. Roy,Private,171000,Government Scheme,Faridabad,,False,2025,2025-07,,Child (0-12),OK,False
+PAT0127,Aadhya Kapoor,6,Male,O+,Dermatology,Skin infection,2025-07-26,2025-08-02,Discharged,Dr. N. Gupta,General Ward,194000,Self-pay,Ghaziabad,7.0,True,2025,2025-07,27714.29,Child (0-12),OK,False
+PAT0479,Saanvi Mehta,6,Other,AB+,Urology,Bladder condition,2025-07-27,2025-08-14,Discharged,Dr. R. Mehta,Private,126000,Insured,Chandigarh,18.0,True,2025,2025-07,7000.0,Child (0-12),OK,False
+PAT0880,Diya Roy,30,Other,B-,Neurology,Migraine,2025-07-28,2025-08-14,Discharged,Dr. K. Singh,Semi-Private,10500,Self-pay,Chandigarh,17.0,True,2025,2025-07,617.65,Young Adult (18-34),OK,False
+PAT0502,Neha Mishra,31,Female,B-,General Medicine,Viral infection,2025-07-29,2025-08-09,Discharged,Dr. K. Singh,Private,231000,Government Scheme,Agra,11.0,True,2025,2025-07,21000.0,Young Adult (18-34),OK,False
+PAT0167,Dev Chopra,12,Other,A+,Urology,Bladder condition,2025-07-30,,Admitted,Dr. S. Khan,ICU,118000,Insured,Agra,,False,2025,2025-07,,Child (0-12),OK,False
+PAT0529,Ira Khan,86,Female,B+,ENT,Tonsillitis,2025-07-30,2025-08-05,Discharged,Dr. I. Kapoor,Private,91500,Self-pay,Agra,6.0,True,2025,2025-07,15250.0,Elderly (75+),OK,False
+PAT0043,Dev Sharma,50,Other,O+,Cardiology,Chest pain,2025-07-31,,Admitted,Dr. A. Sharma,Private,77500,Pending Verification,Lucknow,,False,2025,2025-07,,Middle-Aged (35-54),OK,False
+PAT0694,Diya Patel,90,Female,O-,General Medicine,Diabetes follow-up,2025-08-03,,Admitted,Dr. R. Mehta,General Ward,199500,Pending Verification,Agra,,False,2025,2025-08,,Elderly (75+),OK,False
+PAT0527,Vikram Khan,55,Female,A+,Orthopedics,Ligament injury,2025-08-03,2025-08-06,Discharged,Dr. M. Rao,General Ward,51500,Insured,New Delhi,3.0,True,2025,2025-08,17166.67,Senior (55-74),OK,False
+PAT0036,Amit Yadav,75,Other,O-,Dermatology,Skin infection,2025-08-04,,Admitted,Dr. T. Das,Semi-Private,132000,Pending Verification,Gurugram,,False,2025,2025-08,,Elderly (75+),OK,False
+PAT0711,Riya Jain,23,Male,AB+,General Medicine,Viral infection,2025-08-04,2025-08-06,Discharged,Dr. A. Sharma,ICU,87500,Pending Verification,Chandigarh,2.0,True,2025,2025-08,43750.0,Young Adult (18-34),OK,False
+PAT0061,Aditya Kumar,85,Female,B+,Urology,Kidney stone,2025-08-05,,Admitted,Dr. S. Khan,General Ward,106000,Pending Verification,Meerut,,False,2025,2025-08,,Elderly (75+),OK,False
+PAT0778,Vivaan Jain,80,Female,B+,General Medicine,Diabetes follow-up,2025-08-05,,Admitted,Dr. F. Ali,ICU,123500,Government Scheme,Lucknow,,False,2025,2025-08,,Elderly (75+),OK,False
+PAT0962,Aditya Jain,56,Male,B+,Cardiology,Chest pain,2025-08-05,,Admitted,Dr. S. Khan,Private,81000,Pending Verification,Chandigarh,,False,2025,2025-08,,Senior (55-74),OK,False
+PAT0696,Karan Mehta,8,Female,AB+,ENT,Hearing assessment,2025-08-06,2025-08-13,Discharged,Dr. T. Das,General Ward,223500,Self-pay,Faridabad,7.0,True,2025,2025-08,31928.57,Child (0-12),OK,False
+PAT0024,Tanya Khan,17,Male,B-,Pulmonology,Pneumonia,2025-08-07,,Admitted,Dr. N. Gupta,Semi-Private,113500,Government Scheme,Meerut,,False,2025,2025-08,,Teen (13-17),OK,False
+PAT0115,Kabir Gupta,63,Female,B+,Orthopedics,Fracture,2025-08-08,,Admitted,Dr. N. Gupta,General Ward,131000,Insured,Jaipur,,False,2025,2025-08,,Senior (55-74),OK,False
+PAT0395,Neha Mehta,30,Male,B-,Neurology,Epilepsy,2025-08-10,2025-08-14,Discharged,Dr. I. Kapoor,Semi-Private,144000,Pending Verification,Faridabad,4.0,True,2025,2025-08,36000.0,Young Adult (18-34),OK,False
+PAT0173,Diya Saxena,65,Female,AB-,Pulmonology,Pneumonia,2025-08-11,2025-08-16,Discharged,Dr. P. Verma,Private,225500,Self-pay,Agra,5.0,True,2025,2025-08,45100.0,Senior (55-74),OK,False
+PAT0385,Myra Sharma,82,Male,B+,Urology,Prostate assessment,2025-08-12,2025-08-20,Discharged,Dr. I. Kapoor,General Ward,102500,Self-pay,New Delhi,8.0,True,2025,2025-08,12812.5,Elderly (75+),OK,False
+PAT0471,Kabir Sharma,33,Female,A-,Oncology,Tumour evaluation,2025-08-13,,Admitted,Dr. I. Kapoor,Semi-Private,244500,Insured,Faridabad,,False,2025,2025-08,,Young Adult (18-34),OK,False
+PAT0489,Pooja Das,81,Female,A+,Pulmonology,Bronchitis,2025-08-13,,Admitted,Dr. R. Mehta,Semi-Private,176500,Pending Verification,Chandigarh,,False,2025,2025-08,,Elderly (75+),OK,False
+PAT0765,Saanvi Reddy,55,Female,AB+,Cardiology,Coronary artery disease,2025-08-18,2025-08-26,Discharged,Dr. D. Roy,ICU,177000,Insured,Chandigarh,8.0,True,2025,2025-08,22125.0,Senior (55-74),OK,False
+PAT0277,Myra Sharma,84,Other,A+,Urology,Bladder condition,2025-08-19,2025-08-28,Discharged,Dr. S. Khan,Semi-Private,155000,Insured,Noida,9.0,True,2025,2025-08,17222.22,Elderly (75+),OK,False
+PAT0355,Rahul Das,52,Female,B+,Dermatology,Skin infection,2025-08-20,2025-09-04,Discharged,Dr. V. Patel,General Ward,144500,Insured,Agra,15.0,True,2025,2025-08,9633.33,Middle-Aged (35-54),OK,False
+PAT0727,Arjun Kumar,2,Male,O+,Orthopedics,Fracture,2025-08-20,,Admitted,Dr. R. Mehta,Semi-Private,136000,Government Scheme,Meerut,,False,2025,2025-08,,Child (0-12),OK,False
+PAT0181,Manish Mishra,73,Female,AB-,Oncology,Breast cancer assessment,2025-08-24,,Admitted,Dr. T. Das,ICU,119000,Self-pay,Jaipur,,False,2025,2025-08,,Senior (55-74),OK,False
+PAT0654,Amit Bansal,66,Male,O-,Oncology,Lymphoma assessment,2025-08-24,2025-09-08,Discharged,Dr. M. Rao,ICU,95500,Pending Verification,Jaipur,15.0,True,2025,2025-08,6366.67,Senior (55-74),OK,False
+PAT0073,Aadhya Mishra,6,Other,O+,Gynecology,Menstrual disorder,2025-08-28,,Admitted,Dr. D. Roy,Semi-Private,128000,Insured,Gurugram,,False,2025,2025-08,,Child (0-12),OK,False
+PAT0570,Amit Ali,46,Other,A+,Oncology,Tumour evaluation,2025-08-29,,Admitted,Dr. N. Gupta,ICU,78500,Pending Verification,Jaipur,,False,2025,2025-08,,Middle-Aged (35-54),OK,False
+PAT0076,Karan Bansal,30,Female,A-,Neurology,Migraine,2025-08-29,,Admitted,Dr. T. Das,Semi-Private,179000,Government Scheme,New Delhi,,False,2025,2025-08,,Young Adult (18-34),OK,False
+PAT0372,Karan Mehta,90,Female,B+,General Medicine,Routine check-up,2025-08-29,,Admitted,Dr. R. Mehta,General Ward,17500,Pending Verification,Agra,,False,2025,2025-08,,Elderly (75+),OK,False
+PAT0857,Pooja Ali,79,Male,A-,Orthopedics,Ligament injury,2025-08-29,,Admitted,Dr. S. Khan,General Ward,48500,Self-pay,Noida,,False,2025,2025-08,,Elderly (75+),OK,False
+PAT0958,Karan Gupta,12,Female,AB-,Orthopedics,Fracture,2025-08-30,2025-09-13,Discharged,Dr. T. Das,Semi-Private,89500,Insured,Chandigarh,14.0,True,2025,2025-08,6392.86,Child (0-12),OK,False
+PAT0560,Riya Chopra,27,Female,AB-,Neurology,Neuropathy,2025-08-30,,Admitted,Dr. A. Sharma,Private,223000,Insured,Chandigarh,,False,2025,2025-08,,Young Adult (18-34),OK,False
+PAT0080,Ira Malhotra,74,Other,AB+,Neurology,Migraine,2025-08-31,,Admitted,Dr. D. Roy,ICU,71500,Insured,Meerut,,False,2025,2025-08,,Senior (55-74),OK,False
+PAT0885,Simran Das,36,Other,A-,General Medicine,Viral infection,2025-09-01,2025-09-02,Discharged,Dr. V. Patel,Private,87500,Pending Verification,New Delhi,1.0,True,2025,2025-09,87500.0,Middle-Aged (35-54),OK,False
+PAT0314,Pooja Jain,89,Female,O+,Gynecology,Menstrual disorder,2025-09-01,,Admitted,Dr. D. Roy,Private,248500,Insured,New Delhi,,False,2025,2025-09,,Elderly (75+),OK,False
+PAT0648,Pooja Kapoor,48,Female,O+,Gastroenterology,Acid reflux,2025-09-03,,Admitted,Dr. R. Mehta,Semi-Private,227000,Self-pay,Noida,,False,2025,2025-09,,Middle-Aged (35-54),OK,False
+PAT0732,Vivaan Malhotra,74,Female,O-,Neurology,Migraine,2025-09-03,2025-09-09,Discharged,Dr. M. Rao,Semi-Private,124000,Pending Verification,Agra,6.0,True,2025,2025-09,20666.67,Senior (55-74),OK,False
+PAT0172,Amit Chopra,13,Female,A+,Cardiology,Coronary artery disease,2025-09-04,2025-09-07,Discharged,Dr. F. Ali,General Ward,104000,Pending Verification,Noida,3.0,True,2025,2025-09,34666.67,Teen (13-17),OK,False
+PAT0054,Vikram Chopra,83,Male,A+,Pulmonology,Asthma,2025-09-04,,Admitted,Dr. N. Gupta,Semi-Private,105000,Self-pay,Ghaziabad,,False,2025,2025-09,,Elderly (75+),OK,False
+PAT0360,Reyansh Kumar,27,Female,AB-,General Medicine,Viral infection,2025-09-05,,Admitted,Dr. R. Mehta,General Ward,237000,Insured,Chandigarh,,False,2025,2025-09,,Young Adult (18-34),OK,False
+PAT0320,Tanya Jain,49,Female,AB+,ENT,Tonsillitis,2025-09-07,2025-09-18,Discharged,Dr. A. Sharma,Private,133000,Pending Verification,Chandigarh,11.0,True,2025,2025-09,12090.91,Middle-Aged (35-54),OK,False
+PAT0186,Manish Verma,88,Female,A-,ENT,Hearing assessment,2025-09-07,2025-09-17,Discharged,Dr. M. Rao,ICU,142500,Pending Verification,New Delhi,10.0,True,2025,2025-09,14250.0,Elderly (75+),OK,False
+PAT0647,Rohan Singh,3,Male,A+,Pulmonology,Bronchitis,2025-09-09,2025-09-16,Discharged,Dr. M. Rao,General Ward,88000,Self-pay,Ghaziabad,7.0,True,2025,2025-09,12571.43,Child (0-12),OK,False
+PAT0666,Dev Chopra,73,Male,O-,ENT,Sinusitis,2025-09-10,,Admitted,Dr. F. Ali,General Ward,75000,Pending Verification,Jaipur,,False,2025,2025-09,,Senior (55-74),OK,False
+PAT0650,Riya Saxena,17,Other,O-,Oncology,Chemotherapy follow-up,2025-09-11,2025-09-20,Discharged,Dr. F. Ali,General Ward,202000,Pending Verification,Meerut,9.0,True,2025,2025-09,22444.44,Teen (13-17),OK,False
+PAT0608,Rahul Reddy,67,Female,O-,Pulmonology,Asthma,2025-09-11,2025-09-22,Discharged,Dr. S. Khan,ICU,213500,Pending Verification,Faridabad,11.0,True,2025,2025-09,19409.09,Senior (55-74),OK,False
+PAT0919,Nisha Singh,3,Other,O+,General Medicine,Routine check-up,2025-09-12,2025-09-14,Discharged,Dr. A. Sharma,Semi-Private,73500,Government Scheme,New Delhi,2.0,True,2025,2025-09,36750.0,Child (0-12),OK,False
+PAT0635,Diya Singh,43,Female,A+,Neurology,Neuropathy,2025-09-13,2025-09-19,Discharged,Dr. M. Rao,General Ward,153000,Government Scheme,Ghaziabad,6.0,True,2025,2025-09,25500.0,Middle-Aged (35-54),OK,False
+PAT0563,Meera Gupta,41,Male,AB+,Orthopedics,Osteoarthritis,2025-09-13,2025-09-27,Discharged,Dr. D. Roy,Private,206000,Government Scheme,Noida,14.0,True,2025,2025-09,14714.29,Middle-Aged (35-54),OK,False
+PAT0476,Dev Gupta,3,Male,A+,General Medicine,Diabetes follow-up,2025-09-14,,Admitted,Dr. D. Roy,ICU,69500,Self-pay,Jaipur,,False,2025,2025-09,,Child (0-12),OK,False
+PAT0313,Simran Mehta,89,Male,A+,Urology,Prostate assessment,2025-09-14,2025-09-16,Discharged,Dr. T. Das,General Ward,159000,Self-pay,Agra,2.0,True,2025,2025-09,79500.0,Elderly (75+),OK,False
+PAT0931,Kabir Gupta,60,Male,B+,ENT,Hearing assessment,2025-09-15,,Admitted,Dr. A. Sharma,Private,108000,Self-pay,Gurugram,,False,2025,2025-09,,Senior (55-74),OK,False
+PAT0315,Tanya Reddy,29,Other,B-,General Medicine,Viral infection,2025-09-15,2025-09-30,Discharged,Dr. N. Gupta,ICU,46500,Insured,Gurugram,15.0,True,2025,2025-09,3100.0,Young Adult (18-34),OK,False
+PAT0196,Amit Chopra,77,Female,A-,Oncology,Chemotherapy follow-up,2025-09-15,2025-10-01,Discharged,Dr. N. Gupta,General Ward,244000,Pending Verification,Jaipur,16.0,True,2025,2025-09,15250.0,Elderly (75+),OK,False
+PAT0328,Pooja Verma,24,Other,O-,ENT,Sinusitis,2025-09-16,2025-09-20,Discharged,Dr. N. Gupta,General Ward,65500,Insured,Noida,4.0,True,2025,2025-09,16375.0,Young Adult (18-34),OK,False
+PAT0557,Ira Singh,69,Other,AB-,Gynecology,Menstrual disorder,2025-09-18,2025-10-04,Discharged,Dr. T. Das,Semi-Private,248000,Government Scheme,Gurugram,16.0,True,2025,2025-09,15500.0,Senior (55-74),OK,False
+PAT0346,Tanya Malhotra,30,Female,O+,Orthopedics,Back pain,2025-09-18,,Admitted,Dr. P. Verma,General Ward,183000,Insured,Meerut,,False,2025,2025-09,,Young Adult (18-34),OK,False
+PAT0307,Tanya Mehta,16,Male,O-,Neurology,Epilepsy,2025-09-18,2025-09-25,Discharged,Dr. F. Ali,Private,29000,Pending Verification,New Delhi,7.0,True,2025,2025-09,4142.86,Teen (13-17),OK,False
+PAT0579,Aditya Mehta,52,Female,B+,Gynecology,Menstrual disorder,2025-09-19,2025-09-27,Discharged,Dr. M. Rao,Private,167000,Self-pay,Faridabad,8.0,True,2025,2025-09,20875.0,Middle-Aged (35-54),OK,False
+PAT0724,Sneha Jain,49,Female,O-,Pulmonology,Asthma,2025-09-19,,Admitted,Dr. N. Gupta,ICU,242000,Self-pay,Agra,,False,2025,2025-09,,Middle-Aged (35-54),OK,False
+PAT0122,Karan Kapoor,71,Other,O+,Cardiology,Hypertension,2025-09-20,2025-09-25,Discharged,Dr. N. Gupta,Semi-Private,78500,Insured,New Delhi,5.0,True,2025,2025-09,15700.0,Senior (55-74),OK,False
+PAT0259,Saanvi Bansal,7,Male,B+,Oncology,Lymphoma assessment,2025-09-20,2025-09-21,Discharged,Dr. T. Das,ICU,91000,Pending Verification,Faridabad,1.0,True,2025,2025-09,91000.0,Child (0-12),OK,False
+PAT0721,Priya Reddy,16,Male,B+,Pulmonology,COPD assessment,2025-09-20,2025-09-23,Discharged,Dr. D. Roy,General Ward,65000,Government Scheme,New Delhi,3.0,True,2025,2025-09,21666.67,Teen (13-17),OK,False
+PAT0283,Aditya Reddy,84,Female,B-,Orthopedics,Back pain,2025-09-22,2025-10-03,Discharged,Dr. M. Rao,Private,96500,Government Scheme,Meerut,11.0,True,2025,2025-09,8772.73,Elderly (75+),OK,False
+PAT0053,Dev Das,36,Other,A+,Oncology,Chemotherapy follow-up,2025-09-22,,Admitted,Dr. R. Mehta,Semi-Private,185500,Pending Verification,Chandigarh,,False,2025,2025-09,,Middle-Aged (35-54),OK,False
+PAT0606,Priya Verma,55,Female,AB-,ENT,Tonsillitis,2025-09-22,2025-10-02,Discharged,Dr. D. Roy,Private,33000,Insured,Faridabad,10.0,True,2025,2025-09,3300.0,Senior (55-74),OK,False
+PAT0448,Rohan Yadav,51,Other,AB-,ENT,Hearing assessment,2025-09-22,,Admitted,Dr. T. Das,General Ward,18000,Pending Verification,Faridabad,,False,2025,2025-09,,Middle-Aged (35-54),OK,False
+PAT0963,Rohan Kapoor,23,Male,A-,Cardiology,Chest pain,2025-09-25,,Admitted,Dr. R. Mehta,Private,177000,Insured,Lucknow,,False,2025,2025-09,,Young Adult (18-34),OK,False
+PAT0626,Reyansh Yadav,35,Other,AB-,Urology,UTI,2025-09-25,,Admitted,Dr. T. Das,Private,5500,Self-pay,New Delhi,,False,2025,2025-09,,Middle-Aged (35-54),OK,False
+PAT0519,Manish Mishra,82,Other,A-,Orthopedics,Back pain,2025-09-26,,Admitted,Dr. M. Rao,Semi-Private,127000,Self-pay,New Delhi,,False,2025,2025-09,,Elderly (75+),OK,False
+PAT0134,Kabir Malhotra,58,Other,O-,Neurology,Epilepsy,2025-09-26,,Admitted,Dr. R. Mehta,Semi-Private,219500,Insured,Chandigarh,,False,2025,2025-09,,Senior (55-74),OK,False
+PAT0935,Rahul Jain,67,Other,AB-,Orthopedics,Back pain,2025-09-27,2025-10-02,Discharged,Dr. F. Ali,ICU,55000,Self-pay,New Delhi,5.0,True,2025,2025-09,11000.0,Senior (55-74),OK,False
+PAT0336,Vivaan Mehta,30,Other,AB-,Neurology,Neuropathy,2025-09-28,,Admitted,Dr. T. Das,ICU,227000,Insured,New Delhi,,False,2025,2025-09,,Young Adult (18-34),OK,False
+PAT0586,Kabir Khan,24,Female,AB+,ENT,Sinusitis,2025-09-29,,Admitted,Dr. M. Rao,General Ward,2500,Pending Verification,Faridabad,,False,2025,2025-09,,Young Adult (18-34),OK,False
+PAT0075,Vikram Khan,80,Male,AB-,Gastroenterology,Irritable bowel syndrome,2025-09-29,,Admitted,Dr. K. Singh,ICU,224500,Insured,Meerut,,False,2025,2025-09,,Elderly (75+),OK,False
+PAT0020,Myra Roy,37,Other,O-,Gynecology,Endometriosis,2025-09-29,,Admitted,Dr. P. Verma,Private,57000,Insured,Meerut,,False,2025,2025-09,,Middle-Aged (35-54),OK,False
+PAT0698,Kabir Sharma,13,Other,O+,Cardiology,Arrhythmia,2025-09-30,2025-10-02,Discharged,Dr. T. Das,ICU,195000,Government Scheme,Meerut,2.0,True,2025,2025-09,97500.0,Teen (13-17),OK,False
+PAT0418,Pooja Reddy,30,Female,A-,ENT,Hearing assessment,2025-10-01,2025-10-09,Discharged,Dr. S. Khan,ICU,183500,Government Scheme,Gurugram,8.0,True,2025,2025-10,22937.5,Young Adult (18-34),OK,False
+PAT0832,Priya Reddy,85,Male,AB+,Orthopedics,Fracture,2025-10-01,2025-10-17,Discharged,Dr. V. Patel,General Ward,92000,Pending Verification,Noida,16.0,True,2025,2025-10,5750.0,Elderly (75+),OK,False
+PAT0730,Pooja Bansal,32,Other,O-,General Medicine,Viral infection,2025-10-01,2025-10-13,Discharged,Dr. T. Das,Private,205500,Pending Verification,Agra,12.0,True,2025,2025-10,17125.0,Young Adult (18-34),OK,False
+PAT0163,Rahul Saxena,39,Other,A+,Gastroenterology,Gallstones,2025-10-01,,Admitted,Dr. D. Roy,Private,178500,Self-pay,New Delhi,,False,2025,2025-10,,Middle-Aged (35-54),OK,False
+PAT0755,Vivaan Kumar,29,Other,AB+,General Medicine,Diabetes follow-up,2025-10-02,2025-10-08,Discharged,Dr. D. Roy,Semi-Private,242500,Government Scheme,Gurugram,6.0,True,2025,2025-10,40416.67,Young Adult (18-34),OK,False
+PAT0192,Ishaan Jain,82,Other,AB-,Neurology,Stroke assessment,2025-10-02,2025-10-15,Discharged,Dr. R. Mehta,General Ward,2500,Government Scheme,Chandigarh,13.0,True,2025,2025-10,192.31,Elderly (75+),OK,False
+PAT0195,Kavya Khan,35,Female,B+,Orthopedics,Ligament injury,2025-10-03,,Admitted,Dr. N. Gupta,ICU,78000,Pending Verification,Faridabad,,False,2025,2025-10,,Middle-Aged (35-54),OK,False
+PAT0951,Ananya Chopra,27,Female,AB+,Pulmonology,Asthma,2025-10-03,2025-10-20,Discharged,Dr. R. Mehta,Semi-Private,123000,Self-pay,Chandigarh,17.0,True,2025,2025-10,7235.29,Young Adult (18-34),OK,False
+PAT0193,Rohan Chopra,12,Male,O+,Oncology,Tumour evaluation,2025-10-04,2025-10-09,Discharged,Dr. A. Sharma,General Ward,92000,Insured,Meerut,5.0,True,2025,2025-10,18400.0,Child (0-12),OK,False
+PAT0768,Ira Khan,85,Male,A+,Neurology,Epilepsy,2025-10-05,,Admitted,Dr. D. Roy,Semi-Private,83000,Self-pay,Lucknow,,False,2025,2025-10,,Elderly (75+),OK,False
+PAT0996,Rahul Kumar,58,Other,B-,Neurology,Stroke assessment,2025-10-05,2025-10-07,Discharged,Dr. F. Ali,Semi-Private,178000,Self-pay,Noida,2.0,True,2025,2025-10,89000.0,Senior (55-74),OK,False
+PAT0816,Arjun Jain,80,Other,O+,ENT,Ear infection,2025-10-06,,Admitted,Dr. I. Kapoor,Private,97000,Insured,Chandigarh,,False,2025,2025-10,,Elderly (75+),OK,False
+PAT0754,Rohan Mehta,1,Other,A+,ENT,Hearing assessment,2025-10-06,2025-10-12,Discharged,Dr. V. Patel,Private,79000,Self-pay,Ghaziabad,6.0,True,2025,2025-10,13166.67,Child (0-12),OK,False
+PAT0099,Ira Patel,44,Female,B+,Orthopedics,Ligament injury,2025-10-07,,Admitted,Dr. R. Mehta,Semi-Private,191000,Insured,Faridabad,,False,2025,2025-10,,Middle-Aged (35-54),OK,False
+PAT0469,Ananya Das,35,Female,O+,Urology,Bladder condition,2025-10-07,,Admitted,Dr. D. Roy,Semi-Private,189000,Self-pay,Agra,,False,2025,2025-10,,Middle-Aged (35-54),OK,False
+PAT0155,Rahul Roy,16,Other,O+,Pulmonology,COPD assessment,2025-10-08,,Admitted,Dr. K. Singh,Semi-Private,75500,Insured,Ghaziabad,,False,2025,2025-10,,Teen (13-17),OK,False
+PAT0886,Pooja Ali,35,Male,A+,ENT,Sinusitis,2025-10-08,,Admitted,Dr. N. Gupta,Private,215500,Government Scheme,Gurugram,,False,2025,2025-10,,Middle-Aged (35-54),OK,False
+PAT0821,Arjun Patel,16,Male,AB-,Cardiology,Chest pain,2025-10-09,,Admitted,Dr. P. Verma,General Ward,74000,Insured,Meerut,,False,2025,2025-10,,Teen (13-17),OK,False
+PAT0271,Amit Jain,19,Other,A+,Orthopedics,Ligament injury,2025-10-10,,Admitted,Dr. K. Singh,Semi-Private,14000,Pending Verification,Ghaziabad,,False,2025,2025-10,,Young Adult (18-34),OK,False
+PAT0731,Vikram Malhotra,67,Female,A-,Dermatology,Psoriasis,2025-10-10,,Admitted,Dr. M. Rao,Private,217500,Insured,Faridabad,,False,2025,2025-10,,Senior (55-74),OK,False
+PAT0041,Reyansh Chopra,81,Male,A-,Urology,Prostate assessment,2025-10-11,,Admitted,Dr. P. Verma,Private,87000,Government Scheme,Agra,,False,2025,2025-10,,Elderly (75+),OK,False
+PAT0520,Amit Reddy,9,Other,O-,Neurology,Neuropathy,2025-10-11,,Admitted,Dr. N. Gupta,ICU,179000,Insured,Jaipur,,False,2025,2025-10,,Child (0-12),OK,False
+PAT0682,Simran Kapoor,83,Female,O+,Orthopedics,Back pain,2025-10-12,,Admitted,Dr. A. Sharma,Semi-Private,218000,Government Scheme,Jaipur,,False,2025,2025-10,,Elderly (75+),OK,False
+PAT0429,Ishaan Reddy,24,Female,A+,Pulmonology,Bronchitis,2025-10-12,2025-10-14,Discharged,Dr. A. Sharma,Private,86000,Insured,New Delhi,2.0,True,2025,2025-10,43000.0,Young Adult (18-34),OK,False
+PAT0537,Arjun Mishra,14,Male,O-,Pulmonology,Bronchitis,2025-10-13,2025-10-28,Discharged,Dr. D. Roy,Semi-Private,9000,Insured,New Delhi,15.0,True,2025,2025-10,600.0,Teen (13-17),OK,False
+PAT0780,Aditya Ali,14,Female,A+,Pediatrics,Gastroenteritis,2025-10-16,2025-11-03,Discharged,Dr. P. Verma,Semi-Private,164500,Insured,Noida,18.0,True,2025,2025-10,9138.89,Teen (13-17),OK,False
+PAT0237,Aditya Chopra,42,Other,A+,Gastroenterology,Gallstones,2025-10-17,,Admitted,Dr. P. Verma,Private,145500,Government Scheme,Meerut,,False,2025,2025-10,,Middle-Aged (35-54),OK,False
+PAT0112,Nisha Ali,53,Male,A+,Oncology,Breast cancer assessment,2025-10-17,,Admitted,Dr. R. Mehta,Private,25500,Pending Verification,Ghaziabad,,False,2025,2025-10,,Middle-Aged (35-54),OK,False
+PAT0374,Ishaan Kapoor,81,Female,B+,General Medicine,Diabetes follow-up,2025-10-18,,Admitted,Dr. A. Sharma,Private,221500,Government Scheme,Chandigarh,,False,2025,2025-10,,Elderly (75+),OK,False
+PAT0139,Sneha Das,26,Other,B+,Pulmonology,Pneumonia,2025-10-18,2025-10-27,Discharged,Dr. I. Kapoor,General Ward,130000,Self-pay,Meerut,9.0,True,2025,2025-10,14444.44,Young Adult (18-34),OK,False
+PAT0117,Neha Malhotra,30,Female,O-,ENT,Ear infection,2025-10-19,,Admitted,Dr. K. Singh,ICU,119500,Government Scheme,Lucknow,,False,2025,2025-10,,Young Adult (18-34),OK,False
+PAT0619,Nisha Gupta,33,Female,AB+,Orthopedics,Ligament injury,2025-10-20,2025-10-26,Discharged,Dr. D. Roy,Semi-Private,16500,Government Scheme,Gurugram,6.0,True,2025,2025-10,2750.0,Young Adult (18-34),OK,False
+PAT0147,Meera Das,65,Other,A-,Pulmonology,Bronchitis,2025-10-23,2025-11-05,Discharged,Dr. R. Mehta,ICU,97000,Government Scheme,Agra,13.0,True,2025,2025-10,7461.54,Senior (55-74),OK,False
+PAT0612,Arjun Malhotra,20,Male,AB-,ENT,Tonsillitis,2025-10-24,2025-11-10,Discharged,Dr. N. Gupta,ICU,8500,Self-pay,Gurugram,17.0,True,2025,2025-10,500.0,Young Adult (18-34),OK,False
+PAT0334,Priya Jain,65,Female,AB-,ENT,Sinusitis,2025-10-25,2025-11-09,Discharged,Dr. D. Roy,Semi-Private,218500,Self-pay,Agra,15.0,True,2025,2025-10,14566.67,Senior (55-74),OK,False
+PAT0311,Ishaan Patel,87,Other,AB-,General Medicine,Diabetes follow-up,2025-10-25,,Admitted,Dr. K. Singh,ICU,150500,Pending Verification,Agra,,False,2025,2025-10,,Elderly (75+),OK,False
+PAT0070,Manish Mishra,54,Male,B-,Gastroenterology,Irritable bowel syndrome,2025-10-26,,Admitted,Dr. V. Patel,Semi-Private,99500,Self-pay,Meerut,,False,2025,2025-10,,Middle-Aged (35-54),OK,False
+PAT0062,Vikram Chopra,37,Male,A-,Gastroenterology,Gastritis,2025-10-26,2025-11-03,Discharged,Dr. N. Gupta,Semi-Private,110000,Insured,Agra,8.0,True,2025,2025-10,13750.0,Middle-Aged (35-54),OK,False
+PAT0411,Saanvi Singh,30,Other,AB-,Cardiology,Chest pain,2025-10-27,,Admitted,Dr. I. Kapoor,General Ward,49000,Self-pay,Agra,,False,2025,2025-10,,Young Adult (18-34),OK,False
+PAT0722,Rahul Yadav,18,Male,AB-,Pulmonology,Bronchitis,2025-10-28,,Admitted,Dr. F. Ali,General Ward,171000,Insured,Noida,,False,2025,2025-10,,Young Adult (18-34),OK,False
+PAT0757,Sneha Reddy,8,Female,B-,ENT,Tonsillitis,2025-10-29,,Admitted,Dr. S. Khan,Private,250000,Insured,Agra,,False,2025,2025-10,,Child (0-12),OK,False
+PAT0709,Meera Ali,88,Female,AB+,Orthopedics,Osteoarthritis,2025-10-31,2025-11-16,Discharged,Dr. F. Ali,General Ward,154500,Government Scheme,Ghaziabad,16.0,True,2025,2025-10,9656.25,Elderly (75+),OK,False
+PAT0296,Vivaan Patel,60,Female,A+,Gastroenterology,Gallstones,2025-10-31,,Admitted,Dr. K. Singh,Private,110500,Insured,Faridabad,,False,2025,2025-10,,Senior (55-74),OK,False
+PAT0321,Aditya Patel,66,Female,A+,Cardiology,Hypertension,2025-10-31,2025-11-11,Discharged,Dr. P. Verma,Semi-Private,222500,Pending Verification,Faridabad,11.0,True,2025,2025-10,20227.27,Senior (55-74),OK,False
+PAT0160,Meera Roy,37,Other,O-,Cardiology,Coronary artery disease,2025-11-02,2025-11-13,Discharged,Dr. V. Patel,ICU,71000,Self-pay,Faridabad,11.0,True,2025,2025-11,6454.55,Middle-Aged (35-54),OK,False
+PAT0607,Reyansh Saxena,44,Other,B-,Gastroenterology,Gallstones,2025-11-02,2025-11-17,Discharged,Dr. N. Gupta,Private,172000,Self-pay,Lucknow,15.0,True,2025,2025-11,11466.67,Middle-Aged (35-54),OK,False
+PAT0189,Manish Roy,73,Male,AB-,Neurology,Neuropathy,2025-11-03,2025-11-11,Discharged,Dr. F. Ali,Semi-Private,203500,Insured,Agra,8.0,True,2025,2025-11,25437.5,Senior (55-74),OK,False
+PAT0205,Riya Singh,3,Male,B+,Neurology,Epilepsy,2025-11-04,2025-11-08,Discharged,Dr. V. Patel,Semi-Private,142500,Self-pay,Jaipur,4.0,True,2025,2025-11,35625.0,Child (0-12),OK,False
+PAT0549,Neha Mehta,85,Male,O+,Pulmonology,COPD assessment,2025-11-04,,Admitted,Dr. N. Gupta,ICU,173000,Self-pay,New Delhi,,False,2025,2025-11,,Elderly (75+),OK,False
+PAT0227,Priya Jain,78,Female,AB+,Urology,Kidney stone,2025-11-05,2025-11-22,Discharged,Dr. P. Verma,ICU,100000,Insured,Noida,17.0,True,2025,2025-11,5882.35,Elderly (75+),OK,False
+PAT0325,Saanvi Sharma,57,Male,O-,Urology,UTI,2025-11-05,2025-11-15,Discharged,Dr. V. Patel,Semi-Private,36000,Pending Verification,Agra,10.0,True,2025,2025-11,3600.0,Senior (55-74),OK,False
+PAT0086,Ishaan Verma,15,Female,AB+,General Medicine,Routine check-up,2025-11-06,,Admitted,Dr. R. Mehta,General Ward,61500,Self-pay,Lucknow,,False,2025,2025-11,,Teen (13-17),OK,False
+PAT0874,Aarav Roy,8,Female,O+,Gastroenterology,Acid reflux,2025-11-07,2025-11-08,Discharged,Dr. V. Patel,ICU,14500,Pending Verification,Lucknow,1.0,True,2025,2025-11,14500.0,Child (0-12),OK,False
+PAT0417,Tanya Das,82,Other,B+,Gynecology,Endometriosis,2025-11-07,,Admitted,Dr. R. Mehta,Semi-Private,48500,Insured,Meerut,,False,2025,2025-11,,Elderly (75+),OK,False
+PAT0840,Kavya Reddy,58,Other,AB+,Neurology,Neuropathy,2025-11-08,,Admitted,Dr. N. Gupta,Private,118500,Insured,Jaipur,,False,2025,2025-11,,Senior (55-74),OK,False
+PAT0934,Nisha Das,80,Male,B-,General Medicine,Diabetes follow-up,2025-11-10,,Admitted,Dr. I. Kapoor,Semi-Private,27500,Self-pay,Ghaziabad,,False,2025,2025-11,,Elderly (75+),OK,False
+PAT0289,Diya Chopra,6,Male,AB-,ENT,Hearing assessment,2025-11-10,2025-11-13,Discharged,Dr. D. Roy,Semi-Private,89000,Pending Verification,Jaipur,3.0,True,2025,2025-11,29666.67,Child (0-12),OK,False
+PAT0445,Meera Gupta,70,Female,A+,Neurology,Neuropathy,2025-11-15,,Admitted,Dr. D. Roy,General Ward,28500,Pending Verification,New Delhi,,False,2025,2025-11,,Senior (55-74),OK,False
+PAT0641,Sneha Malhotra,66,Male,B+,Orthopedics,Osteoarthritis,2025-11-16,,Admitted,Dr. T. Das,Private,155500,Government Scheme,Ghaziabad,,False,2025,2025-11,,Senior (55-74),OK,False
+PAT0105,Saanvi Bansal,74,Other,AB+,Neurology,Migraine,2025-11-17,,Admitted,Dr. M. Rao,General Ward,248500,Government Scheme,Gurugram,,False,2025,2025-11,,Senior (55-74),OK,False
+PAT0180,Rahul Gupta,6,Female,A+,Oncology,Breast cancer assessment,2025-11-17,,Admitted,Dr. V. Patel,ICU,77000,Self-pay,Noida,,False,2025,2025-11,,Child (0-12),OK,False
+PAT0904,Rohan Malhotra,37,Female,AB+,ENT,Hearing assessment,2025-11-18,2025-11-30,Discharged,Dr. T. Das,Semi-Private,228000,Self-pay,Ghaziabad,12.0,True,2025,2025-11,19000.0,Middle-Aged (35-54),OK,False
+PAT0023,Ishaan Malhotra,51,Other,O-,Urology,Prostate assessment,2025-11-18,2025-11-27,Discharged,Dr. R. Mehta,General Ward,118500,Insured,Faridabad,9.0,True,2025,2025-11,13166.67,Middle-Aged (35-54),OK,False
+PAT0363,Kabir Saxena,87,Male,A-,Gastroenterology,Gallstones,2025-11-20,2025-11-21,Discharged,Dr. K. Singh,Private,49000,Government Scheme,Noida,1.0,True,2025,2025-11,49000.0,Elderly (75+),OK,False
+PAT0592,Myra Singh,83,Male,O-,ENT,Tonsillitis,2025-11-20,2025-11-29,Discharged,Dr. T. Das,ICU,6500,Self-pay,Ghaziabad,9.0,True,2025,2025-11,722.22,Elderly (75+),OK,False
+PAT0256,Dev Reddy,89,Other,B-,Urology,UTI,2025-11-21,2025-12-09,Discharged,Dr. M. Rao,Private,189000,Government Scheme,Gurugram,18.0,True,2025,2025-11,10500.0,Elderly (75+),OK,False
+PAT0416,Karan Patel,69,Female,AB-,Orthopedics,Osteoarthritis,2025-11-22,2025-12-10,Discharged,Dr. F. Ali,General Ward,197000,Government Scheme,Lucknow,18.0,True,2025,2025-11,10944.44,Senior (55-74),OK,False
+PAT0915,Simran Bansal,51,Male,O+,Urology,Prostate assessment,2025-11-22,,Admitted,Dr. A. Sharma,Private,125500,Self-pay,Jaipur,,False,2025,2025-11,,Middle-Aged (35-54),OK,False
+PAT0175,Ishaan Jain,53,Male,B+,Pulmonology,COPD assessment,2025-11-23,,Admitted,Dr. P. Verma,Semi-Private,78000,Self-pay,Chandigarh,,False,2025,2025-11,,Middle-Aged (35-54),OK,False
+PAT0251,Vivaan Kapoor,36,Male,AB-,Cardiology,Coronary artery disease,2025-11-23,2025-11-24,Discharged,Dr. S. Khan,General Ward,64500,Self-pay,Ghaziabad,1.0,True,2025,2025-11,64500.0,Middle-Aged (35-54),OK,False
+PAT0976,Ishaan Mishra,57,Male,B-,Oncology,Chemotherapy follow-up,2025-11-24,,Admitted,Dr. D. Roy,ICU,66500,Pending Verification,New Delhi,,False,2025,2025-11,,Senior (55-74),OK,False
+PAT0902,Priya Saxena,23,Other,AB+,Gynecology,PCOS,2025-11-25,,Admitted,Dr. P. Verma,Private,127500,Government Scheme,New Delhi,,False,2025,2025-11,,Young Adult (18-34),OK,False
+PAT0952,Saanvi Saxena,73,Other,A+,ENT,Tonsillitis,2025-11-27,,Admitted,Dr. F. Ali,General Ward,162500,Government Scheme,New Delhi,,False,2025,2025-11,,Senior (55-74),OK,False
+PAT0220,Neha Gupta,44,Other,O-,Dermatology,Psoriasis,2025-11-27,,Admitted,Dr. D. Roy,General Ward,13000,Insured,Chandigarh,,False,2025,2025-11,,Middle-Aged (35-54),OK,False
+PAT0546,Vikram Mehta,13,Other,AB-,Gynecology,Menstrual disorder,2025-11-27,2025-12-13,Discharged,Dr. V. Patel,Private,44000,Government Scheme,Jaipur,16.0,True,2025,2025-11,2750.0,Teen (13-17),OK,False
+PAT0431,Manish Bansal,49,Female,A-,Dermatology,Psoriasis,2025-11-27,,Admitted,Dr. T. Das,Semi-Private,32500,Government Scheme,Jaipur,,False,2025,2025-11,,Middle-Aged (35-54),OK,False
+PAT0337,Manish Das,82,Male,B+,Urology,Bladder condition,2025-11-28,2025-12-15,Discharged,Dr. D. Roy,ICU,95000,Insured,Agra,17.0,True,2025,2025-11,5588.24,Elderly (75+),OK,False
+PAT0677,Sneha Sharma,52,Male,O+,Oncology,Chemotherapy follow-up,2025-11-28,2025-11-29,Discharged,Dr. T. Das,Semi-Private,18000,Government Scheme,Meerut,1.0,True,2025,2025-11,18000.0,Middle-Aged (35-54),OK,False
+PAT0577,Meera Mishra,11,Other,O-,Neurology,Stroke assessment,2025-11-28,2025-11-29,Discharged,Dr. I. Kapoor,General Ward,85500,Insured,Meerut,1.0,True,2025,2025-11,85500.0,Child (0-12),OK,False
+PAT0425,Arjun Chopra,12,Other,AB-,Dermatology,Eczema,2025-11-28,2025-12-02,Discharged,Dr. V. Patel,ICU,187500,Self-pay,Lucknow,4.0,True,2025,2025-11,46875.0,Child (0-12),OK,False
+PAT0569,Kabir Jain,88,Other,O+,Orthopedics,Back pain,2025-11-28,,Admitted,Dr. R. Mehta,General Ward,144000,Insured,New Delhi,,False,2025,2025-11,,Elderly (75+),OK,False
+PAT0077,Ira Gupta,46,Male,B-,Cardiology,Chest pain,2025-11-29,2025-12-09,Discharged,Dr. I. Kapoor,Semi-Private,45000,Self-pay,Faridabad,10.0,True,2025,2025-11,4500.0,Middle-Aged (35-54),OK,False
+PAT0194,Diya Jain,2,Male,A-,ENT,Ear infection,2025-11-29,,Admitted,Dr. I. Kapoor,Semi-Private,176500,Pending Verification,Gurugram,,False,2025,2025-11,,Child (0-12),OK,False
+PAT0578,Simran Malhotra,7,Other,AB-,Gastroenterology,Acid reflux,2025-11-29,2025-12-06,Discharged,Dr. F. Ali,General Ward,141500,Pending Verification,Faridabad,7.0,True,2025,2025-11,20214.29,Child (0-12),OK,False
+PAT0615,Reyansh Yadav,50,Male,A+,Orthopedics,Ligament injury,2025-11-30,2025-12-14,Discharged,Dr. F. Ali,Private,166500,Insured,Gurugram,14.0,True,2025,2025-11,11892.86,Middle-Aged (35-54),OK,False
+PAT0242,Ananya Khan,58,Female,B-,General Medicine,Viral infection,2025-12-01,,Admitted,Dr. I. Kapoor,General Ward,41000,Insured,Gurugram,,False,2025,2025-12,,Senior (55-74),OK,False
+PAT0705,Reyansh Das,36,Other,O-,Orthopedics,Fracture,2025-12-01,,Admitted,Dr. D. Roy,Semi-Private,237500,Pending Verification,Faridabad,,False,2025,2025-12,,Middle-Aged (35-54),OK,False
+PAT0453,Pooja Khan,83,Female,B-,Gynecology,Endometriosis,2025-12-02,,Admitted,Dr. I. Kapoor,General Ward,195000,Self-pay,Gurugram,,False,2025,2025-12,,Elderly (75+),OK,False
+PAT0441,Pooja Mehta,67,Female,A+,Dermatology,Skin infection,2025-12-02,2025-12-06,Discharged,Dr. M. Rao,General Ward,2500,Government Scheme,New Delhi,4.0,True,2025,2025-12,625.0,Senior (55-74),OK,False
+PAT0219,Sneha Reddy,59,Other,A-,Gastroenterology,Irritable bowel syndrome,2025-12-02,2025-12-05,Discharged,Dr. P. Verma,ICU,212500,Self-pay,Chandigarh,3.0,True,2025,2025-12,70833.33,Senior (55-74),OK,False
+PAT0162,Arjun Gupta,86,Female,O-,Pulmonology,Pneumonia,2025-12-02,2025-12-15,Discharged,Dr. P. Verma,General Ward,68000,Pending Verification,Noida,13.0,True,2025,2025-12,5230.77,Elderly (75+),OK,False
+PAT0826,Vikram Gupta,35,Female,O-,Dermatology,Eczema,2025-12-04,,Admitted,Dr. S. Khan,Private,222000,Self-pay,Meerut,,False,2025,2025-12,,Middle-Aged (35-54),OK,False
+PAT0661,Kabir Khan,49,Male,O+,Orthopedics,Osteoarthritis,2025-12-05,,Admitted,Dr. T. Das,General Ward,85500,Pending Verification,Ghaziabad,,False,2025,2025-12,,Middle-Aged (35-54),OK,False
+PAT0749,Karan Kapoor,47,Other,AB-,Orthopedics,Osteoarthritis,2025-12-06,,Admitted,Dr. D. Roy,Private,55000,Pending Verification,Faridabad,,False,2025,2025-12,,Middle-Aged (35-54),OK,False
+PAT0706,Aadhya Jain,83,Male,O+,General Medicine,Viral infection,2025-12-07,2025-12-10,Discharged,Dr. P. Verma,Private,31000,Government Scheme,Faridabad,3.0,True,2025,2025-12,10333.33,Elderly (75+),OK,False
+PAT0030,Riya Kumar,86,Other,AB+,Orthopedics,Osteoarthritis,2025-12-07,,Admitted,Dr. F. Ali,General Ward,99000,Insured,Chandigarh,,False,2025,2025-12,,Elderly (75+),OK,False
+PAT0892,Ira Malhotra,84,Male,A+,Oncology,Chemotherapy follow-up,2025-12-10,,Admitted,Dr. K. Singh,General Ward,75500,Self-pay,Meerut,,False,2025,2025-12,,Elderly (75+),OK,False
+PAT0437,Tanya Verma,53,Other,AB+,Pulmonology,Pneumonia,2025-12-10,,Admitted,Dr. V. Patel,General Ward,54500,Government Scheme,Jaipur,,False,2025,2025-12,,Middle-Aged (35-54),OK,False
+PAT0735,Diya Mishra,16,Male,AB+,Neurology,Stroke assessment,2025-12-13,2025-12-31,Discharged,Dr. P. Verma,General Ward,190000,Pending Verification,Noida,18.0,True,2025,2025-12,10555.56,Teen (13-17),OK,False
+PAT0095,Myra Singh,52,Other,AB-,Gynecology,Menstrual disorder,2025-12-14,,Admitted,Dr. K. Singh,Private,97000,Self-pay,Chandigarh,,False,2025,2025-12,,Middle-Aged (35-54),OK,False
+PAT0356,Dev Saxena,33,Other,AB+,Dermatology,Skin infection,2025-12-15,2026-01-01,Discharged,Dr. M. Rao,ICU,198500,Self-pay,Jaipur,17.0,True,2025,2025-12,11676.47,Young Adult (18-34),OK,False
+PAT0618,Myra Kapoor,24,Female,AB-,Cardiology,Chest pain,2025-12-15,,Admitted,Dr. N. Gupta,General Ward,30500,Insured,Agra,,False,2025,2025-12,,Young Adult (18-34),OK,False
+PAT0597,Nisha Das,6,Other,B+,Dermatology,Eczema,2025-12-15,,Admitted,Dr. F. Ali,General Ward,238500,Pending Verification,Chandigarh,,False,2025,2025-12,,Child (0-12),OK,False
+PAT0600,Rohan Das,65,Female,AB-,Gastroenterology,Irritable bowel syndrome,2025-12-16,,Admitted,Dr. K. Singh,Semi-Private,40000,Pending Verification,Noida,,False,2025,2025-12,,Senior (55-74),OK,False
+PAT0306,Simran Roy,82,Male,AB-,Cardiology,Hypertension,2025-12-16,,Admitted,Dr. A. Sharma,Semi-Private,127500,Self-pay,Lucknow,,False,2025,2025-12,,Elderly (75+),OK,False
+PAT0462,Priya Saxena,59,Male,AB-,Cardiology,Chest pain,2025-12-18,2026-01-03,Discharged,Dr. K. Singh,Private,75500,Self-pay,New Delhi,16.0,True,2025,2025-12,4718.75,Senior (55-74),OK,False
+PAT0455,Priya Gupta,79,Male,AB+,General Medicine,Diabetes follow-up,2025-12-19,2025-12-20,Discharged,Dr. K. Singh,General Ward,1500,Government Scheme,Faridabad,1.0,True,2025,2025-12,1500.0,Elderly (75+),OK,False
+PAT0970,Amit Kapoor,89,Female,O-,Dermatology,Eczema,2025-12-20,,Admitted,Dr. R. Mehta,Private,96500,Insured,Gurugram,,False,2025,2025-12,,Elderly (75+),OK,False
+PAT0190,Reyansh Yadav,56,Female,O+,General Medicine,Fever,2025-12-21,2025-12-25,Discharged,Dr. A. Sharma,Private,202000,Pending Verification,Chandigarh,4.0,True,2025,2025-12,50500.0,Senior (55-74),OK,False
+PAT0050,Ira Kapoor,85,Female,AB-,Cardiology,Hypertension,2025-12-22,,Admitted,Dr. M. Rao,ICU,28500,Pending Verification,Jaipur,,False,2025,2025-12,,Elderly (75+),OK,False
+PAT0066,Aadhya Singh,43,Other,B+,Gastroenterology,Gallstones,2025-12-23,,Admitted,Dr. M. Rao,ICU,75000,Pending Verification,Agra,,False,2025,2025-12,,Middle-Aged (35-54),OK,False
+PAT0407,Ishaan Verma,80,Male,B-,Orthopedics,Osteoarthritis,2025-12-25,,Admitted,Dr. D. Roy,Private,41000,Insured,Faridabad,,False,2025,2025-12,,Elderly (75+),OK,False
+PAT0098,Nisha Saxena,15,Male,B-,Neurology,Neuropathy,2025-12-25,,Admitted,Dr. V. Patel,General Ward,157000,Government Scheme,New Delhi,,False,2025,2025-12,,Teen (13-17),OK,False
+PAT0126,Rohan Chopra,83,Other,O-,Cardiology,Coronary artery disease,2025-12-27,,Admitted,Dr. S. Khan,General Ward,184500,Pending Verification,New Delhi,,False,2025,2025-12,,Elderly (75+),OK,False
+PAT0124,Pooja Khan,24,Other,AB-,ENT,Sinusitis,2025-12-28,2026-01-11,Discharged,Dr. V. Patel,General Ward,101000,Pending Verification,New Delhi,14.0,True,2025,2025-12,7214.29,Young Adult (18-34),OK,False
+PAT0660,Myra Jain,29,Male,AB+,Urology,Prostate assessment,2025-12-30,,Admitted,Dr. I. Kapoor,General Ward,146500,Insured,Gurugram,,False,2025,2025-12,,Young Adult (18-34),OK,False
+PAT0387,Ishaan Kumar,14,Male,AB-,Cardiology,Arrhythmia,2025-12-31,2026-01-18,Discharged,Dr. T. Das,Semi-Private,6500,Pending Verification,Jaipur,18.0,True,2025,2025-12,361.11,Teen (13-17),OK,False
+PAT0818,Pooja Reddy,28,Male,B+,Orthopedics,Back pain,2026-01-02,2026-01-05,Discharged,Dr. R. Mehta,General Ward,83000,Insured,Jaipur,3.0,True,2026,2026-01,27666.67,Young Adult (18-34),OK,False
+PAT0319,Nisha Kapoor,28,Other,O-,Oncology,Tumour evaluation,2026-01-05,,Admitted,Dr. R. Mehta,Private,115500,Self-pay,Meerut,,False,2026,2026-01,,Young Adult (18-34),OK,False
+PAT0522,Tanya Verma,82,Male,AB+,Dermatology,Psoriasis,2026-01-05,,Admitted,Dr. V. Patel,General Ward,133000,Self-pay,Gurugram,,False,2026,2026-01,,Elderly (75+),OK,False
+PAT0166,Manish Kapoor,8,Other,B-,General Medicine,Viral infection,2026-01-06,2026-01-10,Discharged,Dr. S. Khan,Private,220000,Pending Verification,Faridabad,4.0,True,2026,2026-01,55000.0,Child (0-12),OK,False
+PAT0092,Reyansh Verma,65,Other,AB+,Gastroenterology,Irritable bowel syndrome,2026-01-06,2026-01-21,Discharged,Dr. D. Roy,General Ward,17000,Pending Verification,Lucknow,15.0,True,2026,2026-01,1133.33,Senior (55-74),OK,False
+PAT0009,Kavya Verma,66,Female,A-,Gynecology,Endometriosis,2026-01-06,2026-01-11,Discharged,Dr. D. Roy,Semi-Private,204000,Pending Verification,Meerut,5.0,True,2026,2026-01,40800.0,Senior (55-74),OK,False
+PAT0630,Dev Ali,64,Other,B-,Gastroenterology,Acid reflux,2026-01-07,2026-01-16,Discharged,Dr. P. Verma,ICU,29500,Government Scheme,Meerut,9.0,True,2026,2026-01,3277.78,Senior (55-74),OK,False
+PAT0255,Saanvi Singh,85,Other,AB-,Pulmonology,Pneumonia,2026-01-09,2026-01-21,Discharged,Dr. K. Singh,Semi-Private,41500,Pending Verification,Chandigarh,12.0,True,2026,2026-01,3458.33,Elderly (75+),OK,False
+PAT0214,Kabir Singh,70,Male,B-,Pulmonology,Pneumonia,2026-01-11,2026-01-26,Discharged,Dr. A. Sharma,ICU,68500,Government Scheme,Faridabad,15.0,True,2026,2026-01,4566.67,Senior (55-74),OK,False
+PAT0504,Aditya Jain,59,Female,B+,ENT,Tonsillitis,2026-01-12,2026-01-19,Discharged,Dr. R. Mehta,General Ward,43500,Government Scheme,Faridabad,7.0,True,2026,2026-01,6214.29,Senior (55-74),OK,False
+PAT0234,Dev Singh,14,Other,B-,Orthopedics,Fracture,2026-01-12,2026-01-21,Discharged,Dr. A. Sharma,General Ward,64000,Insured,Chandigarh,9.0,True,2026,2026-01,7111.11,Teen (13-17),OK,False
+PAT0275,Saanvi Singh,65,Other,A+,Dermatology,Acne,2026-01-13,,Admitted,Dr. K. Singh,ICU,153500,Pending Verification,Gurugram,,False,2026,2026-01,,Senior (55-74),OK,False
+PAT0150,Arjun Saxena,87,Male,AB+,Cardiology,Hypertension,2026-01-13,,Admitted,Dr. I. Kapoor,ICU,69000,Self-pay,New Delhi,,False,2026,2026-01,,Elderly (75+),OK,False
+PAT0088,Reyansh Singh,57,Male,AB-,General Medicine,Fever,2026-01-15,2026-01-30,Discharged,Dr. A. Sharma,ICU,72000,Self-pay,Faridabad,15.0,True,2026,2026-01,4800.0,Senior (55-74),OK,False
+PAT0087,Karan Gupta,76,Other,O+,Gastroenterology,Acid reflux,2026-01-15,,Admitted,Dr. T. Das,ICU,241500,Government Scheme,New Delhi,,False,2026,2026-01,,Elderly (75+),OK,False
+PAT0143,Meera Das,31,Female,O-,Orthopedics,Osteoarthritis,2026-01-15,2026-01-26,Discharged,Dr. S. Khan,General Ward,14000,Government Scheme,Lucknow,11.0,True,2026,2026-01,1272.73,Young Adult (18-34),OK,False
+PAT0222,Sneha Kumar,51,Male,O+,Neurology,Migraine,2026-01-16,2026-01-18,Discharged,Dr. F. Ali,General Ward,1500,Self-pay,Chandigarh,2.0,True,2026,2026-01,750.0,Middle-Aged (35-54),OK,False
+PAT0510,Rohan Malhotra,70,Other,A-,Orthopedics,Fracture,2026-01-17,,Admitted,Dr. M. Rao,ICU,198000,Self-pay,Chandigarh,,False,2026,2026-01,,Senior (55-74),OK,False
+PAT0440,Meera Sharma,12,Other,O-,Neurology,Epilepsy,2026-01-19,2026-01-26,Discharged,Dr. P. Verma,Private,237500,Pending Verification,Agra,7.0,True,2026,2026-01,33928.57,Child (0-12),OK,False
+PAT0517,Sneha Bansal,53,Male,B+,ENT,Hearing assessment,2026-01-20,2026-01-21,Discharged,Dr. F. Ali,Semi-Private,52500,Self-pay,Lucknow,1.0,True,2026,2026-01,52500.0,Middle-Aged (35-54),OK,False
+PAT0688,Aadhya Mishra,10,Female,B-,Dermatology,Acne,2026-01-20,,Admitted,Dr. P. Verma,General Ward,4500,Government Scheme,Chandigarh,,False,2026,2026-01,,Child (0-12),OK,False
+PAT0645,Manish Reddy,24,Female,A+,General Medicine,Diabetes follow-up,2026-01-20,2026-02-02,Discharged,Dr. K. Singh,General Ward,143500,Insured,Gurugram,13.0,True,2026,2026-01,11038.46,Young Adult (18-34),OK,False
+PAT0338,Ira Mishra,52,Male,O-,Dermatology,Eczema,2026-01-21,2026-02-07,Discharged,Dr. V. Patel,Semi-Private,114000,Self-pay,Noida,17.0,True,2026,2026-01,6705.88,Middle-Aged (35-54),OK,False
+PAT0114,Pooja Kapoor,17,Other,A-,Pulmonology,COPD assessment,2026-01-21,,Admitted,Dr. V. Patel,Private,6000,Government Scheme,Ghaziabad,,False,2026,2026-01,,Teen (13-17),OK,False
+PAT0421,Amit Saxena,51,Other,A+,ENT,Sinusitis,2026-01-25,,Admitted,Dr. T. Das,ICU,213000,Insured,Noida,,False,2026,2026-01,,Middle-Aged (35-54),OK,False
+PAT0292,Kavya Gupta,33,Other,B-,Gastroenterology,Acid reflux,2026-01-25,2026-02-12,Discharged,Dr. N. Gupta,ICU,170500,Insured,Agra,18.0,True,2026,2026-01,9472.22,Young Adult (18-34),OK,False
+PAT0197,Aadhya Ali,57,Male,B+,ENT,Tonsillitis,2026-01-25,,Admitted,Dr. K. Singh,Semi-Private,124000,Government Scheme,Gurugram,,False,2026,2026-01,,Senior (55-74),OK,False
+PAT0426,Rahul Gupta,43,Other,B+,Pulmonology,Bronchitis,2026-01-25,2026-01-31,Discharged,Dr. S. Khan,General Ward,108500,Government Scheme,Ghaziabad,6.0,True,2026,2026-01,18083.33,Middle-Aged (35-54),OK,False
+PAT0265,Meera Das,24,Female,O-,Oncology,Lymphoma assessment,2026-01-26,,Admitted,Dr. N. Gupta,Semi-Private,215500,Government Scheme,Meerut,,False,2026,2026-01,,Young Adult (18-34),OK,False
+PAT0085,Pooja Mishra,14,Female,A+,ENT,Tonsillitis,2026-01-26,,Admitted,Dr. I. Kapoor,Semi-Private,167000,Insured,Chandigarh,,False,2026,2026-01,,Teen (13-17),OK,False
+PAT0783,Riya Malhotra,76,Female,B+,ENT,Ear infection,2026-01-27,,Admitted,Dr. D. Roy,ICU,21500,Insured,Noida,,False,2026,2026-01,,Elderly (75+),OK,False
+PAT0078,Ishaan Chopra,75,Female,AB+,ENT,Hearing assessment,2026-01-27,2026-02-12,Discharged,Dr. N. Gupta,General Ward,231500,Pending Verification,Ghaziabad,16.0,True,2026,2026-01,14468.75,Elderly (75+),OK,False
+PAT0655,Reyansh Khan,57,Male,AB-,Dermatology,Eczema,2026-01-27,2026-02-02,Discharged,Dr. N. Gupta,General Ward,202500,Government Scheme,Noida,6.0,True,2026,2026-01,33750.0,Senior (55-74),OK,False
+PAT0235,Neha Bansal,5,Other,B-,Oncology,Breast cancer assessment,2026-01-28,2026-02-03,Discharged,Dr. P. Verma,ICU,235500,Government Scheme,Ghaziabad,6.0,True,2026,2026-01,39250.0,Child (0-12),OK,False
+PAT0540,Riya Chopra,41,Male,O-,Neurology,Migraine,2026-01-28,,Admitted,Dr. A. Sharma,Semi-Private,144000,Government Scheme,Gurugram,,False,2026,2026-01,,Middle-Aged (35-54),OK,False
+PAT0718,Vikram Malhotra,83,Male,B+,Orthopedics,Fracture,2026-01-29,,Admitted,Dr. K. Singh,General Ward,184000,Self-pay,Lucknow,,False,2026,2026-01,,Elderly (75+),OK,False
+PAT0010,Meera Das,77,Other,A+,Neurology,Migraine,2026-01-30,,Admitted,Dr. D. Roy,Private,198000,Government Scheme,Faridabad,,False,2026,2026-01,,Elderly (75+),OK,False
+PAT0605,Diya Khan,70,Female,AB+,Oncology,Breast cancer assessment,2026-02-04,2026-02-21,Discharged,Dr. D. Roy,Semi-Private,7000,Insured,Agra,17.0,True,2026,2026-02,411.76,Senior (55-74),OK,False
+PAT0203,Rahul Kapoor,87,Other,B+,Oncology,Breast cancer assessment,2026-02-05,,Admitted,Dr. A. Sharma,ICU,28000,Government Scheme,Lucknow,,False,2026,2026-02,,Elderly (75+),OK,False
+PAT0712,Priya Malhotra,10,Other,AB+,Oncology,Chemotherapy follow-up,2026-02-05,,Admitted,Dr. F. Ali,ICU,26000,Self-pay,Jaipur,,False,2026,2026-02,,Child (0-12),OK,False
+PAT0514,Amit Kapoor,41,Other,A+,Pulmonology,Pneumonia,2026-02-08,2026-02-24,Discharged,Dr. M. Rao,Semi-Private,184500,Pending Verification,Jaipur,16.0,True,2026,2026-02,11531.25,Middle-Aged (35-54),OK,False
+PAT0535,Rahul Patel,89,Female,A-,Orthopedics,Back pain,2026-02-09,,Admitted,Dr. P. Verma,Private,52500,Pending Verification,Faridabad,,False,2026,2026-02,,Elderly (75+),OK,False
+PAT0371,Nisha Saxena,57,Male,O-,Urology,Bladder condition,2026-02-09,,Admitted,Dr. S. Khan,Semi-Private,220000,Insured,Gurugram,,False,2026,2026-02,,Senior (55-74),OK,False
+PAT0759,Karan Bansal,30,Other,AB-,Urology,UTI,2026-02-09,2026-02-24,Discharged,Dr. T. Das,General Ward,128000,Self-pay,Chandigarh,15.0,True,2026,2026-02,8533.33,Young Adult (18-34),OK,False
+PAT0354,Kabir Sharma,76,Other,A-,Urology,Kidney stone,2026-02-09,,Admitted,Dr. V. Patel,Private,187000,Government Scheme,Jaipur,,False,2026,2026-02,,Elderly (75+),OK,False
+PAT0833,Aadhya Chopra,66,Female,AB+,Orthopedics,Back pain,2026-02-11,,Admitted,Dr. R. Mehta,General Ward,167500,Pending Verification,Lucknow,,False,2026,2026-02,,Senior (55-74),OK,False
+PAT0279,Pooja Roy,66,Male,AB+,ENT,Tonsillitis,2026-02-11,2026-02-12,Discharged,Dr. D. Roy,General Ward,124500,Insured,Jaipur,1.0,True,2026,2026-02,124500.0,Senior (55-74),OK,False
+PAT0137,Myra Saxena,68,Male,A-,Dermatology,Acne,2026-02-12,,Admitted,Dr. K. Singh,General Ward,116500,Pending Verification,Agra,,False,2026,2026-02,,Senior (55-74),OK,False
+PAT0987,Simran Singh,55,Female,B+,Oncology,Breast cancer assessment,2026-02-14,,Admitted,Dr. I. Kapoor,General Ward,186000,Self-pay,Jaipur,,False,2026,2026-02,,Senior (55-74),OK,False
+PAT0059,Rahul Verma,10,Other,B+,Neurology,Epilepsy,2026-02-15,,Admitted,Dr. I. Kapoor,Private,23000,Self-pay,Faridabad,,False,2026,2026-02,,Child (0-12),OK,False
+PAT0900,Aadhya Saxena,16,Male,A-,Orthopedics,Fracture,2026-02-16,2026-02-26,Discharged,Dr. R. Mehta,Private,244500,Pending Verification,Lucknow,10.0,True,2026,2026-02,24450.0,Teen (13-17),OK,False
+PAT0035,Ishaan Bansal,71,Female,O+,Oncology,Chemotherapy follow-up,2026-02-17,,Admitted,Dr. I. Kapoor,Private,105000,Insured,Ghaziabad,,False,2026,2026-02,,Senior (55-74),OK,False
+PAT0304,Neha Sharma,5,Other,A-,Neurology,Stroke assessment,2026-02-18,,Admitted,Dr. V. Patel,Semi-Private,169000,Pending Verification,Jaipur,,False,2026,2026-02,,Child (0-12),OK,False
+PAT0863,Riya Patel,4,Other,B-,ENT,Sinusitis,2026-02-18,2026-02-20,Discharged,Dr. D. Roy,General Ward,129000,Pending Verification,Jaipur,2.0,True,2026,2026-02,64500.0,Child (0-12),OK,False
+PAT0633,Pooja Chopra,16,Other,O-,Gynecology,Prenatal care,2026-02-21,,Admitted,Dr. V. Patel,General Ward,227500,Self-pay,New Delhi,,False,2026,2026-02,,Teen (13-17),OK,False
+PAT0797,Karan Chopra,67,Female,B+,Urology,Bladder condition,2026-02-21,,Admitted,Dr. D. Roy,General Ward,10500,Self-pay,Noida,,False,2026,2026-02,,Senior (55-74),OK,False
+PAT0788,Priya Yadav,47,Other,AB-,Gynecology,PCOS,2026-02-23,2026-03-10,Discharged,Dr. D. Roy,ICU,131000,Pending Verification,Ghaziabad,15.0,True,2026,2026-02,8733.33,Middle-Aged (35-54),OK,False
+PAT0460,Vivaan Mishra,5,Other,AB-,Dermatology,Eczema,2026-02-25,,Admitted,Dr. I. Kapoor,ICU,247500,Insured,Gurugram,,False,2026,2026-02,,Child (0-12),OK,False
+PAT0803,Ira Kapoor,1,Female,AB+,Gastroenterology,Gallstones,2026-02-27,,Admitted,Dr. D. Roy,Private,80000,Pending Verification,Noida,,False,2026,2026-02,,Child (0-12),OK,False
+PAT0561,Dev Patel,55,Female,AB+,Gastroenterology,Acid reflux,2026-02-27,,Admitted,Dr. K. Singh,ICU,155500,Government Scheme,Chandigarh,,False,2026,2026-02,,Senior (55-74),OK,False
+PAT0358,Neha Das,67,Female,B-,Oncology,Breast cancer assessment,2026-02-27,,Admitted,Dr. R. Mehta,ICU,173500,Government Scheme,Faridabad,,False,2026,2026-02,,Senior (55-74),OK,False
+PAT0285,Kabir Bansal,18,Male,O-,Dermatology,Acne,2026-02-28,2026-03-05,Discharged,Dr. K. Singh,Semi-Private,200500,Insured,Chandigarh,5.0,True,2026,2026-02,40100.0,Young Adult (18-34),OK,False
+PAT0432,Vivaan Saxena,79,Female,A-,Pulmonology,COPD assessment,2026-02-28,2026-03-07,Discharged,Dr. F. Ali,Private,110500,Government Scheme,Ghaziabad,7.0,True,2026,2026-02,15785.71,Elderly (75+),OK,False
+PAT0804,Ishaan Kapoor,4,Male,AB-,Cardiology,Arrhythmia,2026-03-01,2026-03-02,Discharged,Dr. S. Khan,ICU,63000,Pending Verification,Noida,1.0,True,2026,2026-03,63000.0,Child (0-12),OK,False
+PAT0564,Saanvi Saxena,24,Male,B-,Neurology,Migraine,2026-03-01,,Admitted,Dr. A. Sharma,Semi-Private,233500,Insured,Chandigarh,,False,2026,2026-03,,Young Adult (18-34),OK,False
+PAT0676,Neha Mehta,42,Other,B-,Cardiology,Chest pain,2026-03-02,2026-03-13,Discharged,Dr. M. Rao,General Ward,60500,Self-pay,Faridabad,11.0,True,2026,2026-03,5500.0,Middle-Aged (35-54),OK,False
+PAT0273,Kabir Mishra,57,Male,AB-,Dermatology,Eczema,2026-03-03,2026-03-10,Discharged,Dr. V. Patel,Semi-Private,18000,Government Scheme,Agra,7.0,True,2026,2026-03,2571.43,Senior (55-74),OK,False
+PAT0430,Diya Ali,87,Other,B+,Neurology,Neuropathy,2026-03-03,2026-03-09,Discharged,Dr. F. Ali,Private,239500,Insured,Faridabad,6.0,True,2026,2026-03,39916.67,Elderly (75+),OK,False
+PAT0060,Meera Malhotra,49,Male,O+,Pulmonology,Pneumonia,2026-03-03,2026-03-20,Discharged,Dr. I. Kapoor,General Ward,157500,Insured,Noida,17.0,True,2026,2026-03,9264.71,Middle-Aged (35-54),OK,False
+PAT0859,Aarav Chopra,19,Male,A-,Gastroenterology,Irritable bowel syndrome,2026-03-03,,Admitted,Dr. A. Sharma,Private,10000,Pending Verification,New Delhi,,False,2026,2026-03,,Young Adult (18-34),OK,False
+PAT0659,Riya Sharma,58,Other,AB-,General Medicine,Viral infection,2026-03-04,2026-03-19,Discharged,Dr. I. Kapoor,Semi-Private,79500,Insured,Chandigarh,15.0,True,2026,2026-03,5300.0,Senior (55-74),OK,False
+PAT0986,Arjun Ali,69,Other,A+,Neurology,Neuropathy,2026-03-04,,Admitted,Dr. T. Das,General Ward,76000,Pending Verification,New Delhi,,False,2026,2026-03,,Senior (55-74),OK,False
+PAT0144,Tanya Yadav,42,Other,B-,ENT,Ear infection,2026-03-05,2026-03-11,Discharged,Dr. T. Das,ICU,129000,Government Scheme,Chandigarh,6.0,True,2026,2026-03,21500.0,Middle-Aged (35-54),OK,False
+PAT0911,Saanvi Saxena,79,Other,B-,Cardiology,Arrhythmia,2026-03-05,,Admitted,Dr. T. Das,Semi-Private,226000,Government Scheme,Noida,,False,2026,2026-03,,Elderly (75+),OK,False
+PAT0152,Kabir Kapoor,89,Male,O-,Oncology,Tumour evaluation,2026-03-05,2026-03-19,Discharged,Dr. F. Ali,Semi-Private,134000,Self-pay,Agra,14.0,True,2026,2026-03,9571.43,Elderly (75+),OK,False
+PAT0123,Arjun Ali,9,Male,A+,Pediatrics,Asthma,2026-03-06,,Admitted,Dr. F. Ali,Semi-Private,76000,Pending Verification,New Delhi,,False,2026,2026-03,,Child (0-12),OK,False
+PAT0603,Vikram Malhotra,88,Other,AB-,Dermatology,Psoriasis,2026-03-06,,Admitted,Dr. A. Sharma,Private,231500,Self-pay,Lucknow,,False,2026,2026-03,,Elderly (75+),OK,False
+PAT0345,Vikram Bansal,6,Other,B-,Pulmonology,COPD assessment,2026-03-07,,Admitted,Dr. M. Rao,Private,152000,Insured,Lucknow,,False,2026,2026-03,,Child (0-12),OK,False
+PAT0634,Aarav Mehta,41,Male,AB-,Dermatology,Eczema,2026-03-07,,Admitted,Dr. I. Kapoor,General Ward,190000,Self-pay,Lucknow,,False,2026,2026-03,,Middle-Aged (35-54),OK,False
+PAT0613,Kabir Mishra,37,Female,A+,ENT,Sinusitis,2026-03-08,2026-03-18,Discharged,Dr. V. Patel,Private,18500,Insured,Lucknow,10.0,True,2026,2026-03,1850.0,Middle-Aged (35-54),OK,False
+PAT0741,Kavya Gupta,71,Other,AB-,Neurology,Neuropathy,2026-03-08,,Admitted,Dr. V. Patel,ICU,35000,Insured,Faridabad,,False,2026,2026-03,,Senior (55-74),OK,False
+PAT0898,Dev Patel,81,Female,O-,Gynecology,PCOS,2026-03-08,2026-03-24,Discharged,Dr. S. Khan,General Ward,108500,Government Scheme,Agra,16.0,True,2026,2026-03,6781.25,Elderly (75+),OK,False
+PAT0953,Aadhya Singh,43,Other,B+,Orthopedics,Back pain,2026-03-08,,Admitted,Dr. N. Gupta,Semi-Private,121000,Self-pay,New Delhi,,False,2026,2026-03,,Middle-Aged (35-54),OK,False
+PAT0312,Aarav Gupta,14,Male,A+,Dermatology,Eczema,2026-03-09,2026-03-26,Discharged,Dr. P. Verma,Private,193500,Self-pay,Ghaziabad,17.0,True,2026,2026-03,11382.35,Teen (13-17),OK,False
+PAT0003,Ishaan Yadav,36,Female,A-,General Medicine,Diabetes follow-up,2026-03-09,,Admitted,Dr. M. Rao,General Ward,93000,Government Scheme,Meerut,,False,2026,2026-03,,Middle-Aged (35-54),OK,False
+PAT0503,Aditya Reddy,7,Male,O-,Urology,Bladder condition,2026-03-10,,Admitted,Dr. V. Patel,General Ward,121500,Government Scheme,Chandigarh,,False,2026,2026-03,,Child (0-12),OK,False
+PAT0348,Ananya Jain,79,Other,B-,Pulmonology,COPD assessment,2026-03-10,,Admitted,Dr. V. Patel,ICU,47000,Government Scheme,Agra,,False,2026,2026-03,,Elderly (75+),OK,False
+PAT0459,Ira Patel,50,Female,O+,Pulmonology,Asthma,2026-03-11,,Admitted,Dr. I. Kapoor,ICU,218000,Self-pay,Agra,,False,2026,2026-03,,Middle-Aged (35-54),OK,False
+PAT0497,Simran Singh,62,Other,O-,Cardiology,Chest pain,2026-03-12,,Admitted,Dr. P. Verma,General Ward,144000,Insured,Lucknow,,False,2026,2026-03,,Senior (55-74),OK,False
+PAT0206,Simran Patel,30,Male,B+,Pulmonology,COPD assessment,2026-03-13,,Admitted,Dr. M. Rao,General Ward,190000,Self-pay,Chandigarh,,False,2026,2026-03,,Young Adult (18-34),OK,False
+PAT0446,Vikram Saxena,23,Other,O-,Neurology,Stroke assessment,2026-03-13,,Admitted,Dr. N. Gupta,Private,210500,Self-pay,Agra,,False,2026,2026-03,,Young Adult (18-34),OK,False
+PAT0582,Aadhya Kumar,66,Male,B+,Urology,Bladder condition,2026-03-13,2026-03-15,Discharged,Dr. V. Patel,General Ward,75500,Pending Verification,Lucknow,2.0,True,2026,2026-03,37750.0,Senior (55-74),OK,False
+PAT0496,Myra Kumar,42,Other,B+,Cardiology,Hypertension,2026-03-15,2026-03-23,Discharged,Dr. M. Rao,General Ward,11500,Pending Verification,Agra,8.0,True,2026,2026-03,1437.5,Middle-Aged (35-54),OK,False
+PAT0744,Vikram Kapoor,14,Other,B+,Urology,UTI,2026-03-16,2026-04-01,Discharged,Dr. I. Kapoor,Semi-Private,60000,Insured,Gurugram,16.0,True,2026,2026-03,3750.0,Teen (13-17),OK,False
+PAT0601,Dev Kapoor,53,Male,AB-,Orthopedics,Fracture,2026-03-16,,Admitted,Dr. T. Das,Semi-Private,198500,Insured,Agra,,False,2026,2026-03,,Middle-Aged (35-54),OK,False
+PAT0207,Vikram Mehta,1,Female,AB+,ENT,Sinusitis,2026-03-16,,Admitted,Dr. I. Kapoor,General Ward,206000,Self-pay,Jaipur,,False,2026,2026-03,,Child (0-12),OK,False
+PAT0233,Aditya Saxena,68,Male,A-,Oncology,Lymphoma assessment,2026-03-16,,Admitted,Dr. T. Das,Private,15500,Pending Verification,Meerut,,False,2026,2026-03,,Senior (55-74),OK,False
+PAT0017,Myra Verma,55,Male,A-,Urology,Kidney stone,2026-03-18,,Admitted,Dr. M. Rao,Private,206000,Insured,Noida,,False,2026,2026-03,,Senior (55-74),OK,False
+PAT0541,Kavya Saxena,50,Female,O-,Gastroenterology,Irritable bowel syndrome,2026-03-18,2026-03-28,Discharged,Dr. T. Das,Semi-Private,131000,Insured,Lucknow,10.0,True,2026,2026-03,13100.0,Middle-Aged (35-54),OK,False
+PAT0907,Aditya Das,34,Female,A-,Gastroenterology,Gallstones,2026-03-19,,Admitted,Dr. R. Mehta,Semi-Private,187500,Insured,Jaipur,,False,2026,2026-03,,Young Adult (18-34),OK,False
+PAT0402,Riya Ali,16,Female,A+,Oncology,Lymphoma assessment,2026-03-21,,Admitted,Dr. A. Sharma,Private,135500,Insured,Jaipur,,False,2026,2026-03,,Teen (13-17),OK,False
+PAT0287,Myra Jain,52,Male,A+,ENT,Sinusitis,2026-03-21,,Admitted,Dr. V. Patel,Semi-Private,188500,Government Scheme,New Delhi,,False,2026,2026-03,,Middle-Aged (35-54),OK,False
+PAT0468,Saanvi Yadav,58,Other,A+,Pulmonology,Asthma,2026-03-22,2026-04-01,Discharged,Dr. V. Patel,Private,246000,Pending Verification,Meerut,10.0,True,2026,2026-03,24600.0,Senior (55-74),OK,False
+PAT0011,Karan Das,1,Other,B+,Dermatology,Eczema,2026-03-22,2026-04-06,Discharged,Dr. D. Roy,Private,216500,Self-pay,Gurugram,15.0,True,2026,2026-03,14433.33,Child (0-12),OK,False
+PAT0573,Nisha Roy,63,Female,O-,Oncology,Tumour evaluation,2026-03-23,2026-04-03,Discharged,Dr. P. Verma,Semi-Private,15000,Self-pay,Gurugram,11.0,True,2026,2026-03,1363.64,Senior (55-74),OK,False
+PAT0806,Priya Saxena,17,Female,O+,Orthopedics,Back pain,2026-03-24,2026-03-28,Discharged,Dr. V. Patel,Semi-Private,244000,Government Scheme,Noida,4.0,True,2026,2026-03,61000.0,Teen (13-17),OK,False
+PAT0231,Aditya Singh,32,Male,O-,General Medicine,Diabetes follow-up,2026-03-24,2026-03-26,Discharged,Dr. N. Gupta,Semi-Private,32000,Insured,Gurugram,2.0,True,2026,2026-03,16000.0,Young Adult (18-34),OK,False
+PAT0381,Ishaan Mishra,12,Female,B-,General Medicine,Fever,2026-03-25,2026-04-02,Discharged,Dr. M. Rao,Private,202500,Pending Verification,Jaipur,8.0,True,2026,2026-03,25312.5,Child (0-12),OK,False
+PAT0646,Aarav Mehta,6,Female,AB+,Dermatology,Acne,2026-03-27,2026-04-08,Discharged,Dr. P. Verma,Private,185500,Self-pay,Jaipur,12.0,True,2026,2026-03,15458.33,Child (0-12),OK,False
+PAT0991,Karan Gupta,20,Other,B+,General Medicine,Fever,2026-03-27,,Admitted,Dr. M. Rao,Private,164500,Self-pay,New Delhi,,False,2026,2026-03,,Young Adult (18-34),OK,False
+PAT0895,Kabir Malhotra,35,Other,B-,Pulmonology,Pneumonia,2026-03-28,,Admitted,Dr. P. Verma,Private,60500,Pending Verification,Jaipur,,False,2026,2026-03,,Middle-Aged (35-54),OK,False
+PAT1000,Ananya Ali,1,Male,AB+,General Medicine,Routine check-up,2026-03-30,2026-04-14,Discharged,Dr. D. Roy,Semi-Private,85500,Pending Verification,Agra,15.0,True,2026,2026-03,5700.0,Child (0-12),OK,False
+PAT0702,Karan Khan,52,Other,AB-,Urology,Bladder condition,2026-03-31,2026-04-16,Discharged,Dr. T. Das,General Ward,189000,Pending Verification,Ghaziabad,16.0,True,2026,2026-03,11812.5,Middle-Aged (35-54),OK,False
+PAT0135,Ira Khan,86,Other,AB+,Orthopedics,Back pain,2026-04-01,2026-04-12,Discharged,Dr. S. Khan,Semi-Private,204500,Government Scheme,Agra,11.0,True,2026,2026-04,18590.91,Elderly (75+),OK,False
+PAT0629,Nisha Reddy,3,Male,B-,Pediatrics,Viral fever,2026-04-01,2026-04-09,Discharged,Dr. I. Kapoor,Private,208000,Self-pay,Noida,8.0,True,2026,2026-04,26000.0,Child (0-12),OK,False
+PAT0335,Rahul Gupta,73,Other,O-,Orthopedics,Back pain,2026-04-02,2026-04-08,Discharged,Dr. A. Sharma,Semi-Private,196000,Pending Verification,Noida,6.0,True,2026,2026-04,32666.67,Senior (55-74),OK,False
+PAT0427,Rohan Gupta,81,Female,B-,General Medicine,Diabetes follow-up,2026-04-02,,Admitted,Dr. I. Kapoor,Private,4500,Pending Verification,Chandigarh,,False,2026,2026-04,,Elderly (75+),OK,False
+PAT0415,Ishaan Roy,84,Other,B-,Oncology,Chemotherapy follow-up,2026-04-05,2026-04-12,Discharged,Dr. N. Gupta,Semi-Private,111500,Self-pay,Meerut,7.0,True,2026,2026-04,15928.57,Elderly (75+),OK,False
+PAT0901,Nisha Gupta,38,Male,B+,Urology,Kidney stone,2026-04-06,,Admitted,Dr. S. Khan,General Ward,153000,Government Scheme,Chandigarh,,False,2026,2026-04,,Middle-Aged (35-54),OK,False
+PAT0481,Vivaan Verma,44,Male,O+,Pulmonology,Asthma,2026-04-06,2026-04-08,Discharged,Dr. P. Verma,ICU,242000,Self-pay,Meerut,2.0,True,2026,2026-04,121000.0,Middle-Aged (35-54),OK,False
+PAT0052,Amit Jain,73,Other,AB-,Dermatology,Eczema,2026-04-07,2026-04-22,Discharged,Dr. T. Das,Private,48000,Pending Verification,Noida,15.0,True,2026,2026-04,3200.0,Senior (55-74),OK,False
+PAT0330,Pooja Saxena,79,Male,B+,Gastroenterology,Gallstones,2026-04-07,,Admitted,Dr. K. Singh,ICU,44500,Insured,Jaipur,,False,2026,2026-04,,Elderly (75+),OK,False
+PAT0310,Amit Kapoor,53,Other,AB+,Dermatology,Psoriasis,2026-04-09,2026-04-14,Discharged,Dr. F. Ali,Semi-Private,52500,Self-pay,Meerut,5.0,True,2026,2026-04,10500.0,Middle-Aged (35-54),OK,False
+PAT0881,Manish Das,64,Female,AB+,Urology,Bladder condition,2026-04-10,2026-04-11,Discharged,Dr. N. Gupta,General Ward,16500,Government Scheme,Meerut,1.0,True,2026,2026-04,16500.0,Senior (55-74),OK,False
+PAT0390,Karan Sharma,49,Female,AB-,Oncology,Chemotherapy follow-up,2026-04-10,2026-04-27,Discharged,Dr. K. Singh,General Ward,170000,Pending Verification,Noida,17.0,True,2026,2026-04,10000.0,Middle-Aged (35-54),OK,False
+PAT0644,Tanya Kumar,29,Female,B-,Neurology,Neuropathy,2026-04-11,2026-04-27,Discharged,Dr. I. Kapoor,Semi-Private,62500,Pending Verification,Jaipur,16.0,True,2026,2026-04,3906.25,Young Adult (18-34),OK,False
+PAT0067,Aadhya Jain,33,Female,A+,Cardiology,Chest pain,2026-04-11,2026-04-22,Discharged,Dr. M. Rao,General Ward,49500,Government Scheme,Meerut,11.0,True,2026,2026-04,4500.0,Young Adult (18-34),OK,False
+PAT0997,Ananya Das,78,Other,A-,General Medicine,Viral infection,2026-04-13,2026-04-15,Discharged,Dr. F. Ali,General Ward,233000,Self-pay,Agra,2.0,True,2026,2026-04,116500.0,Elderly (75+),OK,False
+PAT0209,Rahul Gupta,79,Female,AB-,Oncology,Tumour evaluation,2026-04-14,2026-04-24,Discharged,Dr. P. Verma,Private,31000,Self-pay,Jaipur,10.0,True,2026,2026-04,3100.0,Elderly (75+),OK,False
+PAT0800,Rohan Ali,48,Other,B+,Orthopedics,Ligament injury,2026-04-15,,Admitted,Dr. M. Rao,Private,217500,Pending Verification,Ghaziabad,,False,2026,2026-04,,Middle-Aged (35-54),OK,False
+PAT0051,Karan Das,23,Other,O-,Urology,Bladder condition,2026-04-16,2026-04-30,Discharged,Dr. M. Rao,Private,84000,Self-pay,Faridabad,14.0,True,2026,2026-04,6000.0,Young Adult (18-34),OK,False
+PAT0995,Karan Reddy,30,Female,A+,Gastroenterology,Irritable bowel syndrome,2026-04-16,2026-05-03,Discharged,Dr. D. Roy,General Ward,245000,Government Scheme,Agra,17.0,True,2026,2026-04,14411.76,Young Adult (18-34),OK,False
+PAT0967,Dev Reddy,7,Other,AB+,Gastroenterology,Irritable bowel syndrome,2026-04-17,,Admitted,Dr. K. Singh,Private,197500,Insured,Agra,,False,2026,2026-04,,Child (0-12),OK,False
+PAT0106,Myra Kumar,12,Female,O+,ENT,Hearing assessment,2026-04-17,,Admitted,Dr. V. Patel,General Ward,102500,Government Scheme,Jaipur,,False,2026,2026-04,,Child (0-12),OK,False
+PAT0400,Ishaan Reddy,20,Male,B-,Cardiology,Coronary artery disease,2026-04-17,,Admitted,Dr. N. Gupta,Private,25000,Pending Verification,Meerut,,False,2026,2026-04,,Young Adult (18-34),OK,False
+PAT0450,Myra Ali,76,Female,B-,Pulmonology,Bronchitis,2026-04-18,,Admitted,Dr. T. Das,ICU,18000,Government Scheme,Noida,,False,2026,2026-04,,Elderly (75+),OK,False
+PAT0985,Reyansh Khan,21,Male,A+,Orthopedics,Fracture,2026-04-18,2026-04-29,Discharged,Dr. D. Roy,ICU,223000,Pending Verification,Lucknow,11.0,True,2026,2026-04,20272.73,Young Adult (18-34),OK,False
+PAT0822,Manish Verma,17,Male,A+,Cardiology,Arrhythmia,2026-04-18,,Admitted,Dr. D. Roy,General Ward,19000,Pending Verification,Faridabad,,False,2026,2026-04,,Teen (13-17),OK,False
+PAT0670,Vikram Chopra,82,Other,O+,Cardiology,Arrhythmia,2026-04-19,2026-04-22,Discharged,Dr. F. Ali,ICU,220500,Self-pay,Lucknow,3.0,True,2026,2026-04,73500.0,Elderly (75+),OK,False
+PAT0887,Meera Reddy,2,Female,O-,Gastroenterology,Gastritis,2026-04-19,2026-05-04,Discharged,Dr. M. Rao,General Ward,149500,Insured,Ghaziabad,15.0,True,2026,2026-04,9966.67,Child (0-12),OK,False
+PAT0284,Riya Saxena,7,Other,A-,Dermatology,Skin infection,2026-04-20,2026-05-06,Discharged,Dr. P. Verma,General Ward,223500,Pending Verification,Agra,16.0,True,2026,2026-04,13968.75,Child (0-12),OK,False
+PAT0040,Amit Kapoor,57,Other,O+,Orthopedics,Ligament injury,2026-04-21,,Admitted,Dr. S. Khan,ICU,116500,Government Scheme,Noida,,False,2026,2026-04,,Senior (55-74),OK,False
+PAT0447,Meera Chopra,90,Female,AB+,Neurology,Neuropathy,2026-04-22,2026-04-25,Discharged,Dr. T. Das,Semi-Private,244000,Self-pay,Gurugram,3.0,True,2026,2026-04,81333.33,Elderly (75+),OK,False
+PAT0539,Kavya Kapoor,85,Male,AB+,Gastroenterology,Gallstones,2026-04-23,2026-05-03,Discharged,Dr. V. Patel,General Ward,245000,Insured,Lucknow,10.0,True,2026,2026-04,24500.0,Elderly (75+),OK,False
+PAT0243,Arjun Reddy,53,Other,B-,Gastroenterology,Irritable bowel syndrome,2026-04-23,,Admitted,Dr. N. Gupta,ICU,69000,Insured,Faridabad,,False,2026,2026-04,,Middle-Aged (35-54),OK,False
+PAT0685,Karan Kumar,22,Female,O+,General Medicine,Viral infection,2026-04-24,,Admitted,Dr. I. Kapoor,Semi-Private,79000,Government Scheme,Meerut,,False,2026,2026-04,,Young Adult (18-34),OK,False
+PAT0389,Tanya Patel,77,Other,A-,General Medicine,Viral infection,2026-04-25,,Admitted,Dr. T. Das,Private,211000,Government Scheme,Agra,,False,2026,2026-04,,Elderly (75+),OK,False
+PAT0377,Diya Bansal,62,Female,AB+,Dermatology,Acne,2026-04-26,2026-05-12,Discharged,Dr. A. Sharma,Private,49500,Pending Verification,Agra,16.0,True,2026,2026-04,3093.75,Senior (55-74),OK,False
+PAT0899,Manish Sharma,5,Male,B+,General Medicine,Diabetes follow-up,2026-04-27,2026-05-02,Discharged,Dr. S. Khan,ICU,232500,Pending Verification,Jaipur,5.0,True,2026,2026-04,46500.0,Child (0-12),OK,False
+PAT0574,Vikram Bansal,21,Male,A-,Cardiology,Chest pain,2026-04-27,,Admitted,Dr. A. Sharma,ICU,92500,Pending Verification,Chandigarh,,False,2026,2026-04,,Young Adult (18-34),OK,False
+PAT0590,Reyansh Malhotra,75,Female,O+,Gastroenterology,Acid reflux,2026-04-28,2026-05-13,Discharged,Dr. K. Singh,General Ward,27500,Pending Verification,Lucknow,15.0,True,2026,2026-04,1833.33,Elderly (75+),OK,False
+PAT0672,Rohan Ali,21,Female,A-,Orthopedics,Osteoarthritis,2026-04-28,,Admitted,Dr. N. Gupta,General Ward,138000,Pending Verification,Gurugram,,False,2026,2026-04,,Young Adult (18-34),OK,False
+PAT0364,Rohan Bansal,47,Male,B-,Dermatology,Skin infection,2026-04-28,,Admitted,Dr. F. Ali,Private,94500,Pending Verification,Ghaziabad,,False,2026,2026-04,,Middle-Aged (35-54),OK,False
+PAT0942,Rohan Roy,63,Male,A-,Cardiology,Hypertension,2026-04-28,,Admitted,Dr. K. Singh,General Ward,158000,Self-pay,Gurugram,,False,2026,2026-04,,Senior (55-74),OK,False
+PAT0937,Priya Kumar,39,Female,O+,Urology,Bladder condition,2026-04-29,,Admitted,Dr. M. Rao,ICU,92000,Government Scheme,Agra,,False,2026,2026-04,,Middle-Aged (35-54),OK,False
+PAT0751,Vivaan Mehta,20,Female,O+,General Medicine,Fever,2026-05-01,2026-05-19,Discharged,Dr. V. Patel,Private,230500,Government Scheme,Chandigarh,18.0,True,2026,2026-05,12805.56,Young Adult (18-34),OK,False
+PAT0715,Priya Yadav,16,Other,O+,Oncology,Chemotherapy follow-up,2026-05-01,2026-05-03,Discharged,Dr. D. Roy,ICU,64000,Insured,Faridabad,2.0,True,2026,2026-05,32000.0,Teen (13-17),OK,False
+PAT0558,Aarav Ali,40,Other,A+,Oncology,Tumour evaluation,2026-05-02,,Admitted,Dr. F. Ali,Semi-Private,66000,Pending Verification,Ghaziabad,,False,2026,2026-05,,Middle-Aged (35-54),OK,False
+PAT0111,Arjun Khan,58,Male,B+,ENT,Sinusitis,2026-05-03,2026-05-05,Discharged,Dr. P. Verma,ICU,113500,Self-pay,Jaipur,2.0,True,2026,2026-05,56750.0,Senior (55-74),OK,False
+PAT0267,Saanvi Verma,11,Other,B+,Pediatrics,Viral fever,2026-05-03,,Admitted,Dr. T. Das,Semi-Private,244000,Self-pay,Noida,,False,2026,2026-05,,Child (0-12),OK,False
+PAT0487,Sneha Kapoor,19,Male,O-,General Medicine,Routine check-up,2026-05-03,2026-05-10,Discharged,Dr. P. Verma,Semi-Private,157500,Insured,Meerut,7.0,True,2026,2026-05,22500.0,Young Adult (18-34),OK,False
+PAT0627,Rohan Roy,87,Male,O-,ENT,Hearing assessment,2026-05-03,2026-05-04,Discharged,Dr. V. Patel,General Ward,203000,Insured,Agra,1.0,True,2026,2026-05,203000.0,Elderly (75+),OK,False
+PAT0583,Ishaan Malhotra,20,Other,B-,Neurology,Neuropathy,2026-05-05,,Admitted,Dr. N. Gupta,General Ward,142500,Insured,New Delhi,,False,2026,2026-05,,Young Adult (18-34),OK,False
+PAT0769,Myra Das,74,Other,B+,Gastroenterology,Acid reflux,2026-05-05,2026-05-09,Discharged,Dr. K. Singh,Semi-Private,48000,Pending Verification,Jaipur,4.0,True,2026,2026-05,12000.0,Senior (55-74),OK,False
+PAT0165,Ira Roy,78,Male,O-,Orthopedics,Osteoarthritis,2026-05-05,2026-05-20,Discharged,Dr. P. Verma,General Ward,136000,Pending Verification,Agra,15.0,True,2026,2026-05,9066.67,Elderly (75+),OK,False
+PAT0254,Kabir Yadav,79,Female,B+,Pulmonology,Pneumonia,2026-05-05,2026-05-16,Discharged,Dr. A. Sharma,General Ward,39000,Self-pay,Faridabad,11.0,True,2026,2026-05,3545.45,Elderly (75+),OK,False
+PAT0449,Diya Ali,22,Male,B+,Oncology,Tumour evaluation,2026-05-06,,Admitted,Dr. M. Rao,General Ward,84500,Insured,Ghaziabad,,False,2026,2026-05,,Young Adult (18-34),OK,False
+PAT0151,Karan Jain,81,Other,B+,ENT,Ear infection,2026-05-07,2026-05-24,Discharged,Dr. A. Sharma,General Ward,50000,Insured,Chandigarh,17.0,True,2026,2026-05,2941.18,Elderly (75+),OK,False
+PAT0405,Sneha Mehta,51,Other,B-,Orthopedics,Osteoarthritis,2026-05-08,2026-05-24,Discharged,Dr. R. Mehta,Private,200000,Pending Verification,Jaipur,16.0,True,2026,2026-05,12500.0,Middle-Aged (35-54),OK,False
+PAT0955,Vivaan Kapoor,39,Female,A-,Oncology,Lymphoma assessment,2026-05-10,,Admitted,Dr. M. Rao,Private,245500,Pending Verification,Meerut,,False,2026,2026-05,,Middle-Aged (35-54),OK,False
+PAT0652,Ananya Jain,61,Other,A+,General Medicine,Viral infection,2026-05-10,,Admitted,Dr. P. Verma,Semi-Private,117000,Self-pay,Lucknow,,False,2026,2026-05,,Senior (55-74),OK,False
+PAT0349,Rahul Jain,40,Male,B+,Pulmonology,Asthma,2026-05-11,,Admitted,Dr. F. Ali,Semi-Private,115500,Self-pay,Faridabad,,False,2026,2026-05,,Middle-Aged (35-54),OK,False
+PAT0862,Amit Patel,61,Other,AB+,Urology,UTI,2026-05-11,,Admitted,Dr. F. Ali,Private,152000,Government Scheme,Meerut,,False,2026,2026-05,,Senior (55-74),OK,False
+PAT0013,Ishaan Mishra,17,Other,B+,General Medicine,Fever,2026-05-13,2026-05-31,Discharged,Dr. V. Patel,ICU,248000,Self-pay,Agra,18.0,True,2026,2026-05,13777.78,Teen (13-17),OK,False
+PAT0743,Amit Kapoor,32,Female,B+,Dermatology,Acne,2026-05-13,2026-05-27,Discharged,Dr. N. Gupta,General Ward,222500,Government Scheme,Noida,14.0,True,2026,2026-05,15892.86,Young Adult (18-34),OK,False
+PAT0553,Sneha Mehta,55,Female,B+,Gastroenterology,Gallstones,2026-05-13,,Admitted,Dr. S. Khan,General Ward,67500,Government Scheme,Agra,,False,2026,2026-05,,Senior (55-74),OK,False
+PAT0016,Karan Saxena,17,Other,O-,Urology,UTI,2026-05-13,2026-05-31,Discharged,Dr. T. Das,ICU,50000,Insured,Faridabad,18.0,True,2026,2026-05,2777.78,Teen (13-17),OK,False
+PAT0738,Ananya Mishra,85,Female,O+,Neurology,Stroke assessment,2026-05-15,2026-05-20,Discharged,Dr. N. Gupta,Private,111000,Self-pay,Agra,5.0,True,2026,2026-05,22200.0,Elderly (75+),OK,False
+PAT0914,Reyansh Malhotra,88,Female,AB+,Gastroenterology,Gastritis,2026-05-16,,Admitted,Dr. M. Rao,General Ward,145000,Government Scheme,Ghaziabad,,False,2026,2026-05,,Elderly (75+),OK,False
+PAT0211,Rohan Chopra,18,Male,A+,Orthopedics,Back pain,2026-05-17,,Admitted,Dr. A. Sharma,ICU,36000,Self-pay,Lucknow,,False,2026,2026-05,,Young Adult (18-34),OK,False
+PAT0058,Diya Mishra,74,Male,O-,Urology,Prostate assessment,2026-05-18,2026-05-19,Discharged,Dr. S. Khan,General Ward,66000,Pending Verification,Faridabad,1.0,True,2026,2026-05,66000.0,Senior (55-74),OK,False
+PAT0580,Dev Ali,40,Other,B+,Dermatology,Psoriasis,2026-05-18,,Admitted,Dr. D. Roy,General Ward,214500,Government Scheme,Agra,,False,2026,2026-05,,Middle-Aged (35-54),OK,False
+PAT0419,Rohan Kumar,18,Female,A+,Gynecology,Menstrual disorder,2026-05-19,,Admitted,Dr. A. Sharma,Private,244500,Pending Verification,Noida,,False,2026,2026-05,,Young Adult (18-34),OK,False
+PAT0989,Diya Chopra,44,Other,AB-,General Medicine,Routine check-up,2026-05-19,2026-05-28,Discharged,Dr. F. Ali,Private,146500,Government Scheme,Meerut,9.0,True,2026,2026-05,16277.78,Middle-Aged (35-54),OK,False
+PAT0631,Pooja Saxena,25,Other,B+,Pulmonology,Asthma,2026-05-21,2026-06-08,Discharged,Dr. I. Kapoor,Semi-Private,192000,Insured,Gurugram,18.0,True,2026,2026-05,10666.67,Young Adult (18-34),OK,False
+PAT0770,Vikram Ali,62,Male,AB-,Oncology,Chemotherapy follow-up,2026-05-22,,Admitted,Dr. D. Roy,Semi-Private,99500,Pending Verification,Agra,,False,2026,2026-05,,Senior (55-74),OK,False
+PAT0567,Myra Ali,17,Female,B-,General Medicine,Fever,2026-05-22,,Admitted,Dr. F. Ali,Semi-Private,108500,Self-pay,Lucknow,,False,2026,2026-05,,Teen (13-17),OK,False
+PAT0542,Pooja Malhotra,79,Male,AB-,Dermatology,Eczema,2026-05-22,,Admitted,Dr. A. Sharma,General Ward,34000,Government Scheme,Jaipur,,False,2026,2026-05,,Elderly (75+),OK,False
+PAT0929,Ishaan Roy,63,Other,O+,Gynecology,Menstrual disorder,2026-05-23,2026-06-09,Discharged,Dr. A. Sharma,Private,31500,Pending Verification,Ghaziabad,17.0,True,2026,2026-05,1852.94,Senior (55-74),OK,False
+PAT0882,Meera Kumar,50,Female,B-,Gynecology,Menstrual disorder,2026-05-23,2026-06-05,Discharged,Dr. S. Khan,ICU,137500,Insured,Ghaziabad,13.0,True,2026,2026-05,10576.92,Middle-Aged (35-54),OK,False
+PAT0302,Aadhya Yadav,63,Female,AB+,Gastroenterology,Acid reflux,2026-05-23,2026-05-26,Discharged,Dr. V. Patel,Semi-Private,142000,Pending Verification,Lucknow,3.0,True,2026,2026-05,47333.33,Senior (55-74),OK,False
+PAT0910,Kabir Khan,17,Other,B-,General Medicine,Diabetes follow-up,2026-05-24,,Admitted,Dr. M. Rao,General Ward,127000,Self-pay,Gurugram,,False,2026,2026-05,,Teen (13-17),OK,False
+PAT0538,Amit Yadav,49,Other,B+,Neurology,Stroke assessment,2026-05-26,2026-06-01,Discharged,Dr. I. Kapoor,General Ward,196000,Insured,Agra,6.0,True,2026,2026-05,32666.67,Middle-Aged (35-54),OK,False
+PAT0599,Ira Gupta,83,Male,A-,Pulmonology,Bronchitis,2026-05-26,2026-05-31,Discharged,Dr. T. Das,ICU,198000,Insured,Noida,5.0,True,2026,2026-05,39600.0,Elderly (75+),OK,False
+PAT0610,Vikram Bansal,57,Male,B+,ENT,Ear infection,2026-05-26,,Admitted,Dr. V. Patel,Semi-Private,125500,Pending Verification,Gurugram,,False,2026,2026-05,,Senior (55-74),OK,False
+PAT0488,Myra Roy,45,Female,B-,Orthopedics,Osteoarthritis,2026-05-27,2026-06-06,Discharged,Dr. R. Mehta,General Ward,159500,Government Scheme,Agra,10.0,True,2026,2026-05,15950.0,Middle-Aged (35-54),OK,False
+PAT0200,Ananya Gupta,31,Other,O+,Urology,Bladder condition,2026-05-27,2026-06-06,Discharged,Dr. R. Mehta,ICU,154500,Pending Verification,Meerut,10.0,True,2026,2026-05,15450.0,Young Adult (18-34),OK,False
+PAT0008,Meera Das,83,Female,B+,Urology,UTI,2026-05-27,,Admitted,Dr. F. Ali,Private,192500,Pending Verification,Meerut,,False,2026,2026-05,,Elderly (75+),OK,False
+PAT0868,Amit Gupta,46,Other,A-,Gastroenterology,Irritable bowel syndrome,2026-05-28,,Admitted,Dr. M. Rao,ICU,225000,Insured,Meerut,,False,2026,2026-05,,Middle-Aged (35-54),OK,False
+PAT0064,Aditya Verma,57,Other,O+,Dermatology,Psoriasis,2026-05-28,,Admitted,Dr. I. Kapoor,Private,8000,Insured,Noida,,False,2026,2026-05,,Senior (55-74),OK,False
+PAT0993,Ira Mishra,67,Male,B+,ENT,Hearing assessment,2026-05-29,,Admitted,Dr. S. Khan,ICU,231000,Pending Verification,New Delhi,,False,2026,2026-05,,Senior (55-74),OK,False
+PAT0945,Rohan Verma,11,Male,AB+,Pediatrics,Asthma,2026-05-29,2026-06-07,Discharged,Dr. F. Ali,ICU,45500,Insured,Ghaziabad,9.0,True,2026,2026-05,5055.56,Child (0-12),OK,False
+PAT0837,Riya Kumar,40,Other,B+,Orthopedics,Back pain,2026-05-31,,Admitted,Dr. D. Roy,General Ward,44000,Self-pay,Jaipur,,False,2026,2026-05,,Middle-Aged (35-54),OK,False
+PAT0921,Aarav Roy,3,Other,B+,Neurology,Migraine,2026-06-01,,Admitted,Dr. F. Ali,ICU,51000,Government Scheme,Jaipur,,False,2026,2026-06,,Child (0-12),OK,False
+PAT0212,Pooja Bansal,53,Male,O-,Pulmonology,COPD assessment,2026-06-02,,Admitted,Dr. S. Khan,General Ward,146000,Insured,Noida,,False,2026,2026-06,,Middle-Aged (35-54),OK,False
+PAT0908,Meera Kapoor,36,Other,A-,Orthopedics,Back pain,2026-06-04,,Admitted,Dr. A. Sharma,ICU,27000,Government Scheme,Noida,,False,2026,2026-06,,Middle-Aged (35-54),OK,False
+PAT0309,Arjun Ali,17,Male,AB-,Gastroenterology,Irritable bowel syndrome,2026-06-05,2026-06-11,Discharged,Dr. M. Rao,Semi-Private,71500,Pending Verification,Jaipur,6.0,True,2026,2026-06,11916.67,Teen (13-17),OK,False
+PAT0858,Diya Singh,62,Male,O-,Orthopedics,Back pain,2026-06-08,2026-06-24,Discharged,Dr. D. Roy,Private,101500,Pending Verification,Faridabad,16.0,True,2026,2026-06,6343.75,Senior (55-74),OK,False
+PAT0922,Meera Singh,36,Female,AB+,Gynecology,Menstrual disorder,2026-06-09,2026-06-19,Discharged,Dr. M. Rao,Private,111000,Insured,Noida,10.0,True,2026,2026-06,11100.0,Middle-Aged (35-54),OK,False
+PAT0341,Rohan Patel,8,Male,O+,Urology,Kidney stone,2026-06-09,2026-06-14,Discharged,Dr. F. Ali,Private,243500,Insured,Noida,5.0,True,2026,2026-06,48700.0,Child (0-12),OK,False
+PAT0611,Kavya Patel,59,Female,AB-,General Medicine,Diabetes follow-up,2026-06-10,2026-06-17,Discharged,Dr. I. Kapoor,ICU,29500,Insured,Jaipur,7.0,True,2026,2026-06,4214.29,Senior (55-74),OK,False
+PAT0528,Tanya Verma,16,Male,A-,Urology,Prostate assessment,2026-06-10,2026-06-26,Discharged,Dr. D. Roy,General Ward,194500,Insured,Faridabad,16.0,True,2026,2026-06,12156.25,Teen (13-17),OK,False
+PAT0339,Ishaan Patel,28,Female,AB-,Neurology,Migraine,2026-06-11,,Admitted,Dr. D. Roy,Semi-Private,107500,Government Scheme,Faridabad,,False,2026,2026-06,,Young Adult (18-34),OK,False
+PAT0316,Myra Roy,6,Male,AB+,Orthopedics,Osteoarthritis,2026-06-11,2026-06-24,Discharged,Dr. S. Khan,Private,2500,Government Scheme,Chandigarh,13.0,True,2026,2026-06,192.31,Child (0-12),OK,False
+PAT0353,Vivaan Kumar,87,Male,A+,Pulmonology,Bronchitis,2026-06-13,2026-06-19,Discharged,Dr. R. Mehta,Private,201000,Pending Verification,Jaipur,6.0,True,2026,2026-06,33500.0,Elderly (75+),OK,False
+PAT0524,Nisha Bansal,48,Male,AB-,Orthopedics,Osteoarthritis,2026-06-15,,Admitted,Dr. R. Mehta,Semi-Private,41000,Self-pay,Noida,,False,2026,2026-06,,Middle-Aged (35-54),OK,False
+PAT0903,Aadhya Yadav,37,Male,B+,ENT,Ear infection,2026-06-15,,Admitted,Dr. A. Sharma,Semi-Private,111500,Government Scheme,Meerut,,False,2026,2026-06,,Middle-Aged (35-54),OK,False
+PAT0853,Aditya Das,7,Female,A-,Gastroenterology,Gallstones,2026-06-15,,Admitted,Dr. I. Kapoor,General Ward,211500,Government Scheme,Meerut,,False,2026,2026-06,,Child (0-12),OK,False
+PAT0129,Karan Khan,11,Male,O+,Oncology,Chemotherapy follow-up,2026-06-16,,Admitted,Dr. V. Patel,Private,83500,Insured,Faridabad,,False,2026,2026-06,,Child (0-12),OK,False
+PAT0856,Arjun Sharma,27,Male,O-,Neurology,Neuropathy,2026-06-17,2026-06-25,Discharged,Dr. A. Sharma,General Ward,78000,Pending Verification,Chandigarh,8.0,True,2026,2026-06,9750.0,Young Adult (18-34),OK,False
+PAT0034,Aditya Yadav,56,Other,AB-,Cardiology,Hypertension,2026-06-17,2026-06-29,Discharged,Dr. F. Ali,Private,131000,Government Scheme,Lucknow,12.0,True,2026,2026-06,10916.67,Senior (55-74),OK,False
+PAT0185,Amit Das,25,Other,AB-,Neurology,Stroke assessment,2026-06-21,2026-06-29,Discharged,Dr. M. Rao,General Ward,97000,Pending Verification,Chandigarh,8.0,True,2026,2026-06,12125.0,Young Adult (18-34),OK,False
+PAT0734,Ira Kapoor,10,Female,AB-,Urology,Kidney stone,2026-06-21,2026-06-27,Discharged,Dr. M. Rao,ICU,98500,Self-pay,Jaipur,6.0,True,2026,2026-06,16416.67,Child (0-12),OK,False
+PAT0576,Reyansh Singh,10,Male,AB-,Cardiology,Hypertension,2026-06-23,2026-07-07,Discharged,Dr. N. Gupta,General Ward,102000,Government Scheme,Meerut,14.0,True,2026,2026-06,7285.71,Child (0-12),OK,False
+PAT0566,Manish Mishra,59,Other,A-,General Medicine,Viral infection,2026-06-23,,Admitted,Dr. F. Ali,Semi-Private,50000,Government Scheme,Ghaziabad,,False,2026,2026-06,,Senior (55-74),OK,False
+PAT0250,Saanvi Reddy,3,Other,O-,Urology,Bladder condition,2026-06-23,2026-07-11,Discharged,Dr. K. Singh,Private,100500,Government Scheme,Gurugram,18.0,True,2026,2026-06,5583.33,Child (0-12),OK,False
+PAT0461,Priya Kapoor,60,Female,A-,General Medicine,Viral infection,2026-06-24,,Admitted,Dr. T. Das,General Ward,176500,Government Scheme,Meerut,,False,2026,2026-06,,Senior (55-74),OK,False
+PAT0118,Manish Ali,21,Female,B+,Pulmonology,Pneumonia,2026-06-25,,Admitted,Dr. A. Sharma,ICU,225000,Government Scheme,Agra,,False,2026,2026-06,,Young Adult (18-34),OK,False
+PAT0025,Tanya Singh,39,Other,B+,Urology,Prostate assessment,2026-06-26,2026-07-14,Discharged,Dr. R. Mehta,General Ward,191500,Self-pay,Ghaziabad,18.0,True,2026,2026-06,10638.89,Middle-Aged (35-54),OK,False
+PAT0133,Aadhya Das,51,Other,B-,Orthopedics,Fracture,2026-06-27,,Admitted,Dr. A. Sharma,Semi-Private,129000,Pending Verification,Agra,,False,2026,2026-06,,Middle-Aged (35-54),OK,False
+PAT0094,Priya Bansal,59,Other,A-,ENT,Sinusitis,2026-06-28,,Admitted,Dr. D. Roy,Semi-Private,111500,Pending Verification,Noida,,False,2026,2026-06,,Senior (55-74),OK,False
+PAT0100,Meera Patel,54,Male,AB-,General Medicine,Fever,2026-06-28,2026-07-11,Discharged,Dr. F. Ali,Private,200000,Insured,New Delhi,13.0,True,2026,2026-06,15384.62,Middle-Aged (35-54),OK,False
+PAT0288,Aarav Kumar,87,Other,B-,Oncology,Breast cancer assessment,2026-06-28,2026-06-29,Discharged,Dr. N. Gupta,Semi-Private,27500,Pending Verification,Agra,1.0,True,2026,2026-06,27500.0,Elderly (75+),OK,False
+PAT0938,Sneha Gupta,22,Male,O+,Oncology,Lymphoma assessment,2026-06-28,2026-07-05,Discharged,Dr. T. Das,Private,176500,Insured,Agra,7.0,True,2026,2026-06,25214.29,Young Adult (18-34),OK,False
+PAT0454,Amit Chopra,50,Other,B-,Gastroenterology,Gastritis,2026-06-29,,Admitted,Dr. D. Roy,Private,78000,Government Scheme,Lucknow,,False,2026,2026-06,,Middle-Aged (35-54),OK,False
+PAT0184,Aarav Das,2,Other,AB+,Cardiology,Hypertension,2026-06-29,,Admitted,Dr. V. Patel,ICU,207500,Self-pay,Faridabad,,False,2026,2026-06,,Child (0-12),OK,False
+PAT0179,Ananya Kapoor,40,Male,O-,Gastroenterology,Irritable bowel syndrome,2026-07-01,,Admitted,Dr. R. Mehta,ICU,196000,Government Scheme,Noida,,False,2026,2026-07,,Middle-Aged (35-54),OK,False
+PAT0625,Saanvi Singh,12,Other,B+,Orthopedics,Back pain,2026-07-01,2026-07-11,Discharged,Dr. M. Rao,Semi-Private,157500,Government Scheme,Jaipur,10.0,True,2026,2026-07,15750.0,Child (0-12),OK,False
+PAT0478,Pooja Jain,43,Male,A+,ENT,Sinusitis,2026-07-03,,Admitted,Dr. K. Singh,Private,22000,Pending Verification,Ghaziabad,,False,2026,2026-07,,Middle-Aged (35-54),OK,False
+PAT0230,Diya Kapoor,11,Female,B-,Urology,UTI,2026-07-04,2026-07-13,Discharged,Dr. V. Patel,Private,101500,Insured,Ghaziabad,9.0,True,2026,2026-07,11277.78,Child (0-12),OK,False
+PAT0422,Neha Kapoor,6,Male,A+,Pulmonology,Bronchitis,2026-07-05,,Admitted,Dr. N. Gupta,ICU,103000,Government Scheme,Ghaziabad,,False,2026,2026-07,,Child (0-12),OK,False
+PAT0072,Aadhya Roy,45,Other,O+,Gastroenterology,Irritable bowel syndrome,2026-07-06,,Admitted,Dr. K. Singh,Semi-Private,180000,Self-pay,Meerut,,False,2026,2026-07,,Middle-Aged (35-54),OK,False
+PAT0589,Nisha Gupta,39,Male,O-,Urology,Bladder condition,2026-07-06,2026-07-09,Discharged,Dr. A. Sharma,General Ward,44000,Self-pay,Chandigarh,3.0,True,2026,2026-07,14666.67,Middle-Aged (35-54),OK,False
+PAT0771,Neha Jain,69,Female,A-,Gastroenterology,Irritable bowel syndrome,2026-07-06,,Admitted,Dr. V. Patel,Semi-Private,181000,Insured,Noida,,False,2026,2026-07,,Senior (55-74),OK,False
+PAT0917,Aditya Yadav,49,Other,AB-,ENT,Sinusitis,2026-07-07,2026-07-08,Discharged,Dr. D. Roy,General Ward,134000,Self-pay,Jaipur,1.0,True,2026,2026-07,134000.0,Middle-Aged (35-54),OK,False
+PAT0376,Diya Bansal,57,Male,AB+,Gastroenterology,Gastritis,2026-07-07,2026-07-10,Discharged,Dr. N. Gupta,General Ward,1500,Self-pay,Jaipur,3.0,True,2026,2026-07,500.0,Senior (55-74),OK,False
+PAT0475,Amit Singh,28,Other,O-,Orthopedics,Back pain,2026-07-08,,Admitted,Dr. R. Mehta,General Ward,20000,Insured,Meerut,,False,2026,2026-07,,Young Adult (18-34),OK,False
+PAT0019,Rohan Mishra,31,Male,O-,Urology,UTI,2026-07-08,2026-07-11,Discharged,Dr. M. Rao,General Ward,43500,Pending Verification,New Delhi,3.0,True,2026,2026-07,14500.0,Young Adult (18-34),OK,False
+PAT0375,Meera Roy,71,Female,B+,Gastroenterology,Irritable bowel syndrome,2026-07-08,,Admitted,Dr. D. Roy,ICU,135500,Government Scheme,Jaipur,,False,2026,2026-07,,Senior (55-74),OK,False
+PAT0883,Tanya Yadav,4,Other,AB+,Cardiology,Coronary artery disease,2026-07-09,,Admitted,Dr. A. Sharma,Private,187000,Pending Verification,Lucknow,,False,2026,2026-07,,Child (0-12),OK,False
+PAT0021,Vivaan Mishra,8,Other,B+,General Medicine,Diabetes follow-up,2026-07-10,2026-07-21,Discharged,Dr. V. Patel,General Ward,219000,Self-pay,Faridabad,11.0,True,2026,2026-07,19909.09,Child (0-12),OK,False
+PAT0763,Kabir Mishra,11,Female,O-,Neurology,Epilepsy,2026-07-10,,Admitted,Dr. N. Gupta,Private,124000,Self-pay,Noida,,False,2026,2026-07,,Child (0-12),OK,False
+PAT0764,Neha Sharma,81,Female,A+,Cardiology,Hypertension,2026-07-11,,Admitted,Dr. V. Patel,Private,27500,Pending Verification,Gurugram,,False,2026,2026-07,,Elderly (75+),OK,False
+PAT0428,Kabir Mishra,31,Other,O-,Gastroenterology,Irritable bowel syndrome,2026-07-11,2026-07-27,Discharged,Dr. T. Das,General Ward,155000,Insured,Noida,16.0,True,2026,2026-07,9687.5,Young Adult (18-34),OK,False
+PAT0792,Sneha Yadav,19,Female,A+,Cardiology,Chest pain,2026-07-13,2026-07-29,Discharged,Dr. A. Sharma,Private,203500,Pending Verification,Chandigarh,16.0,True,2026,2026-07,12718.75,Young Adult (18-34),OK,False
+PAT0079,Ira Malhotra,57,Other,O+,Urology,Prostate assessment,2026-07-14,2026-07-17,Discharged,Dr. T. Das,Private,52000,Pending Verification,Chandigarh,3.0,True,2026,2026-07,17333.33,Senior (55-74),OK,False
+PAT0044,Ananya Mishra,29,Male,A+,Pulmonology,COPD assessment,2026-07-14,2026-07-30,Discharged,Dr. K. Singh,ICU,186500,Self-pay,Chandigarh,16.0,True,2026,2026-07,11656.25,Young Adult (18-34),OK,False
+PAT0786,Meera Patel,13,Male,AB+,Dermatology,Acne,2026-07-15,2026-07-31,Discharged,Dr. R. Mehta,Private,149000,Government Scheme,Jaipur,16.0,True,2026,2026-07,9312.5,Teen (13-17),OK,False
+PAT0263,Vivaan Sharma,20,Male,O+,ENT,Sinusitis,2026-07-17,,Admitted,Dr. N. Gupta,ICU,52500,Insured,New Delhi,,False,2026,2026-07,,Young Adult (18-34),OK,False
+PAT0888,Meera Das,9,Female,AB+,ENT,Tonsillitis,2026-07-19,,Admitted,Dr. T. Das,Semi-Private,59500,Self-pay,Gurugram,,False,2026,2026-07,,Child (0-12),OK,False
+PAT0669,Nisha Kapoor,10,Female,AB-,Gynecology,Menstrual disorder,2026-07-21,2026-08-02,Discharged,Dr. T. Das,Semi-Private,66000,Self-pay,Agra,12.0,True,2026,2026-07,5500.0,Child (0-12),OK,False
+PAT0518,Manish Saxena,6,Male,AB+,Dermatology,Skin infection,2026-07-22,,Admitted,Dr. V. Patel,ICU,58500,Insured,New Delhi,,False,2026,2026-07,,Child (0-12),OK,False
+PAT0368,Aarav Singh,45,Male,AB-,Pulmonology,Bronchitis,2026-07-25,,Admitted,Dr. I. Kapoor,Semi-Private,201000,Government Scheme,Jaipur,,False,2026,2026-07,,Middle-Aged (35-54),OK,False
+PAT0571,Rohan Mishra,34,Other,AB-,Orthopedics,Ligament injury,2026-07-27,2026-08-02,Discharged,Dr. S. Khan,General Ward,82500,Pending Verification,Gurugram,6.0,True,2026,2026-07,13750.0,Young Adult (18-34),OK,False
+PAT0444,Ira Yadav,70,Other,AB+,ENT,Ear infection,2026-07-28,2026-08-04,Discharged,Dr. F. Ali,Private,148000,Self-pay,Gurugram,7.0,True,2026,2026-07,21142.86,Senior (55-74),OK,False
+PAT0923,Diya Roy,62,Other,B-,Gynecology,Menstrual disorder,2026-07-29,,Admitted,Dr. A. Sharma,ICU,187500,Pending Verification,Jaipur,,False,2026,2026-07,,Senior (55-74),OK,False
+PAT0946,Aadhya Saxena,16,Male,A-,Dermatology,Skin infection,2026-07-29,,Admitted,Dr. R. Mehta,General Ward,236500,Insured,Gurugram,,False,2026,2026-07,,Teen (13-17),OK,False
+PAT0412,Tanya Malhotra,32,Other,AB-,Gastroenterology,Irritable bowel syndrome,2026-07-29,2026-07-31,Discharged,Dr. M. Rao,Semi-Private,6000,Government Scheme,Jaipur,2.0,True,2026,2026-07,3000.0,Young Adult (18-34),OK,False
+PAT0176,Neha Gupta,54,Other,O+,Cardiology,Coronary artery disease,2026-07-30,,Admitted,Dr. N. Gupta,Semi-Private,86000,Insured,Chandigarh,,False,2026,2026-07,,Middle-Aged (35-54),OK,False
+PAT0253,Neha Patel,64,Male,O-,ENT,Sinusitis,2026-08-01,2026-08-08,Discharged,Dr. R. Mehta,General Ward,61000,Self-pay,New Delhi,7.0,True,2026,2026-08,8714.29,Senior (55-74),OK,False
+PAT0199,Pooja Sharma,24,Other,O-,Neurology,Epilepsy,2026-08-01,2026-08-19,Discharged,Dr. T. Das,Private,214000,Insured,Lucknow,18.0,True,2026,2026-08,11888.89,Young Adult (18-34),OK,False
+PAT0403,Vikram Gupta,65,Female,A+,Pulmonology,COPD assessment,2026-08-02,2026-08-13,Discharged,Dr. T. Das,General Ward,58000,Pending Verification,Ghaziabad,11.0,True,2026,2026-08,5272.73,Senior (55-74),OK,False
+PAT0753,Kavya Roy,51,Other,A-,Cardiology,Coronary artery disease,2026-08-03,2026-08-10,Discharged,Dr. T. Das,ICU,145000,Pending Verification,Lucknow,7.0,True,2026,2026-08,20714.29,Middle-Aged (35-54),OK,False
+PAT0926,Ananya Malhotra,64,Male,AB-,General Medicine,Viral infection,2026-08-04,2026-08-06,Discharged,Dr. A. Sharma,Private,177500,Pending Verification,New Delhi,2.0,True,2026,2026-08,88750.0,Senior (55-74),OK,False
+PAT0668,Vivaan Patel,90,Female,AB+,General Medicine,Fever,2026-08-06,2026-08-19,Discharged,Dr. D. Roy,General Ward,180000,Self-pay,Chandigarh,13.0,True,2026,2026-08,13846.15,Elderly (75+),OK,False
+PAT0775,Nisha Mishra,20,Female,B+,Cardiology,Arrhythmia,2026-08-06,,Admitted,Dr. T. Das,ICU,186000,Government Scheme,Chandigarh,,False,2026,2026-08,,Young Adult (18-34),OK,False
+PAT0632,Kabir Sharma,36,Other,AB+,Dermatology,Skin infection,2026-08-07,2026-08-24,Discharged,Dr. A. Sharma,ICU,165500,Insured,Jaipur,17.0,True,2026,2026-08,9735.29,Middle-Aged (35-54),OK,False
+PAT0216,Ananya Roy,69,Other,B+,Cardiology,Arrhythmia,2026-08-07,,Admitted,Dr. F. Ali,Private,75500,Government Scheme,Agra,,False,2026,2026-08,,Senior (55-74),OK,False
+PAT0236,Priya Verma,16,Other,B+,Neurology,Epilepsy,2026-08-09,,Admitted,Dr. V. Patel,General Ward,245500,Pending Verification,Faridabad,,False,2026,2026-08,,Teen (13-17),OK,False
+PAT0614,Meera Jain,73,Male,O-,Gastroenterology,Gastritis,2026-08-10,,Admitted,Dr. S. Khan,ICU,196000,Pending Verification,Chandigarh,,False,2026,2026-08,,Senior (55-74),OK,False
+PAT0159,Tanya Bansal,5,Female,B+,Urology,Kidney stone,2026-08-11,2026-08-29,Discharged,Dr. M. Rao,ICU,49000,Government Scheme,New Delhi,18.0,True,2026,2026-08,2722.22,Child (0-12),OK,False
+PAT0433,Amit Mishra,17,Other,O-,Pulmonology,COPD assessment,2026-08-12,,Admitted,Dr. S. Khan,Semi-Private,182500,Government Scheme,Noida,,False,2026,2026-08,,Teen (13-17),OK,False
+PAT0406,Myra Reddy,86,Male,AB-,Urology,UTI,2026-08-13,2026-08-17,Discharged,Dr. K. Singh,Private,153500,Insured,Ghaziabad,4.0,True,2026,2026-08,38375.0,Elderly (75+),OK,False
+PAT0521,Rahul Gupta,21,Female,AB-,Pulmonology,COPD assessment,2026-08-13,2026-08-22,Discharged,Dr. F. Ali,Semi-Private,92500,Self-pay,New Delhi,9.0,True,2026,2026-08,10277.78,Young Adult (18-34),OK,False
+PAT0396,Meera Bansal,87,Other,A-,Urology,UTI,2026-08-14,,Admitted,Dr. S. Khan,ICU,130500,Government Scheme,Gurugram,,False,2026,2026-08,,Elderly (75+),OK,False
+PAT0260,Aditya Malhotra,58,Female,A+,Gastroenterology,Gallstones,2026-08-15,2026-08-21,Discharged,Dr. N. Gupta,General Ward,20000,Government Scheme,Gurugram,6.0,True,2026,2026-08,3333.33,Senior (55-74),OK,False
+PAT0591,Kavya Mishra,5,Male,O-,Gastroenterology,Gastritis,2026-08-16,,Admitted,Dr. F. Ali,General Ward,136500,Insured,Lucknow,,False,2026,2026-08,,Child (0-12),OK,False
+PAT0329,Ira Kumar,43,Female,A-,General Medicine,Fever,2026-08-18,,Admitted,Dr. I. Kapoor,General Ward,231500,Self-pay,Jaipur,,False,2026,2026-08,,Middle-Aged (35-54),OK,False
+PAT0386,Amit Reddy,89,Female,A-,Cardiology,Coronary artery disease,2026-08-19,,Admitted,Dr. S. Khan,ICU,24500,Government Scheme,New Delhi,,False,2026,2026-08,,Elderly (75+),OK,False
+PAT0055,Neha Reddy,61,Other,O+,Urology,Prostate assessment,2026-08-19,,Admitted,Dr. K. Singh,ICU,70500,Government Scheme,Ghaziabad,,False,2026,2026-08,,Senior (55-74),OK,False
+PAT0499,Nisha Jain,60,Female,B+,General Medicine,Fever,2026-08-21,2026-09-05,Discharged,Dr. D. Roy,ICU,181500,Insured,Faridabad,15.0,True,2026,2026-08,12100.0,Senior (55-74),OK,False
+PAT0758,Ananya Ali,84,Other,B-,Urology,Bladder condition,2026-08-21,2026-09-03,Discharged,Dr. P. Verma,Private,70000,Self-pay,Meerut,13.0,True,2026,2026-08,5384.62,Elderly (75+),OK,False
+PAT0543,Arjun Reddy,49,Male,AB-,General Medicine,Routine check-up,2026-08-21,2026-09-01,Discharged,Dr. K. Singh,General Ward,170500,Self-pay,Noida,11.0,True,2026,2026-08,15500.0,Middle-Aged (35-54),OK,False
+PAT0556,Tanya Mehta,31,Male,B+,Oncology,Tumour evaluation,2026-08-22,,Admitted,Dr. S. Khan,Semi-Private,249500,Government Scheme,Chandigarh,,False,2026,2026-08,,Young Adult (18-34),OK,False
+PAT0950,Neha Mehta,20,Other,O+,Cardiology,Arrhythmia,2026-08-23,,Admitted,Dr. D. Roy,Private,54500,Government Scheme,Agra,,False,2026,2026-08,,Young Adult (18-34),OK,False
+PAT0276,Rohan Khan,45,Male,AB+,Gastroenterology,Acid reflux,2026-08-24,,Admitted,Dr. M. Rao,General Ward,43000,Self-pay,Noida,,False,2026,2026-08,,Middle-Aged (35-54),OK,False
+PAT0229,Kabir Verma,34,Female,O+,Cardiology,Arrhythmia,2026-08-25,2026-08-26,Discharged,Dr. D. Roy,ICU,109500,Pending Verification,Faridabad,1.0,True,2026,2026-08,109500.0,Young Adult (18-34),OK,False
+PAT0015,Aditya Verma,1,Other,B-,Cardiology,Hypertension,2026-08-26,2026-09-03,Discharged,Dr. A. Sharma,Private,19500,Self-pay,Ghaziabad,8.0,True,2026,2026-08,2437.5,Child (0-12),OK,False
+PAT0091,Rohan Verma,3,Male,B+,Pediatrics,Routine evaluation,2026-08-26,,Admitted,Dr. V. Patel,General Ward,192000,Insured,Chandigarh,,False,2026,2026-08,,Child (0-12),OK,False
+PAT0226,Myra Gupta,45,Male,B-,Neurology,Stroke assessment,2026-08-27,,Admitted,Dr. D. Roy,General Ward,65000,Government Scheme,New Delhi,,False,2026,2026-08,,Middle-Aged (35-54),OK,False
+PAT0708,Aadhya Gupta,55,Male,B-,Cardiology,Hypertension,2026-08-28,2026-09-10,Discharged,Dr. M. Rao,General Ward,139000,Pending Verification,Jaipur,13.0,True,2026,2026-08,10692.31,Senior (55-74),OK,False
+PAT0343,Saanvi Singh,49,Female,A+,ENT,Ear infection,2026-08-28,2026-09-05,Discharged,Dr. V. Patel,ICU,213000,Self-pay,Meerut,8.0,True,2026,2026-08,26625.0,Middle-Aged (35-54),OK,False
+PAT0074,Riya Singh,13,Male,O-,Pulmonology,Asthma,2026-08-28,,Admitted,Dr. F. Ali,Semi-Private,106000,Self-pay,Faridabad,,False,2026,2026-08,,Teen (13-17),OK,False
+PAT0451,Rahul Roy,56,Male,B-,General Medicine,Viral infection,2026-08-29,,Admitted,Dr. D. Roy,General Ward,190500,Pending Verification,Faridabad,,False,2026,2026-08,,Senior (55-74),OK,False
+PAT0465,Simran Das,48,Female,B-,Orthopedics,Ligament injury,2026-08-29,2026-09-13,Discharged,Dr. S. Khan,General Ward,89000,Insured,Gurugram,15.0,True,2026,2026-08,5933.33,Middle-Aged (35-54),OK,False
+PAT0442,Dev Singh,60,Female,AB+,Urology,Kidney stone,2026-09-01,2026-09-12,Discharged,Dr. I. Kapoor,Private,165000,Self-pay,Jaipur,11.0,True,2026,2026-09,15000.0,Senior (55-74),OK,False
+PAT0033,Karan Bansal,45,Male,A-,Neurology,Neuropathy,2026-09-03,,Admitted,Dr. I. Kapoor,Semi-Private,66500,Insured,Lucknow,,False,2026,2026-09,,Middle-Aged (35-54),OK,False
+PAT0452,Neha Chopra,42,Female,B+,ENT,Tonsillitis,2026-09-03,,Admitted,Dr. M. Rao,General Ward,154500,Insured,Meerut,,False,2026,2026-09,,Middle-Aged (35-54),OK,False
+PAT0526,Vikram Sharma,23,Male,A-,Gastroenterology,Gastritis,2026-09-04,,Admitted,Dr. S. Khan,Semi-Private,177500,Self-pay,Ghaziabad,,False,2026,2026-09,,Young Adult (18-34),OK,False
+PAT0849,Rahul Yadav,23,Male,B+,Dermatology,Acne,2026-09-04,,Admitted,Dr. N. Gupta,Semi-Private,108000,Self-pay,Ghaziabad,,False,2026,2026-09,,Young Adult (18-34),OK,False
+PAT0463,Ananya Mishra,73,Female,B+,General Medicine,Diabetes follow-up,2026-09-04,,Admitted,Dr. D. Roy,Private,208500,Insured,Ghaziabad,,False,2026,2026-09,,Senior (55-74),OK,False
+PAT0523,Riya Malhotra,42,Male,AB+,Neurology,Stroke assessment,2026-09-06,2026-09-24,Discharged,Dr. R. Mehta,Private,212000,Self-pay,New Delhi,18.0,True,2026,2026-09,11777.78,Middle-Aged (35-54),OK,False
+PAT0720,Meera Singh,72,Male,A+,Orthopedics,Osteoarthritis,2026-09-06,2026-09-07,Discharged,Dr. I. Kapoor,Semi-Private,168500,Self-pay,Faridabad,1.0,True,2026,2026-09,168500.0,Senior (55-74),OK,False
+PAT0351,Aditya Kumar,12,Male,AB-,Gastroenterology,Acid reflux,2026-09-07,,Admitted,Dr. I. Kapoor,General Ward,186500,Pending Verification,Lucknow,,False,2026,2026-09,,Child (0-12),OK,False
+PAT0397,Dev Roy,46,Male,AB-,Pulmonology,Pneumonia,2026-09-07,,Admitted,Dr. M. Rao,ICU,212500,Government Scheme,Meerut,,False,2026,2026-09,,Middle-Aged (35-54),OK,False
+PAT0002,Vikram Roy,26,Other,O+,Pulmonology,Bronchitis,2026-09-09,2026-09-27,Discharged,Dr. T. Das,Private,208500,Insured,Gurugram,18.0,True,2026,2026-09,11583.33,Young Adult (18-34),OK,False
+PAT0665,Kabir Chopra,76,Other,AB+,Orthopedics,Osteoarthritis,2026-09-11,,Admitted,Dr. A. Sharma,Semi-Private,115500,Insured,Lucknow,,False,2026,2026-09,,Elderly (75+),OK,False
+PAT0657,Aarav Malhotra,34,Male,AB-,General Medicine,Routine check-up,2026-09-11,2026-09-29,Discharged,Dr. M. Rao,General Ward,122000,Self-pay,Lucknow,18.0,True,2026,2026-09,6777.78,Young Adult (18-34),OK,False
+PAT0726,Arjun Singh,35,Other,O+,Cardiology,Hypertension,2026-09-11,2026-09-14,Discharged,Dr. K. Singh,General Ward,94000,Government Scheme,Ghaziabad,3.0,True,2026,2026-09,31333.33,Middle-Aged (35-54),OK,False
+PAT0472,Nisha Saxena,85,Other,B+,Neurology,Migraine,2026-09-12,2026-09-25,Discharged,Dr. F. Ali,Semi-Private,66000,Government Scheme,Chandigarh,13.0,True,2026,2026-09,5076.92,Elderly (75+),OK,False
+PAT0026,Pooja Das,27,Other,O-,Dermatology,Psoriasis,2026-09-12,2026-09-23,Discharged,Dr. A. Sharma,General Ward,163500,Pending Verification,Ghaziabad,11.0,True,2026,2026-09,14863.64,Young Adult (18-34),OK,False
+PAT0905,Ananya Singh,86,Female,B-,Dermatology,Acne,2026-09-13,2026-09-21,Discharged,Dr. A. Sharma,General Ward,247000,Self-pay,New Delhi,8.0,True,2026,2026-09,30875.0,Elderly (75+),OK,False
+PAT0748,Ananya Reddy,24,Male,AB-,Dermatology,Psoriasis,2026-09-14,2026-09-28,Discharged,Dr. R. Mehta,General Ward,172500,Insured,Agra,14.0,True,2026,2026-09,12321.43,Young Adult (18-34),OK,False
+PAT0941,Sneha Mishra,5,Male,O+,Cardiology,Hypertension,2026-09-14,,Admitted,Dr. F. Ali,Private,71500,Insured,Meerut,,False,2026,2026-09,,Child (0-12),OK,False
+PAT0342,Rohan Bansal,62,Female,B+,Gastroenterology,Gastritis,2026-09-14,,Admitted,Dr. I. Kapoor,Private,44000,Government Scheme,Chandigarh,,False,2026,2026-09,,Senior (55-74),OK,False
+PAT0865,Arjun Chopra,42,Other,O+,Oncology,Chemotherapy follow-up,2026-09-14,2026-09-20,Discharged,Dr. D. Roy,Semi-Private,51500,Government Scheme,Chandigarh,6.0,True,2026,2026-09,8583.33,Middle-Aged (35-54),OK,False
+PAT0812,Ira Ali,44,Male,A+,Urology,UTI,2026-09-14,2026-09-18,Discharged,Dr. V. Patel,Private,238500,Insured,Noida,4.0,True,2026,2026-09,59625.0,Middle-Aged (35-54),OK,False
+PAT0278,Ananya Jain,83,Male,AB-,Dermatology,Skin infection,2026-09-15,,Admitted,Dr. N. Gupta,Semi-Private,120500,Government Scheme,Agra,,False,2026,2026-09,,Elderly (75+),OK,False
+PAT0873,Ishaan Verma,62,Male,A-,ENT,Sinusitis,2026-09-20,2026-10-08,Discharged,Dr. T. Das,Semi-Private,167500,Government Scheme,Lucknow,18.0,True,2026,2026-09,9305.56,Senior (55-74),OK,False
+PAT0530,Aditya Saxena,73,Female,A+,General Medicine,Viral infection,2026-09-20,2026-10-07,Discharged,Dr. F. Ali,Semi-Private,248000,Government Scheme,Gurugram,17.0,True,2026,2026-09,14588.24,Senior (55-74),OK,False
+PAT0525,Tanya Singh,59,Female,B+,Pulmonology,Asthma,2026-09-21,2026-10-05,Discharged,Dr. T. Das,Private,81000,Government Scheme,Gurugram,14.0,True,2026,2026-09,5785.71,Senior (55-74),OK,False
+PAT0157,Pooja Kumar,7,Other,B-,Neurology,Migraine,2026-09-23,2026-10-01,Discharged,Dr. R. Mehta,ICU,86000,Pending Verification,Faridabad,8.0,True,2026,2026-09,10750.0,Child (0-12),OK,False
+PAT0954,Rahul Bansal,76,Other,O+,Gastroenterology,Irritable bowel syndrome,2026-09-24,,Admitted,Dr. P. Verma,Private,186500,Government Scheme,Meerut,,False,2026,2026-09,,Elderly (75+),OK,False
+PAT0701,Myra Mehta,66,Other,A+,Gastroenterology,Gallstones,2026-09-26,,Admitted,Dr. A. Sharma,Private,225000,Insured,Jaipur,,False,2026,2026-09,,Senior (55-74),OK,False
+PAT0249,Myra Mishra,64,Other,A+,ENT,Sinusitis,2026-09-27,2026-10-07,Discharged,Dr. N. Gupta,ICU,36500,Pending Verification,Noida,10.0,True,2026,2026-09,3650.0,Senior (55-74),OK,False
+PAT0801,Aditya Sharma,14,Other,O+,General Medicine,Diabetes follow-up,2026-09-28,2026-10-01,Discharged,Dr. T. Das,General Ward,163500,Pending Verification,Agra,3.0,True,2026,2026-09,54500.0,Teen (13-17),OK,False
+PAT0639,Pooja Chopra,84,Female,AB-,Gynecology,Endometriosis,2026-09-28,2026-10-09,Discharged,Dr. R. Mehta,General Ward,4500,Insured,Meerut,11.0,True,2026,2026-09,409.09,Elderly (75+),OK,False
+PAT0293,Priya Ali,14,Other,A-,Dermatology,Psoriasis,2026-09-30,2026-10-14,Discharged,Dr. R. Mehta,General Ward,128500,Self-pay,Meerut,14.0,True,2026,2026-09,9178.57,Teen (13-17),OK,False
+PAT0380,Aadhya Gupta,25,Female,A+,General Medicine,Diabetes follow-up,2026-09-30,,Admitted,Dr. S. Khan,General Ward,73500,Government Scheme,Gurugram,,False,2026,2026-09,,Young Adult (18-34),OK,False
+PAT0045,Rahul Sharma,76,Other,A-,Orthopedics,Ligament injury,2026-09-30,2026-10-13,Discharged,Dr. S. Khan,ICU,48000,Insured,Ghaziabad,13.0,True,2026,2026-09,3692.31,Elderly (75+),OK,False
+PAT0393,Ira Ali,7,Female,A-,Pulmonology,Asthma,2026-10-01,,Admitted,Dr. P. Verma,ICU,239000,Insured,Chandigarh,,False,2026,2026-10,,Child (0-12),OK,False
+PAT0978,Myra Sharma,73,Male,AB+,Orthopedics,Ligament injury,2026-10-02,2026-10-14,Discharged,Dr. P. Verma,ICU,237000,Self-pay,Lucknow,12.0,True,2026,2026-10,19750.0,Senior (55-74),OK,False
+PAT0068,Kabir Roy,7,Male,B+,Gastroenterology,Gallstones,2026-10-03,,Admitted,Dr. T. Das,ICU,32500,Insured,Meerut,,False,2026,2026-10,,Child (0-12),OK,False
+PAT0983,Aditya Sharma,88,Male,O+,ENT,Ear infection,2026-10-03,,Admitted,Dr. S. Khan,ICU,95500,Self-pay,Gurugram,,False,2026,2026-10,,Elderly (75+),OK,False
+PAT0413,Priya Verma,31,Male,AB+,Oncology,Lymphoma assessment,2026-10-03,,Admitted,Dr. A. Sharma,Private,59000,Self-pay,Jaipur,,False,2026,2026-10,,Young Adult (18-34),OK,False
+PAT0843,Rohan Reddy,68,Male,AB-,Dermatology,Skin infection,2026-10-04,,Admitted,Dr. I. Kapoor,ICU,243000,Government Scheme,Ghaziabad,,False,2026,2026-10,,Senior (55-74),OK,False
+PAT0183,Aarav Kapoor,20,Female,O-,Orthopedics,Back pain,2026-10-08,2026-10-11,Discharged,Dr. A. Sharma,ICU,170000,Pending Verification,New Delhi,3.0,True,2026,2026-10,56666.67,Young Adult (18-34),OK,False
+PAT0808,Reyansh Kumar,24,Other,AB+,Urology,UTI,2026-10-09,,Admitted,Dr. V. Patel,Semi-Private,187000,Pending Verification,Ghaziabad,,False,2026,2026-10,,Young Adult (18-34),OK,False
+PAT0691,Amit Gupta,34,Male,AB+,Oncology,Chemotherapy follow-up,2026-10-09,2026-10-14,Discharged,Dr. I. Kapoor,Semi-Private,4500,Insured,Faridabad,5.0,True,2026,2026-10,900.0,Young Adult (18-34),OK,False
+PAT0286,Vivaan Chopra,82,Female,AB+,Oncology,Chemotherapy follow-up,2026-10-09,2026-10-20,Discharged,Dr. S. Khan,Semi-Private,126500,Insured,Gurugram,11.0,True,2026,2026-10,11500.0,Elderly (75+),OK,False
+PAT0333,Kabir Roy,76,Female,AB+,Pulmonology,COPD assessment,2026-10-09,2026-10-22,Discharged,Dr. D. Roy,Semi-Private,95000,Pending Verification,Noida,13.0,True,2026,2026-10,7307.69,Elderly (75+),OK,False
+PAT0486,Aarav Khan,21,Male,A+,Neurology,Migraine,2026-10-10,,Admitted,Dr. S. Khan,General Ward,182000,Government Scheme,Lucknow,,False,2026,2026-10,,Young Adult (18-34),OK,False
+PAT0326,Dev Reddy,87,Other,A+,Dermatology,Acne,2026-10-12,2026-10-22,Discharged,Dr. R. Mehta,General Ward,2500,Pending Verification,Agra,10.0,True,2026,2026-10,250.0,Elderly (75+),OK,False
+PAT0686,Aditya Jain,62,Male,O+,Gastroenterology,Gastritis,2026-10-13,2026-10-22,Discharged,Dr. T. Das,ICU,109500,Pending Verification,Gurugram,9.0,True,2026,2026-10,12166.67,Senior (55-74),OK,False
+PAT0623,Neha Kumar,48,Female,O+,Neurology,Neuropathy,2026-10-14,2026-10-19,Discharged,Dr. A. Sharma,General Ward,209500,Pending Verification,Meerut,5.0,True,2026,2026-10,41900.0,Middle-Aged (35-54),OK,False
+PAT0239,Nisha Jain,1,Other,AB+,Oncology,Tumour evaluation,2026-10-14,2026-10-25,Discharged,Dr. P. Verma,Semi-Private,108500,Pending Verification,New Delhi,11.0,True,2026,2026-10,9863.64,Child (0-12),OK,False
+PAT0827,Arjun Kapoor,86,Other,B-,Gynecology,Menstrual disorder,2026-10-15,,Admitted,Dr. D. Roy,ICU,73000,Government Scheme,Chandigarh,,False,2026,2026-10,,Elderly (75+),OK,False
+PAT0241,Rahul Verma,10,Other,O+,Orthopedics,Osteoarthritis,2026-10-15,,Admitted,Dr. P. Verma,Private,68000,Government Scheme,Lucknow,,False,2026,2026-10,,Child (0-12),OK,False
+PAT0971,Karan Yadav,66,Female,AB+,ENT,Hearing assessment,2026-10-16,2026-10-29,Discharged,Dr. M. Rao,General Ward,48500,Government Scheme,Faridabad,13.0,True,2026,2026-10,3730.77,Senior (55-74),OK,False
+PAT0228,Ira Gupta,2,Male,O+,Gastroenterology,Irritable bowel syndrome,2026-10-16,2026-11-02,Discharged,Dr. K. Singh,Semi-Private,196500,Pending Verification,Faridabad,17.0,True,2026,2026-10,11558.82,Child (0-12),OK,False
+PAT0495,Aditya Kapoor,30,Male,O-,Orthopedics,Osteoarthritis,2026-10-16,2026-11-03,Discharged,Dr. I. Kapoor,ICU,215500,Pending Verification,Ghaziabad,18.0,True,2026,2026-10,11972.22,Young Adult (18-34),OK,False
+PAT0280,Ananya Malhotra,36,Other,B-,Dermatology,Acne,2026-10-18,,Admitted,Dr. V. Patel,Semi-Private,231500,Insured,Meerut,,False,2026,2026-10,,Middle-Aged (35-54),OK,False
+PAT0680,Vikram Kumar,76,Female,A+,Pulmonology,Asthma,2026-10-18,2026-11-04,Discharged,Dr. N. Gupta,Semi-Private,190000,Pending Verification,Noida,17.0,True,2026,2026-10,11176.47,Elderly (75+),OK,False
+PAT0291,Amit Ali,69,Female,A+,Gynecology,PCOS,2026-10-18,,Admitted,Dr. D. Roy,General Ward,13500,Insured,Lucknow,,False,2026,2026-10,,Senior (55-74),OK,False
+PAT0032,Manish Yadav,87,Other,A+,Oncology,Tumour evaluation,2026-10-19,,Admitted,Dr. N. Gupta,Semi-Private,150000,Government Scheme,New Delhi,,False,2026,2026-10,,Elderly (75+),OK,False
+PAT0824,Arjun Kumar,80,Female,A+,Gastroenterology,Acid reflux,2026-10-19,2026-10-31,Discharged,Dr. S. Khan,General Ward,84000,Pending Verification,Noida,12.0,True,2026,2026-10,7000.0,Elderly (75+),OK,False
+PAT0736,Riya Verma,80,Male,AB-,Dermatology,Eczema,2026-10-21,2026-11-05,Discharged,Dr. I. Kapoor,ICU,85500,Government Scheme,Jaipur,15.0,True,2026,2026-10,5700.0,Elderly (75+),OK,False
+PAT0805,Simran Bansal,7,Other,B+,ENT,Hearing assessment,2026-10-22,,Admitted,Dr. F. Ali,Semi-Private,104500,Government Scheme,Agra,,False,2026,2026-10,,Child (0-12),OK,False
+PAT0604,Simran Chopra,80,Other,AB-,Gastroenterology,Irritable bowel syndrome,2026-10-22,2026-11-09,Discharged,Dr. P. Verma,Private,23000,Insured,Agra,18.0,True,2026,2026-10,1277.78,Elderly (75+),OK,False
+PAT0554,Vivaan Yadav,3,Female,AB+,Orthopedics,Fracture,2026-10-22,2026-11-07,Discharged,Dr. M. Rao,Private,173000,Insured,Lucknow,16.0,True,2026,2026-10,10812.5,Child (0-12),OK,False
+PAT0506,Aditya Kumar,25,Female,AB-,Gastroenterology,Irritable bowel syndrome,2026-10-23,2026-11-02,Discharged,Dr. I. Kapoor,Private,169000,Government Scheme,Chandigarh,10.0,True,2026,2026-10,16900.0,Young Adult (18-34),OK,False
+PAT0552,Amit Jain,88,Female,B-,Dermatology,Eczema,2026-10-24,2026-11-02,Discharged,Dr. S. Khan,Semi-Private,8500,Self-pay,Ghaziabad,9.0,True,2026,2026-10,944.44,Elderly (75+),OK,False
+PAT0047,Reyansh Sharma,4,Female,B+,Pediatrics,Asthma,2026-10-28,2026-10-30,Discharged,Dr. S. Khan,ICU,172500,Insured,Meerut,2.0,True,2026,2026-10,86250.0,Child (0-12),OK,False
+PAT0121,Ishaan Malhotra,19,Female,O-,Neurology,Epilepsy,2026-10-28,,Admitted,Dr. F. Ali,ICU,116000,Insured,Faridabad,,False,2026,2026-10,,Young Adult (18-34),OK,False
+PAT0624,Tanya Das,8,Male,AB+,Dermatology,Skin infection,2026-10-31,2026-11-01,Discharged,Dr. K. Singh,Semi-Private,151000,Government Scheme,New Delhi,1.0,True,2026,2026-10,151000.0,Child (0-12),OK,False
+PAT0879,Aadhya Roy,35,Other,A-,Dermatology,Eczema,2026-11-01,2026-11-18,Discharged,Dr. K. Singh,ICU,182000,Pending Verification,Ghaziabad,17.0,True,2026,2026-11,10705.88,Middle-Aged (35-54),OK,False
+PAT0695,Rohan Reddy,56,Female,B+,Gynecology,Endometriosis,2026-11-02,,Admitted,Dr. P. Verma,ICU,48000,Insured,Chandigarh,,False,2026,2026-11,,Senior (55-74),OK,False
+PAT0889,Sneha Patel,15,Female,O-,ENT,Tonsillitis,2026-11-03,2026-11-11,Discharged,Dr. A. Sharma,Semi-Private,17000,Government Scheme,Ghaziabad,8.0,True,2026,2026-11,2125.0,Teen (13-17),OK,False
+PAT0039,Reyansh Kapoor,55,Female,O-,Orthopedics,Fracture,2026-11-03,2026-11-07,Discharged,Dr. V. Patel,Semi-Private,236000,Insured,Chandigarh,4.0,True,2026,2026-11,59000.0,Senior (55-74),OK,False
+PAT0352,Vivaan Mishra,77,Female,O-,ENT,Sinusitis,2026-11-03,,Admitted,Dr. P. Verma,Private,51000,Insured,Meerut,,False,2026,2026-11,,Elderly (75+),OK,False
+PAT0414,Priya Ali,49,Other,B-,Gynecology,Menstrual disorder,2026-11-04,2026-11-07,Discharged,Dr. P. Verma,Semi-Private,110500,Government Scheme,Meerut,3.0,True,2026,2026-11,36833.33,Middle-Aged (35-54),OK,False
+PAT0113,Rahul Gupta,11,Other,AB-,Dermatology,Psoriasis,2026-11-04,2026-11-15,Discharged,Dr. D. Roy,ICU,34500,Insured,Ghaziabad,11.0,True,2026,2026-11,3136.36,Child (0-12),OK,False
+PAT0988,Tanya Mishra,19,Female,B-,Gynecology,Prenatal care,2026-11-04,,Admitted,Dr. R. Mehta,Private,165500,Insured,Chandigarh,,False,2026,2026-11,,Young Adult (18-34),OK,False
+PAT0545,Priya Das,73,Male,A+,Gastroenterology,Irritable bowel syndrome,2026-11-05,,Admitted,Dr. I. Kapoor,General Ward,82500,Pending Verification,Meerut,,False,2026,2026-11,,Senior (55-74),OK,False
+PAT0693,Diya Bansal,76,Other,A-,Pulmonology,Asthma,2026-11-06,,Admitted,Dr. D. Roy,Private,209500,Self-pay,Ghaziabad,,False,2026,2026-11,,Elderly (75+),OK,False
+PAT0909,Ishaan Jain,32,Other,B-,Pulmonology,Bronchitis,2026-11-08,2026-11-09,Discharged,Dr. N. Gupta,ICU,40000,Pending Verification,Gurugram,1.0,True,2026,2026-11,40000.0,Young Adult (18-34),OK,False
+PAT0130,Meera Bansal,40,Other,B+,Oncology,Lymphoma assessment,2026-11-08,,Admitted,Dr. K. Singh,ICU,12000,Government Scheme,Meerut,,False,2026,2026-11,,Middle-Aged (35-54),OK,False
+PAT0585,Simran Jain,23,Female,A+,General Medicine,Diabetes follow-up,2026-11-09,,Admitted,Dr. M. Rao,Private,81500,Pending Verification,Chandigarh,,False,2026,2026-11,,Young Adult (18-34),OK,False
+PAT0153,Saanvi Patel,68,Male,O-,Oncology,Breast cancer assessment,2026-11-10,,Admitted,Dr. V. Patel,Private,174500,Government Scheme,Meerut,,False,2026,2026-11,,Senior (55-74),OK,False
+PAT0674,Diya Verma,89,Male,A+,Urology,Kidney stone,2026-11-10,2026-11-23,Discharged,Dr. M. Rao,Semi-Private,239000,Self-pay,Jaipur,13.0,True,2026,2026-11,18384.62,Elderly (75+),OK,False
+PAT0507,Diya Gupta,59,Other,AB+,ENT,Ear infection,2026-11-13,,Admitted,Dr. N. Gupta,Semi-Private,125000,Government Scheme,Ghaziabad,,False,2026,2026-11,,Senior (55-74),OK,False
+PAT0097,Diya Malhotra,7,Other,AB-,Oncology,Tumour evaluation,2026-11-13,,Admitted,Dr. I. Kapoor,Semi-Private,41000,Pending Verification,Noida,,False,2026,2026-11,,Child (0-12),OK,False
+PAT0912,Simran Jain,63,Other,AB-,Dermatology,Skin infection,2026-11-16,,Admitted,Dr. N. Gupta,General Ward,57500,Insured,Ghaziabad,,False,2026,2026-11,,Senior (55-74),OK,False
+PAT0420,Rohan Ali,9,Male,O-,General Medicine,Fever,2026-11-19,2026-11-26,Discharged,Dr. T. Das,Semi-Private,110500,Pending Verification,New Delhi,7.0,True,2026,2026-11,15785.71,Child (0-12),OK,False
+PAT0673,Meera Patel,20,Male,B-,Neurology,Migraine,2026-11-19,2026-11-28,Discharged,Dr. D. Roy,Semi-Private,114500,Insured,Agra,9.0,True,2026,2026-11,12722.22,Young Adult (18-34),OK,False
+PAT0295,Pooja Gupta,74,Male,A-,Cardiology,Hypertension,2026-11-19,2026-11-23,Discharged,Dr. F. Ali,General Ward,233000,Government Scheme,Noida,4.0,True,2026,2026-11,58250.0,Senior (55-74),OK,False
+PAT0628,Arjun Jain,87,Male,AB-,Cardiology,Chest pain,2026-11-19,,Admitted,Dr. S. Khan,General Ward,33000,Pending Verification,Jaipur,,False,2026,2026-11,,Elderly (75+),OK,False
+PAT0168,Saanvi Sharma,3,Male,B-,Gastroenterology,Acid reflux,2026-11-20,,Admitted,Dr. A. Sharma,ICU,89500,Insured,Agra,,False,2026,2026-11,,Child (0-12),OK,False
+PAT0308,Pooja Kapoor,59,Other,B+,Urology,Bladder condition,2026-11-20,2026-12-05,Discharged,Dr. A. Sharma,General Ward,143000,Pending Verification,Meerut,15.0,True,2026,2026-11,9533.33,Senior (55-74),OK,False
+PAT0369,Dev Jain,58,Female,AB+,Oncology,Lymphoma assessment,2026-11-21,,Admitted,Dr. D. Roy,Semi-Private,223500,Self-pay,Jaipur,,False,2026,2026-11,,Senior (55-74),OK,False
+PAT0501,Arjun Reddy,7,Male,O-,Pulmonology,Asthma,2026-11-22,,Admitted,Dr. K. Singh,Private,46000,Insured,Agra,,False,2026,2026-11,,Child (0-12),OK,False
+PAT0340,Kabir Patel,62,Other,O+,Gastroenterology,Acid reflux,2026-11-23,,Admitted,Dr. P. Verma,General Ward,34000,Self-pay,Gurugram,,False,2026,2026-11,,Senior (55-74),OK,False
+PAT0930,Aadhya Reddy,67,Other,B+,General Medicine,Viral infection,2026-11-24,,Admitted,Dr. N. Gupta,Semi-Private,207000,Government Scheme,Agra,,False,2026,2026-11,,Senior (55-74),OK,False
+PAT0596,Vivaan Yadav,65,Female,O+,Oncology,Tumour evaluation,2026-11-25,2026-12-01,Discharged,Dr. I. Kapoor,Semi-Private,32000,Self-pay,Chandigarh,6.0,True,2026,2026-11,5333.33,Senior (55-74),OK,False
+PAT0049,Vikram Khan,51,Female,B-,ENT,Sinusitis,2026-11-25,,Admitted,Dr. F. Ali,Private,219000,Insured,Meerut,,False,2026,2026-11,,Middle-Aged (35-54),OK,False
+PAT0638,Diya Jain,7,Male,A-,Neurology,Neuropathy,2026-11-25,2026-12-13,Discharged,Dr. P. Verma,General Ward,117500,Pending Verification,Chandigarh,18.0,True,2026,2026-11,6527.78,Child (0-12),OK,False
+PAT0470,Aarav Sharma,71,Other,A-,Oncology,Tumour evaluation,2026-11-25,2026-12-06,Discharged,Dr. M. Rao,General Ward,135500,Insured,Chandigarh,11.0,True,2026,2026-11,12318.18,Senior (55-74),OK,False
+PAT0202,Simran Singh,43,Male,A+,Urology,Kidney stone,2026-11-25,,Admitted,Dr. N. Gupta,Semi-Private,132000,Self-pay,Chandigarh,,False,2026,2026-11,,Middle-Aged (35-54),OK,False
+PAT0890,Vikram Ali,70,Female,B-,Cardiology,Arrhythmia,2026-11-26,,Admitted,Dr. R. Mehta,General Ward,131000,Pending Verification,Faridabad,,False,2026,2026-11,,Senior (55-74),OK,False
+PAT0484,Arjun Saxena,42,Other,B+,Oncology,Breast cancer assessment,2026-11-26,,Admitted,Dr. P. Verma,General Ward,153000,Self-pay,Jaipur,,False,2026,2026-11,,Middle-Aged (35-54),OK,False
+PAT0729,Rahul Das,62,Female,A+,Oncology,Chemotherapy follow-up,2026-11-26,,Admitted,Dr. D. Roy,Semi-Private,38000,Pending Verification,Meerut,,False,2026,2026-11,,Senior (55-74),OK,False
+PAT0866,Kabir Patel,29,Other,O+,Gastroenterology,Gastritis,2026-11-27,,Admitted,Dr. R. Mehta,General Ward,162500,Insured,Noida,,False,2026,2026-11,,Young Adult (18-34),OK,False
+PAT0357,Riya Mishra,76,Female,A-,Gastroenterology,Gallstones,2026-11-29,,Admitted,Dr. R. Mehta,ICU,163500,Self-pay,Noida,,False,2026,2026-11,,Elderly (75+),OK,False
+PAT0384,Rohan Verma,42,Other,A-,Gynecology,Prenatal care,2026-11-29,,Admitted,Dr. T. Das,Private,52000,Government Scheme,New Delhi,,False,2026,2026-11,,Middle-Aged (35-54),OK,False
+PAT0948,Vivaan Malhotra,40,Male,B+,Dermatology,Psoriasis,2026-11-29,2026-12-04,Discharged,Dr. S. Khan,Private,107000,Self-pay,Noida,5.0,True,2026,2026-11,21400.0,Middle-Aged (35-54),OK,False
+PAT0391,Ishaan Malhotra,71,Other,AB-,Pulmonology,COPD assessment,2026-12-01,,Admitted,Dr. D. Roy,Private,29500,Insured,Agra,,False,2026,2026-12,,Senior (55-74),OK,False
+PAT0170,Rohan Jain,16,Other,B+,Neurology,Epilepsy,2026-12-01,2026-12-13,Discharged,Dr. A. Sharma,General Ward,77500,Pending Verification,Agra,12.0,True,2026,2026-12,6458.33,Teen (13-17),OK,False
+PAT0007,Reyansh Yadav,8,Female,O+,Pediatrics,Gastroenteritis,2026-12-03,,Admitted,Dr. R. Mehta,Semi-Private,235000,Government Scheme,Noida,,False,2026,2026-12,,Child (0-12),OK,False
+PAT0851,Ira Chopra,60,Male,O+,Pulmonology,COPD assessment,2026-12-03,,Admitted,Dr. T. Das,General Ward,235000,Insured,Lucknow,,False,2026,2026-12,,Senior (55-74),OK,False
+PAT0831,Sneha Gupta,74,Female,O-,Orthopedics,Fracture,2026-12-04,,Admitted,Dr. F. Ali,General Ward,63000,Insured,Chandigarh,,False,2026,2026-12,,Senior (55-74),OK,False
+PAT0093,Aditya Yadav,57,Female,B+,Gynecology,PCOS,2026-12-04,2026-12-20,Discharged,Dr. S. Khan,Private,161000,Government Scheme,Lucknow,16.0,True,2026,2026-12,10062.5,Senior (55-74),OK,False
+PAT0244,Amit Mehta,90,Female,AB-,Orthopedics,Osteoarthritis,2026-12-04,,Admitted,Dr. R. Mehta,Semi-Private,249000,Government Scheme,Lucknow,,False,2026,2026-12,,Elderly (75+),OK,False
+PAT0959,Kabir Jain,90,Male,O-,Pulmonology,Bronchitis,2026-12-05,,Admitted,Dr. R. Mehta,ICU,34000,Government Scheme,Gurugram,,False,2026,2026-12,,Elderly (75+),OK,False
+PAT0301,Karan Mishra,85,Female,AB-,Pulmonology,COPD assessment,2026-12-06,2026-12-20,Discharged,Dr. S. Khan,General Ward,4000,Self-pay,Agra,14.0,True,2026,2026-12,285.71,Elderly (75+),OK,False
+PAT0973,Pooja Ali,65,Female,O+,General Medicine,Viral infection,2026-12-07,2026-12-16,Discharged,Dr. D. Roy,Private,71000,Insured,Lucknow,9.0,True,2026,2026-12,7888.89,Senior (55-74),OK,False
+PAT0710,Kavya Mehta,74,Other,O-,Pulmonology,Pneumonia,2026-12-07,2026-12-16,Discharged,Dr. F. Ali,ICU,16500,Government Scheme,Gurugram,9.0,True,2026,2026-12,1833.33,Senior (55-74),OK,False
+PAT0927,Neha Yadav,63,Male,B-,Dermatology,Psoriasis,2026-12-08,2026-12-26,Discharged,Dr. T. Das,ICU,133000,Insured,Faridabad,18.0,True,2026,2026-12,7388.89,Senior (55-74),OK,False
+PAT0014,Pooja Reddy,52,Other,O-,General Medicine,Routine check-up,2026-12-08,2026-12-18,Discharged,Dr. R. Mehta,Semi-Private,59000,Insured,Jaipur,10.0,True,2026,2026-12,5900.0,Middle-Aged (35-54),OK,False
+PAT0854,Arjun Saxena,8,Other,A+,Gastroenterology,Gastritis,2026-12-09,,Admitted,Dr. V. Patel,Semi-Private,145000,Pending Verification,Gurugram,,False,2026,2026-12,,Child (0-12),OK,False
+PAT0367,Manish Mishra,28,Male,A-,Neurology,Neuropathy,2026-12-09,2026-12-11,Discharged,Dr. F. Ali,Private,68000,Government Scheme,Jaipur,2.0,True,2026,2026-12,34000.0,Young Adult (18-34),OK,False
+PAT0814,Kavya Khan,36,Female,AB-,Neurology,Stroke assessment,2026-12-10,2026-12-19,Discharged,Dr. T. Das,ICU,113000,Pending Verification,Noida,9.0,True,2026,2026-12,12555.56,Middle-Aged (35-54),OK,False
+PAT0679,Sneha Yadav,23,Other,O-,Urology,Kidney stone,2026-12-12,2026-12-23,Discharged,Dr. K. Singh,General Ward,157000,Pending Verification,Lucknow,11.0,True,2026,2026-12,14272.73,Young Adult (18-34),OK,False
+PAT0776,Ishaan Verma,15,Female,B+,Urology,UTI,2026-12-13,2026-12-23,Discharged,Dr. A. Sharma,ICU,214500,Pending Verification,Chandigarh,10.0,True,2026,2026-12,21450.0,Teen (13-17),OK,False
+PAT0424,Aadhya Sharma,53,Male,B+,ENT,Hearing assessment,2026-12-14,2026-12-27,Discharged,Dr. I. Kapoor,Semi-Private,227000,Pending Verification,Faridabad,13.0,True,2026,2026-12,17461.54,Middle-Aged (35-54),OK,False
+PAT0382,Manish Verma,11,Female,AB+,Gastroenterology,Irritable bowel syndrome,2026-12-15,2026-12-26,Discharged,Dr. R. Mehta,ICU,47500,Self-pay,Ghaziabad,11.0,True,2026,2026-12,4318.18,Child (0-12),OK,False
+PAT0798,Ira Mehta,28,Female,A+,Gynecology,Prenatal care,2026-12-15,2026-12-28,Discharged,Dr. K. Singh,General Ward,78500,Government Scheme,Agra,13.0,True,2026,2026-12,6038.46,Young Adult (18-34),OK,False
+PAT0799,Meera Bansal,84,Male,AB-,Neurology,Stroke assessment,2026-12-18,,Admitted,Dr. V. Patel,ICU,135000,Government Scheme,Faridabad,,False,2026,2026-12,,Elderly (75+),OK,False
+PAT0746,Myra Verma,44,Male,O+,Dermatology,Eczema,2026-12-18,2026-12-26,Discharged,Dr. N. Gupta,General Ward,70000,Government Scheme,Ghaziabad,8.0,True,2026,2026-12,8750.0,Middle-Aged (35-54),OK,False
+PAT0559,Arjun Kumar,88,Other,O-,Urology,Bladder condition,2026-12-19,,Admitted,Dr. A. Sharma,ICU,238500,Government Scheme,Ghaziabad,,False,2026,2026-12,,Elderly (75+),OK,False
+PAT0870,Riya Malhotra,9,Female,A-,Gynecology,Endometriosis,2026-12-22,,Admitted,Dr. V. Patel,Private,103500,Insured,Agra,,False,2026,2026-12,,Child (0-12),OK,False
+PAT0841,Nisha Ali,67,Other,O-,Dermatology,Eczema,2026-12-29,,Admitted,Dr. N. Gupta,General Ward,39000,Pending Verification,Noida,,False,2026,2026-12,,Senior (55-74),OK,False
+PAT0692,Vikram Khan,51,Other,B-,Urology,Bladder condition,2026-12-30,,Admitted,Dr. S. Khan,ICU,66000,Government Scheme,Agra,,False,2026,2026-12,,Middle-Aged (35-54),OK,False
+PAT0667,Amit Bansal,51,Female,B-,General Medicine,Viral infection,2026-12-30,,Admitted,Dr. I. Kapoor,ICU,118500,Pending Verification,Gurugram,,False,2026,2026-12,,Middle-Aged (35-54),OK,False
+PAT0240,Vivaan Kapoor,12,Female,O+,Orthopedics,Back pain,2026-12-30,,Admitted,Dr. T. Das,General Ward,150000,Insured,Agra,,False,2026,2026-12,,Child (0-12),OK,False
+PAT0747,Aadhya Patel,32,Female,A+,Oncology,Tumour evaluation,2026-12-30,,Admitted,Dr. A. Sharma,Private,55500,Government Scheme,Chandigarh,,False,2026,2026-12,,Young Adult (18-34),OK,False
+PAT0777,Priya Kumar,74,Male,O+,Pulmonology,Bronchitis,2026-12-30,,Admitted,Dr. N. Gupta,General Ward,135000,Pending Verification,Gurugram,,False,2026,2026-12,,Senior (55-74),OK,False
